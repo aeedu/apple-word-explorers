@@ -1,0 +1,1216 @@
+{
+  "book_code": "1B",
+  "version": "V15_Aoede_V32_Standard",
+  "voice": "Aoede",
+  "source_mode": "gemini_aoede_natural_v32",
+  "stories": {
+    "u3": {
+      "audio": "u3_story_100x.mp3",
+      "unit": 3,
+      "title": "Field Day in Green Valley",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts",
+      "duration": 71.72,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Field Day in Green Valley",
+          "t0": 0.0,
+          "t1": 2.6
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Green Valley lies between two tall grassy hills.",
+          "t0": 2.6,
+          "t1": 7.1
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every fall, families gather on the flat dry land for Valley Field Day!",
+          "t0": 7.1,
+          "t1": 13.68
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At the wooden gate, Noah hands in his yellow ticket.",
+          "t0": 13.68,
+          "t1": 17.64
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Nearby, a glad farmer sells warm pies from a red market stall.",
+          "t0": 17.64,
+          "t1": 25.02
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Next door, a brown pony rests in a clean barn stall.",
+          "t0": 25.02,
+          "t1": 30.48
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "At ten o'clock, Coach Sam calls the players onto the field.",
+          "t0": 30.48,
+          "t1": 35.5
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Noah feels a bit shy at home plate, so he lets out a slow sigh to stay calm.",
+          "t0": 35.5,
+          "t1": 43.44
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Crack!",
+          "t0": 43.44,
+          "t1": 43.86
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "His bat hits the ball!",
+          "t0": 43.86,
+          "t1": 46.52
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Noah runs fast and tags first base as a white bird glides down to land on the fence.",
+          "t0": 46.52,
+          "t1": 52.92
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "After the game, a smart black-and-white sheepdog puts on a herding show in the grass.",
+          "t0": 52.92,
+          "t1": 61.64
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Before going home, all the players pose with Coach Sam for one big team photo.",
+          "t0": 61.64,
+          "t1": 67.86
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "It is the best Saturday of the fall!",
+          "t0": 67.86,
+          "t1": 71.72
+        }
+      ]
+    },
+    "u2": {
+      "audio": "u2_story_100x.mp3",
+      "unit": 2,
+      "title": "Race to Little Pine Island",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts",
+      "duration": 77.68,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Race to Little Pine Island",
+          "t0": 0.0,
+          "t1": 2.56
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every June, our town holds a model boat contest at Harbor Pond.",
+          "t0": 2.56,
+          "t1": 7.76
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Orange flags hang from a long white rope above the water.",
+          "t0": 7.76,
+          "t1": 14.36
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Look across the pond!",
+          "t0": 14.36,
+          "t1": 15.84
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Fifty steps out sits a tiny green island with one pine tree.",
+          "t0": 15.84,
+          "t1": 19.24
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "The first toy boat to touch its sandy shore wins a gold cup prize!",
+          "t0": 19.24,
+          "t1": 26.72
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Oliver and Lily use calm teamwork at their bench.",
+          "t0": 26.72,
+          "t1": 31.48
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "First, Oliver finds a straight wooden stick for the mast.",
+          "t0": 31.48,
+          "t1": 36.92
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, Lily helps fold crisp white cloth into a neat triangle sail.",
+          "t0": 36.92,
+          "t1": 42.42
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Max grabs his beach shovel to clear wet sand so the starting lane is deep and smooth.",
+          "t0": 42.42,
+          "t1": 50.3
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Ready, set, go!",
+          "t0": 50.3,
+          "t1": 51.68
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "A fresh breeze catches every boat, and six little hulls sail fast across the blue pond.",
+          "t0": 51.68,
+          "t1": 59.2
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Some boats tip sideways, but Oliver and Lily's boat glides straight to the island beach.",
+          "t0": 59.2,
+          "t1": 68.28
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Everyone claps for the young builders!",
+          "t0": 68.28,
+          "t1": 70.68
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Oliver and Lily hold up their shiny cup together.",
+          "t0": 70.68,
+          "t1": 75.9
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "What a great race!",
+          "t0": 75.9,
+          "t1": 77.68
+        }
+      ]
+    },
+    "u1": {
+      "audio": "u1_story_100x.mp3",
+      "unit": 1,
+      "title": "Show Night in the Art Hall",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts",
+      "duration": 74.45,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Show Night in the Art Hall",
+          "t0": 0.0,
+          "t1": 2.6
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Friday is Arts Night at Oak School!",
+          "t0": 2.6,
+          "t1": 6.46
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In the morning, Emma sits at her desk to sketch a tall golden horn.",
+          "t0": 6.46,
+          "t1": 10.46
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, she adds a bold orange stripe across the top border.",
+          "t0": 10.46,
+          "t1": 16.94
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Soon her big welcome poster is ready for the hall wall.",
+          "t0": 16.94,
+          "t1": 20.52
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Emma does not mind helping her friends finish their signs too.",
+          "t0": 20.52,
+          "t1": 27.4
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, Ben and Noah climb the three wooden steps onto the stage.",
+          "t0": 27.4,
+          "t1": 32.52
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Ben lifts his brass trumpet to his lips and blows a clear note.",
+          "t0": 32.52,
+          "t1": 37.24
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Noah stands close and feels the low strings on his big bass vibrate under his fingers.",
+          "t0": 37.24,
+          "t1": 45.14
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Close your eyes, says Miss Cole, and imagine our music floating across a sunny park!",
+          "t0": 45.14,
+          "t1": 51.96
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At six o'clock, families fill every chair.",
+          "t0": 51.96,
+          "t1": 57.38
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Our show is so popular that dads stand smiling by the back door!",
+          "t0": 57.38,
+          "t1": 61.4
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Before the last song, Ben asks the crowd to guess the mystery tune.",
+          "t0": 61.4,
+          "t1": 67.28
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "A clear picture pops into Lily's mind right away, and everyone claps in time.",
+          "t0": 67.28,
+          "t1": 74.45
+        }
+      ]
+    },
+    "u4": {
+      "audio": "u4_story_100x.mp3",
+      "unit": 4,
+      "title": "The Campfire Wind Lantern",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "duration": 67.78,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "The Campfire Wind Lantern",
+          "t0": 0.0,
+          "t1": 2.16
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sam and Nora arrive at Pine Ridge Camp with Grandpa.",
+          "t0": 2.16,
+          "t1": 6.62
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Near their cabin stands an old wooden post with a broken wind wheel on top.",
+          "t0": 6.62,
+          "t1": 14.06
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Can we fix it before dark? asks Sam.",
+          "t0": 14.06,
+          "t1": 16.1
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Grandpa opens his red chest and picks out every tool they need.",
+          "t0": 16.1,
+          "t1": 21.72
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "First, Grandpa uses a hand saw to trim a smooth cedar board.",
+          "t0": 21.72,
+          "t1": 26.5
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, Nora holds the lantern by its brass handle while Sam tightens the center pin.",
+          "t0": 26.5,
+          "t1": 32.56
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon an evening breeze catches the blades and makes the wheel spin!",
+          "t0": 32.56,
+          "t1": 39.26
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Turning blades make clean power so a warm white ray shines across the path.",
+          "t0": 39.26,
+          "t1": 45.56
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "As stars come out, Grandpa lights a warm campfire inside a ring of stones.",
+          "t0": 45.56,
+          "t1": 50.9
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mom brings wool blankets to cover their knees, and the whole family watches their fixed wind lantern glow above the pines.",
+          "t0": 50.9,
+          "t1": 62.2
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Warm firelight dances on the cabin logs.",
+          "t0": 62.2,
+          "t1": 65.14
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Sam smiles and hugs Grandpa tight.",
+          "t0": 65.14,
+          "t1": 67.78
+        }
+      ]
+    },
+    "u5": {
+      "audio": "u5_story_100x.mp3",
+      "unit": 5,
+      "title": "Hannah and the Fossil Finder",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "duration": 68.05,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Hannah and the Fossil Finder",
+          "t0": 0.0,
+          "t1": 2.54
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Saturday is Young Makers Day at the Town Science Hall!",
+          "t0": 2.54,
+          "t1": 6.88
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In the main room stands a real stone fossil of a big sea shell.",
+          "t0": 6.88,
+          "t1": 11.24
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Nearby, young kids pretend to be bone hunters digging in sand trays.",
+          "t0": 11.24,
+          "t1": 17.08
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Hannah sets her new box on Table Four.",
+          "t0": 17.08,
+          "t1": 20.7
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Smart builders who invent helpful tools are her kind of hero!",
+          "t0": 20.7,
+          "t1": 25.08
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Right before judging, Hannah spots a snag and starts to frown.",
+          "t0": 25.08,
+          "t1": 29.46
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "One small wire piece came loose inside her box!",
+          "t0": 29.46,
+          "t1": 34.56
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Staying calm, she clips the wire back in place and asks Oliver to press the green switch.",
+          "t0": 34.56,
+          "t1": 40.34
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Oliver gives Hannah a big high five.",
+          "t0": 40.34,
+          "t1": 44.1
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Click!",
+          "t0": 44.1,
+          "t1": 45.1
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Soft blue lamps light up, and neat shell lines appear clearly on the rock!",
+          "t0": 45.1,
+          "t1": 51.9
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Her small blue box works just right!",
+          "t0": 51.9,
+          "t1": 54.68
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mom and Dad smile from the front row.",
+          "t0": 54.68,
+          "t1": 58.54
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "All the judges let out a loud cheer for Hannah's Fossil Finder.",
+          "t0": 58.54,
+          "t1": 64.38
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "That night, the winners clap together at a happy park concert.",
+          "t0": 64.38,
+          "t1": 68.05
+        }
+      ]
+    },
+    "u6": {
+      "audio": "u6_story_100x.mp3",
+      "unit": 6,
+      "title": "Helping Paws on Pine Trail",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts",
+      "duration": 67.97,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Helping Paws on Pine Trail",
+          "t0": 0.0,
+          "t1": 1.64
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Saturday begins with a sunny morning jog along Pine Trail.",
+          "t0": 1.64,
+          "t1": 6.56
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Ben and Grace love turning an ordinary walk into a nature adventure!",
+          "t0": 6.56,
+          "t1": 11.32
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High above the path, a fast blue swallow glides over the trees.",
+          "t0": 11.32,
+          "t1": 16.54
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Suddenly, Mrs.",
+          "t0": 16.54,
+          "t1": 20.26
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Clark waves by her garden gate.",
+          "t0": 20.26,
+          "t1": 22.68
+        },
+        {
+          "idx": 6,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "My little kitten Pip is missing! she says.",
+          "t0": 22.68,
+          "t1": 24.56
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Ben hears a tiny mew near a hollow drain pipe under the hedge.",
+          "t0": 24.56,
+          "t1": 29.66
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Grace switches on her bright hand torch and kneels on the grass.",
+          "t0": 29.66,
+          "t1": 33.96
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Out peeks Pip, flicking a fluffy, bushy gray tail!",
+          "t0": 33.96,
+          "t1": 38.78
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Together they carry the dusty kitten down the lane to Dr.",
+          "t0": 38.78,
+          "t1": 43.56
+        },
+        {
+          "idx": 11,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Nora, the town vet.",
+          "t0": 43.56,
+          "t1": 45.7
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Dr.",
+          "t0": 45.7,
+          "t1": 46.18
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Nora smiles and checks Pip's paws.",
+          "t0": 46.18,
+          "t1": 49.34
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "First, she shows Grace how to dip a clean cotton pad into warm water to wipe a small scratch.",
+          "t0": 49.34,
+          "t1": 55.14
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Next, she ties a soft wrap with strong white thread, and Pip purrs while lapping milk to swallow gladly.",
+          "t0": 55.14,
+          "t1": 65.44
+        },
+        {
+          "idx": 16,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Pip flicks his fluffy tail and licks Ben's hand!",
+          "t0": 65.44,
+          "t1": 67.97
+        }
+      ]
+    }
+  },
+  "words": {
+    "u1_w03": {
+      "audio": "u1_w03.mp3",
+      "word": "poster",
+      "duration": 27.15,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u1_w01": {
+      "audio": "u1_w01.mp3",
+      "word": "sketch",
+      "duration": 36.01,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u1_w02": {
+      "audio": "u1_w02.mp3",
+      "word": "stripe",
+      "duration": 13.68,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u1_w05": {
+      "audio": "u1_w05.mp3",
+      "word": "vibrate",
+      "duration": 26.9,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u1_w04": {
+      "audio": "u1_w04.mp3",
+      "word": "trumpet",
+      "duration": 14.72,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u1_w06": {
+      "audio": "u1_w06.mp3",
+      "word": "popular",
+      "duration": 11.6,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u1_w07": {
+      "audio": "u1_w07.mp3",
+      "word": "climb",
+      "duration": 27.7,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u1_w08": {
+      "audio": "u1_w08.mp3",
+      "word": "imagine",
+      "duration": 13.84,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u1_w09": {
+      "audio": "u1_w09.mp3",
+      "word": "guess",
+      "duration": 37.6,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u2_w01": {
+      "audio": "u2_w01.mp3",
+      "word": "sail",
+      "duration": 36.75,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u1_w10": {
+      "audio": "u1_w10.mp3",
+      "word": "mind",
+      "duration": 26.8,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u2_w02": {
+      "audio": "u2_w02.mp3",
+      "word": "island",
+      "duration": 13.6,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u2_w03": {
+      "audio": "u2_w03.mp3",
+      "word": "stick",
+      "duration": 37.79,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u2_w04": {
+      "audio": "u2_w04.mp3",
+      "word": "rope",
+      "duration": 27.46,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u2_w06": {
+      "audio": "u2_w06.mp3",
+      "word": "prize",
+      "duration": 13.16,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u2_w07": {
+      "audio": "u2_w07.mp3",
+      "word": "teamwork",
+      "duration": 15.08,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u2_w08": {
+      "audio": "u2_w08.mp3",
+      "word": "shovel",
+      "duration": 39.33,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u2_w05": {
+      "audio": "u2_w05.mp3",
+      "word": "contest",
+      "duration": 27.36,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u2_w09": {
+      "audio": "u2_w09.mp3",
+      "word": "fold",
+      "duration": 27.52,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u2_w10": {
+      "audio": "u2_w10.mp3",
+      "word": "hang",
+      "duration": 14.52,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u3_w01": {
+      "audio": "u3_w01.mp3",
+      "word": "coach",
+      "duration": 38.66,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u3_w03": {
+      "audio": "u3_w03.mp3",
+      "word": "calm",
+      "duration": 38.6,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u3_w02": {
+      "audio": "u3_w02.mp3",
+      "word": "base",
+      "duration": 25.6,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u3_w05": {
+      "audio": "u3_w05.mp3",
+      "word": "ticket",
+      "duration": 27.79,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u3_w07": {
+      "audio": "u3_w07.mp3",
+      "word": "valley",
+      "duration": 29.13,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u3_w06": {
+      "audio": "u3_w06.mp3",
+      "word": "pose",
+      "duration": 26.24,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u3_w04": {
+      "audio": "u3_w04.mp3",
+      "word": "sigh",
+      "duration": 35.56,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u3_w09": {
+      "audio": "u3_w09.mp3",
+      "word": "sheepdog",
+      "duration": 28.48,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u3_w08": {
+      "audio": "u3_w08.mp3",
+      "word": "land",
+      "duration": 29.04,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u3_w10": {
+      "audio": "u3_w10.mp3",
+      "word": "stall",
+      "duration": 29.04,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u4_w01": {
+      "audio": "u4_w01.mp3",
+      "word": "cover",
+      "duration": 42.17,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u4_w03": {
+      "audio": "u4_w03.mp3",
+      "word": "power",
+      "duration": 28.5,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u4_w02": {
+      "audio": "u4_w02.mp3",
+      "word": "spin",
+      "duration": 26.64,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u4_w04": {
+      "audio": "u4_w04.mp3",
+      "word": "ray",
+      "duration": 15.32,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u4_w05": {
+      "audio": "u4_w05.mp3",
+      "word": "wooden",
+      "duration": 26.74,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u4_w07": {
+      "audio": "u4_w07.mp3",
+      "word": "saw",
+      "duration": 37.05,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u4_w06": {
+      "audio": "u4_w06.mp3",
+      "word": "tool",
+      "duration": 16.0,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u4_w08": {
+      "audio": "u4_w08.mp3",
+      "word": "handle",
+      "duration": 29.6,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u4_w09": {
+      "audio": "u4_w09.mp3",
+      "word": "fix",
+      "duration": 28.28,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u4_w10": {
+      "audio": "u4_w10.mp3",
+      "word": "campfire",
+      "duration": 14.88,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w01": {
+      "audio": "u5_w01.mp3",
+      "word": "appear",
+      "duration": 26.05,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u5_w02": {
+      "audio": "u5_w02.mp3",
+      "word": "hero",
+      "duration": 15.04,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w03": {
+      "audio": "u5_w03.mp3",
+      "word": "pretend",
+      "duration": 30.99,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u5_w05": {
+      "audio": "u5_w05.mp3",
+      "word": "fossil",
+      "duration": 28.29,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u5_w04": {
+      "audio": "u5_w04.mp3",
+      "word": "frown",
+      "duration": 29.88,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w06": {
+      "audio": "u5_w06.mp3",
+      "word": "invent",
+      "duration": 14.6,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w08": {
+      "audio": "u5_w08.mp3",
+      "word": "concert",
+      "duration": 14.96,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w07": {
+      "audio": "u5_w07.mp3",
+      "word": "press",
+      "duration": 28.48,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w09": {
+      "audio": "u5_w09.mp3",
+      "word": "cheer",
+      "duration": 26.48,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u5_w10": {
+      "audio": "u5_w10.mp3",
+      "word": "piece",
+      "duration": 28.53,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w01": {
+      "audio": "u6_w01.mp3",
+      "word": "missing",
+      "duration": 26.24,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w02": {
+      "audio": "u6_w02.mp3",
+      "word": "bushy",
+      "duration": 30.59,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w03": {
+      "audio": "u6_w03.mp3",
+      "word": "vet",
+      "duration": 27.5,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w04": {
+      "audio": "u6_w04.mp3",
+      "word": "adventure",
+      "duration": 14.88,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u6_w05": {
+      "audio": "u6_w05.mp3",
+      "word": "torch",
+      "duration": 26.26,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w07": {
+      "audio": "u6_w07.mp3",
+      "word": "swallow",
+      "duration": 38.66,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w06": {
+      "audio": "u6_w06.mp3",
+      "word": "dip",
+      "duration": 27.24,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u6_w09": {
+      "audio": "u6_w09.mp3",
+      "word": "pipe",
+      "duration": 26.92,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-lite-tts"
+    },
+    "u6_w08": {
+      "audio": "u6_w08.mp3",
+      "word": "thread",
+      "duration": 31.64,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    },
+    "u6_w10": {
+      "audio": "u6_w10.mp3",
+      "word": "jog",
+      "duration": 26.68,
+      "voice": "Aoede",
+      "model": "gemini-3.1-flash-tts-preview"
+    }
+  }
+}
