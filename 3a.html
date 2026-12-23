@@ -35,6 +35,8 @@
     .k-sent:hover { background: #F1F5F9; }
     .k-sent.active { background: #FEF3C7; outline: 1.5px solid #F59E0B; color: #0F172A; font-weight: 600; }
     .helper-strip { background: #FAF6F2; border: 1px solid #D6C8BC; border-radius: 10px; padding: 12px 16px; margin-bottom: 14px; font-size: 14.5px; }
+    .helper-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 7px 20px; margin-top: 7px; }
+    .helper-row { display: grid; grid-template-columns: max-content 1fr; gap: 7px; align-items: baseline; line-height: 1.42; }
     .yt-card { background: #FFFFFF; border: 1.5px solid #D6C8BC; border-radius: 12px; padding: 16px; margin-bottom: 16px; }
     .yt-frame { width: 100%; max-width: 720px; aspect-ratio: 16 / 9; border: 0; border-radius: 10px; background: #0F172A; display: block; margin: 10px auto 0; }
     .game-card { background: #FFFFFF; border: 1.5px solid #D6C8BC; border-radius: 14px; padding: 20px; text-align: center; }
@@ -181,10 +183,12 @@
                 ${w.kr ? `<span class="kr-tag">뜻: ${escH(w.kr)}</span>` : ''}
                 ${s2}
               </div>
-              <div style="font-size:12.5px;color:#475569;margin-top:8px;">
-                ${w.syn ? `<strong>Synonym:</strong> ${escH(w.syn)}` : ''}
-                ${w.ant ? ` &middot; <strong>Antonym:</strong> ${escH(w.ant)}` : ''}
-                ${w.colloc ? `<div style="margin-top:2px;"><strong>Word Partner:</strong> ${escH(w.colloc)}</div>` : ''}
+              <div style="font-size:12.5px;color:#475569;margin-top:8px;display:flex;flex-direction:column;gap:3px;">
+                <div style="display:flex;flex-wrap:wrap;gap:4px 12px;">
+                  ${w.syn ? `<span style="display:inline-grid;grid-template-columns:max-content 1fr;gap:4px;align-items:baseline;"><strong>Synonym:</strong><span>${escH(w.syn)}</span></span>` : ''}
+                  ${w.ant ? `<span style="display:inline-grid;grid-template-columns:max-content 1fr;gap:4px;align-items:baseline;"><strong>Antonym:</strong><span>${escH(w.ant)}</span></span>` : ''}
+                </div>
+                ${w.colloc ? `<div style="display:grid;grid-template-columns:max-content 1fr;gap:5px;align-items:baseline;"><strong>Word Partner:</strong><span>${escH(w.colloc)}</span></div>` : ''}
               </div>
             </div>
             <div style="display:flex;gap:8px;margin-top:6px;">
@@ -194,7 +198,7 @@
           </div>`;
         }).join('') + `</div>`;
       } else if (curMode === 'story') {
-        const helpers = (u.helpers || []).map(h => `<span style="display:inline-block;margin:3px 12px 3px 0;">&bull; <strong>${escH(h[0])}</strong>: ${escH(h[1])}</span>`).join('');
+        const helpers = (u.helpers || []).map(h => `<div class="helper-row"><strong style="color:var(--col);white-space:nowrap;">${escH(h[0])}:</strong><span>${escH(h[1])}</span></div>`).join('');
         let storyBody = '';
         if (u.cues && u.cues.length > 1) {
           const gr = u.cues.find(c => c.kind === 'letter_greeting');
@@ -223,7 +227,7 @@
           <div style="margin-bottom:14px;text-align:center;background:#FFF;border:1px solid #D6C8BC;border-radius:12px;padding:12px;">
             <img src="${escH(u.story_img || u.hero)}" draggable="false" alt="${escH(u.passage_title)}" style="max-width:100%;max-height:300px;border-radius:8px;object-fit:contain;"/>
           </div>
-          ${helpers ? `<div class="helper-strip"><strong>Reading Helper Phrases:</strong><br/>${helpers}</div>` : ''}
+          ${helpers ? `<div class="helper-strip"><strong>Reading Helper Phrases</strong><div class="helper-grid">${helpers}</div></div>` : ''}
           <div class="story-box">${storyBody}</div>
         `;
       } else {
