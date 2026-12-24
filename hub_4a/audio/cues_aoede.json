@@ -1,0 +1,759 @@
+{
+  "book": "4A",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Salmon Rivers and Mountain Forests",
+      "duration_sec": 80.911,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Salmon Rivers and Mountain Forests",
+          "t0": 0.0,
+          "t1": 2.64
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each autumn along the Pacific coast, grown salmon leave the wide ocean behind.",
+          "t0": 2.64,
+          "t1": 7.98
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "They swim miles upstream to the rocky creek where their lives first began!",
+          "t0": 7.98,
+          "t1": 12.76
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Fish leap at a steep angle over rock ledges against the river current.",
+          "t0": 12.76,
+          "t1": 17.24
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On the bank, Oliver and Audrey stand silent beside a park ranger.",
+          "t0": 17.24,
+          "t1": 20.7
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "They step with care on boulders so their boots never scare the fish.",
+          "t0": 20.7,
+          "t1": 25.98
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Rangers count salmon each hour to estimate how many return every season.",
+          "t0": 25.98,
+          "t1": 30.66
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tree branches lean out to shelter creek pools from the hot midday sun.",
+          "t0": 30.66,
+          "t1": 35.08
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Rich food from the river helps tall, green pines thrive across the valley.",
+          "t0": 35.08,
+          "t1": 39.9
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tree roots absorb rainwater from dirt and hold the bank in place.",
+          "t0": 39.9,
+          "t1": 42.38
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When April arrives, bees visit bushes along the trail to pollinate berry blossoms.",
+          "t0": 42.38,
+          "t1": 48.86
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Before hiking back, Audrey checks a solar panel built to charge trail cameras.",
+          "t0": 48.86,
+          "t1": 53.78
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At school on Monday, the twins set up an experiment with two water pans.",
+          "t0": 53.78,
+          "t1": 58.331
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "One pan sits under shade while the other pan rests in bright sun.",
+          "t0": 58.631,
+          "t1": 68.791
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their chart shows that tree shade keeps creek water cool and clear for salmon!",
+          "t0": 68.791,
+          "t1": 80.911
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Testing Bridges Against Wind and Waves",
+      "duration_sec": 92.5,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Testing Bridges Against Wind and Waves",
+          "t0": 0.0,
+          "t1": 3.48
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "How do builders make a bay bridge that holds trucks while ships pass below?",
+          "t0": 3.48,
+          "t1": 9.08
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before pouring piers, teams design scale models and test them inside wind tunnels.",
+          "t0": 9.08,
+          "t1": 15.62
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "If a roadway cannot bend at all, storm gusts may cause severe damage.",
+          "t0": 15.62,
+          "t1": 21.0
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Builders set joints between steel beams so the deck stays flexible in strong wind!",
+          "t0": 21.0,
+          "t1": 24.94
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Down in the bay, walls guard bridge towers whenever a cargo vessel sails past.",
+          "t0": 24.94,
+          "t1": 32.92
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Chains and floats stop loose barges before they drift onto sandbars.",
+          "t0": 32.92,
+          "t1": 36.02
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "For her science project, Naomi builds a model bridge out of wood strips and string.",
+          "t0": 36.02,
+          "t1": 43.8
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "She takes photos after each trial to document how many coins the span holds.",
+          "t0": 43.8,
+          "t1": 48.56
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When the center sags, Julian points to side triangles as a smart, simple solution.",
+          "t0": 48.56,
+          "t1": 53.82
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Triangles spread the load toward both towers instead of pressing on one spot!",
+          "t0": 53.82,
+          "t1": 60.1
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Working together, the friends glue four frames on and complete their data chart.",
+          "t0": 60.1,
+          "t1": 65.76
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During Friday's class test, their model holds twenty steel blocks without one break!",
+          "t0": 66.06,
+          "t1": 74.7
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Testing small models first helps builders keep drivers and ships safe every day.",
+          "t0": 74.7,
+          "t1": 83.5
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Next month, Naomi and Julian will visit the harbor bridge with their teacher.",
+          "t0": 83.5,
+          "t1": 92.5
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Samuel Morse and the Flash of Code",
+      "duration_sec": 91.881,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Samuel Morse and the Flash of Code",
+          "t0": 0.0,
+          "t1": 3.06
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Two centuries ago, sending urgent letters between towns took days on horseback.",
+          "t0": 3.06,
+          "t1": 9.04
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Mail ships crossing the Atlantic under white canvas sails often took six weeks!",
+          "t0": 9.04,
+          "t1": 14.92
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Samuel Morse knew that copper wire could conduct pulses of power in a blink.",
+          "t0": 14.92,
+          "t1": 20.54
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Using dots and dashes, he built a code so cities could exchange news by wire.",
+          "t0": 20.54,
+          "t1": 26.52
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Crews had trouble when storms knocked down poles and left wires in a tangle.",
+          "t0": 26.52,
+          "t1": 31.76
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Builders solved that snag by tying wires to glass caps on solid oak posts.",
+          "t0": 31.76,
+          "t1": 37.72
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "In May 1844, leaders met in Washington for an official test line to Baltimore.",
+          "t0": 37.72,
+          "t1": 42.18
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Morse tapped his key to send a signal, and Alfred Vail tapped it right back!",
+          "t0": 42.18,
+          "t1": 46.94
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Railroad clerks soon used telegraph lines to scan track news before engines rolled out.",
+          "t0": 46.94,
+          "t1": 53.08
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Country doctors could ask for a fresh supply of medicine and get a quick reply.",
+          "t0": 53.08,
+          "t1": 59.7
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Families no longer waited months to hear that ocean travelers had landed safely.",
+          "t0": 59.7,
+          "t1": 65.131
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Morse's telegraph marked a great advance that linked communities from coast to coast!",
+          "t0": 65.431,
+          "t1": 75.191
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even modern text messages trace their start to words sent as short clicks.",
+          "t0": 75.191,
+          "t1": 83.111
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Simple pulses on a wire changed how people shared news across the world!",
+          "t0": 83.111,
+          "t1": 91.881
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Why Fireflies Glow on Summer Nights",
+      "duration_sec": 92.71,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Why Fireflies Glow on Summer Nights",
+          "t0": 0.0,
+          "t1": 3.5
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "As dusk falls over a June meadow, tiny lights start blinking above the grass.",
+          "t0": 3.5,
+          "t1": 9.76
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Fireflies are not flies at all, but beetles with a rare light-making feature!",
+          "t0": 9.76,
+          "t1": 16.14
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside the beetle's tail, air mixes with body salts in a clean process.",
+          "t0": 16.14,
+          "t1": 20.04
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Unlike a hot bulb, a firefly shines with a cool, gentle glow.",
+          "t0": 20.04,
+          "t1": 26.16
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Park guides list hundreds of kinds and separate them by their flash rhythm.",
+          "t0": 26.16,
+          "t1": 30.52
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "One kind blinks twice while rising, in clear contrast to beetles that flash once.",
+          "t0": 30.52,
+          "t1": 37.76
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Beside a pond, water can reflect dozens of flashes like stars at night!",
+          "t0": 37.76,
+          "t1": 42.02
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Fireflies spend most of their life cycle hidden beneath leaves on the ground.",
+          "t0": 42.02,
+          "t1": 47.98
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Young bugs hunt snails in dirt for months before growing wings in summer.",
+          "t0": 47.98,
+          "t1": 53.66
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Adults fly upward into the night air for just two or three weeks.",
+          "t0": 53.66,
+          "t1": 58.8
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Where streets leave streetlamps on all night, beetles lack dark spots to meet.",
+          "t0": 58.8,
+          "t1": 64.68
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Turning off porch lamps helps fireflies gather in peace under Earth's atmosphere!",
+          "t0": 64.68,
+          "t1": 71.52
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Saturday night, Audrey and Oliver count flashes across their back lawn.",
+          "t0": 71.82,
+          "t1": 83.28
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Simple habits at home can keep summer fields shining year after year.",
+          "t0": 83.28,
+          "t1": 92.71
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Mapping Weather from Orbit",
+      "duration_sec": 81.351,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Mapping Weather from Orbit",
+          "t0": 0.0,
+          "t1": 2.2
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High above clouds and jets, weather craft circle our planet in a steady orbit.",
+          "t0": 2.2,
+          "t1": 7.84
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Cameras on board capture shots of cloud bands, snow, and plains every hour.",
+          "t0": 7.84,
+          "t1": 13.0
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Even a warm ripple across sea water tells trackers that wind paths are shifting!",
+          "t0": 13.0,
+          "t1": 19.3
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Workers at a ground desk send radio waves to control sun wings and lenses.",
+          "t0": 19.3,
+          "t1": 24.62
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Computers turn those readings into maps for display on news shows and screens.",
+          "t0": 24.62,
+          "t1": 29.26
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "By checking the color key in a map legend, kids see where rain will fall.",
+          "t0": 29.26,
+          "t1": 32.5
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Fruit growers read rain charts so pumps send the minimum water trees need.",
+          "t0": 32.5,
+          "t1": 38.66
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Along the southern coast, tall palm trees bend when sea storms blow ashore.",
+          "t0": 38.66,
+          "t1": 43.66
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Space alerts give port crews hours to tie boats and stack sandbags on docks.",
+          "t0": 43.66,
+          "t1": 48.98
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Free weather maps bring a helpful benefit to pilots, growers, and port towns!",
+          "t0": 48.98,
+          "t1": 53.42
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tomorrow Oliver and Naomi will check three cloud maps during science lab.",
+          "t0": 53.42,
+          "t1": 58.76
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Watching Earth from space helps towns plan ahead and save fresh water.",
+          "t0": 58.76,
+          "t1": 63.611
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Good forecasts turn cameras in orbit into helpers for homes everywhere!",
+          "t0": 63.911,
+          "t1": 81.351
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "The Roman Arch Builders",
+      "duration_sec": 90.31,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "The Roman Arch Builders",
+          "t0": 0.0,
+          "t1": 2.3
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Two thousand years ago, Roman builders brought spring water across valleys into cities.",
+          "t0": 2.3,
+          "t1": 8.8
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Flat beams often formed a crack when crews spaced pillars far apart.",
+          "t0": 8.8,
+          "t1": 14.16
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Masons learned to master the curved arch by locking wedge blocks in a ring!",
+          "t0": 14.16,
+          "t1": 20.1
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Weight pressed those blocks together and let aqueducts suspend water troughs above rivers.",
+          "t0": 20.1,
+          "t1": 26.42
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Workers also drilled pipes through an elm trunk to supply street fountains.",
+          "t0": 26.42,
+          "t1": 31.44
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Citizens met in the town square to debate which lane needed bath walls and taps next.",
+          "t0": 31.44,
+          "t1": 37.46
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "One director held command over crews so clean, cool water ran all year.",
+          "t0": 37.46,
+          "t1": 43.06
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Builders today still judge Roman aqueducts among the best works of ancient times.",
+          "t0": 43.06,
+          "t1": 48.04
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Walk past a rail bridge today, and you can spot their clear, strong influence!",
+          "t0": 48.04,
+          "t1": 55.22
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Before Friday's museum trip, Julian slips his pad and ruler into a package.",
+          "t0": 55.22,
+          "t1": 60.98
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "In class next week, his group will stack wood blocks to test an arch span.",
+          "t0": 60.98,
+          "t1": 65.98
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Studying builders of Rome teaches kids how arches hold up heavy loads!",
+          "t0": 65.98,
+          "t1": 71.2
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Stone arches built long ago still stand across Europe after twenty centuries.",
+          "t0": 71.5,
+          "t1": 90.31
+        }
+      ]
+    }
+  }
+}

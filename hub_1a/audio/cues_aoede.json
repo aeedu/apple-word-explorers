@@ -1,0 +1,727 @@
+{
+  "book": "1A",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Bug Watch by the Beach",
+      "duration_sec": 44.531,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Bug Watch by the Beach",
+          "t0": 0.0,
+          "t1": 2.56
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On Sunday morning, Kay and Dad walk to Pine Beach.",
+          "t0": 2.56,
+          "t1": 6.56
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Dad carries a heavy basket of bread and fruit.",
+          "t0": 6.56,
+          "t1": 10.14
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "A blue wave rolls onto the wet sand.",
+          "t0": 10.14,
+          "t1": 13.76
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Kay smiles at a boat on the water.",
+          "t0": 13.76,
+          "t1": 16.34
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "She lifts her hand to wave back!",
+          "t0": 16.34,
+          "t1": 18.64
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Behind the sand sits a sunny garden.",
+          "t0": 18.64,
+          "t1": 21.7
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "First, Kay spots a red insect on a green leaf.",
+          "t0": 21.7,
+          "t1": 24.58
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High on a post hangs a bee hive.",
+          "t0": 24.58,
+          "t1": 26.42
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Bees carry food home from the flowers.",
+          "t0": 26.42,
+          "t1": 29.2
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "They feed the young bees inside.",
+          "t0": 29.2,
+          "t1": 32.04
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Nearby, a spider web shines in the sun.",
+          "t0": 32.04,
+          "t1": 37.3
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Aunt Rose sits on a bench with her brown, spotted dog, Max.",
+          "t0": 37.3,
+          "t1": 41.34
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Kay kneels down to pet Max on his back.",
+          "t0": 41.34,
+          "t1": 44.531
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Fall Days on Grandpa's Farm",
+      "duration_sec": 55.96,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Fall Days on Grandpa's Farm",
+          "t0": 0.0,
+          "t1": 1.4
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Fall is a fun season to visit Grandpa on his farm.",
+          "t0": 1.4,
+          "t1": 7.46
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Behind his barn stands a tall, quiet forest.",
+          "t0": 7.46,
+          "t1": 12.84
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "The morning air feels fresh and cool.",
+          "t0": 12.84,
+          "t1": 16.24
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Jake and Grandpa walk along the fence together.",
+          "t0": 16.24,
+          "t1": 20.64
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Up in a tree sits a round bird nest.",
+          "t0": 20.64,
+          "t1": 24.16
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Farther up the hill hides a dark, rocky cave.",
+          "t0": 24.16,
+          "t1": 27.44
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Bears sleep inside caves when winter snow comes!",
+          "t0": 27.44,
+          "t1": 33.04
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon the bell rings by the house.",
+          "t0": 33.04,
+          "t1": 36.52
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Jake and Grandpa walk back to do each chore.",
+          "t0": 36.52,
+          "t1": 40.54
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "First, Jake takes a broom to sweep leaves off the steps.",
+          "t0": 40.54,
+          "t1": 45.88
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Next, he uses a clean cloth to wipe the table.",
+          "t0": 45.88,
+          "t1": 50.64
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At sunset, Jake helps Grandpa close the wide gate.",
+          "t0": 50.64,
+          "t1": 55.96
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "How a Bean Seed Grows",
+      "duration_sec": 54.68,
+      "model": "gemini-3.1-flash-tts-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "How a Bean Seed Grows",
+          "t0": 0.0,
+          "t1": 2.9
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Look in this pot to see how a plant grows!",
+          "t0": 2.9,
+          "t1": 6.2
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, press one dry, brown seed down into the dirt.",
+          "t0": 6.2,
+          "t1": 11.12
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Water from the sink keeps the dirt wet each day.",
+          "t0": 11.12,
+          "t1": 15.26
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Ben sets the pot by the sunny window.",
+          "t0": 15.26,
+          "t1": 19.18
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Nothing can block the sunlight there.",
+          "t0": 19.18,
+          "t1": 22.04
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Under the dirt, a white root grows down for water.",
+          "t0": 22.04,
+          "t1": 26.64
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon a green stem pushes up into the air!",
+          "t0": 26.64,
+          "t1": 30.48
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "It grows taller week by week.",
+          "t0": 30.48,
+          "t1": 33.42
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Leaves open on each small, green branch.",
+          "t0": 33.42,
+          "t1": 37.42
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At last, fresh, crisp beans hang from the plant!",
+          "t0": 37.42,
+          "t1": 42.46
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Miss Clark lets each child pick two beans.",
+          "t0": 42.46,
+          "t1": 45.88
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday, four kids act out how a tiny seed wakes up.",
+          "t0": 45.88,
+          "t1": 51.1
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "All the children clap for the class show!",
+          "t0": 51.1,
+          "t1": 54.68
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Animal Tracks in Acorn Park",
+      "duration_sec": 54.95,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Animal Tracks in Acorn Park",
+          "t0": 0.0,
+          "t1": 2.34
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On a bright, cold morning, June and Luke walk to Acorn Park.",
+          "t0": 2.34,
+          "t1": 8.76
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, Luke stops to wrap a warm scarf around his neck.",
+          "t0": 8.76,
+          "t1": 13.72
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "June bends down on the step.",
+          "t0": 13.72,
+          "t1": 16.38
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "She takes time to tie her shoe in a neat bow.",
+          "t0": 16.38,
+          "t1": 21.36
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Near the park sign, they spot prints in the snow!",
+          "t0": 21.36,
+          "t1": 25.0
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Small footprints make a clear track beside the wall.",
+          "t0": 25.0,
+          "t1": 29.54
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Two gray squirrels bounce onto a bench!",
+          "t0": 29.54,
+          "t1": 33.36
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Their tails move up and down.",
+          "t0": 33.36,
+          "t1": 36.48
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Then they run and chase each other around the corner.",
+          "t0": 36.48,
+          "t1": 39.72
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "June and Luke stand still on the path.",
+          "t0": 39.72,
+          "t1": 44.14
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both kids stare up into a tall, green tree.",
+          "t0": 44.14,
+          "t1": 47.12
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "A sweet surprise waits on a branch!",
+          "t0": 47.12,
+          "t1": 51.92
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Three red birds sit together and eat seeds.",
+          "t0": 51.92,
+          "t1": 54.95
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Inside a Space Rocket",
+      "duration_sec": 47.771,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Inside a Space Rocket",
+          "t0": 0.0,
+          "t1": 2.2
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At the museum stands a tall, white rocket built for space!",
+          "t0": 2.2,
+          "t1": 7.38
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Look inside its three parts to see how pilots fly.",
+          "t0": 7.38,
+          "t1": 10.74
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At the nose sits a cabin shaped like a fast sled.",
+          "t0": 10.74,
+          "t1": 15.12
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Workers check every part two times.",
+          "t0": 15.12,
+          "t1": 17.38
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Each builder is careful with every pin.",
+          "t0": 17.38,
+          "t1": 21.16
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, our class plays a game to win a high score.",
+          "t0": 21.16,
+          "t1": 24.96
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon the bell begins to ring!",
+          "t0": 24.96,
+          "t1": 25.56
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Kay smiles and gives the button a quick tap.",
+          "t0": 25.56,
+          "t1": 30.42
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On the screen, rockets land and splash into the sea.",
+          "t0": 30.42,
+          "t1": 34.22
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Last, we walk into the art room.",
+          "t0": 34.22,
+          "t1": 37.44
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "We paste gold stars onto dark, smooth paper.",
+          "t0": 37.44,
+          "t1": 40.68
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Outside, Coach Brooks blows his whistle by the bus.",
+          "t0": 40.68,
+          "t1": 44.66
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Everyone waves to the big rocket!",
+          "t0": 44.66,
+          "t1": 47.771
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "A Note from the Clay Fair",
+      "duration_sec": 55.2,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "A Note from the Clay Fair",
+          "t0": 0.0,
+          "t1": 1.62
+        },
+        {
+          "idx": 1,
+          "p_idx": 0,
+          "kind": "letter_greeting",
+          "text": "Dear Aunt Rose,",
+          "t0": 1.62,
+          "t1": 6.22
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Today Mom brings me to the art festival by Silver Lake!",
+          "t0": 6.22,
+          "t1": 8.46
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Flags blow in the wind above each tent.",
+          "t0": 8.46,
+          "t1": 13.08
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "A kind guide leads us to the work table.",
+          "t0": 13.08,
+          "t1": 15.96
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each child gets a ball of gray clay to mold.",
+          "t0": 15.96,
+          "t1": 19.52
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "First, I roll my clay until the sides feel smooth.",
+          "t0": 19.52,
+          "t1": 23.84
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, I press a cone in to make a bumpy, round ring.",
+          "t0": 23.84,
+          "t1": 29.42
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "With a stick, I draw a wing, a feather, and a sharp claw!",
+          "t0": 29.42,
+          "t1": 36.72
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "I walk slowly with two hands.",
+          "t0": 36.72,
+          "t1": 37.58
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "I do not drop my new bowl!",
+          "t0": 37.58,
+          "t1": 40.38
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "After art time, Dad buys pie as a sweet, warm treat.",
+          "t0": 40.38,
+          "t1": 45.1
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Now my bowl sits on the table at home!",
+          "t0": 45.1,
+          "t1": 48.74
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tonight I shine my flashlight on it beside my bed.",
+          "t0": 48.74,
+          "t1": 53.94
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "letter_closing",
+          "text": "Your nephew, Luke",
+          "t0": 53.94,
+          "t1": 55.2
+        }
+      ]
+    }
+  }
+}

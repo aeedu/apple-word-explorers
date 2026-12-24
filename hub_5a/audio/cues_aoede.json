@@ -1,0 +1,823 @@
+{
+  "book": "5A",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Training a Guide Dog Companion",
+      "duration_sec": 99.531,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Training a Guide Dog Companion",
+          "t0": 0.0,
+          "t1": 2.56
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Long before a guide dog leads a handler, host homes spend one year raising the pup.",
+          "t0": 2.56,
+          "t1": 8.52
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Trainers assign each pup to a home that keeps a daily routine of meals and walks.",
+          "t0": 8.52,
+          "t1": 14.1
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Riding city buses and visiting markets helps accustom puppies to horns, carts, and elevators.",
+          "t0": 14.1,
+          "t1": 19.9
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Along busy blocks, dogs learn not to let birds or food scraps distract them in harness.",
+          "t0": 19.9,
+          "t1": 24.8
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When Marcus toured the school on Saturday, coach Doctor Brooks showed how curb lessons work.",
+          "t0": 24.8,
+          "t1": 31.82
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "An obedient house pet steps out right away when its owner gives a hand sign.",
+          "t0": 31.82,
+          "t1": 38.76
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "A guide dog, though, must stop at a curb if a truck blocks the lane!",
+          "t0": 38.76,
+          "t1": 42.76
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Coaches praise that choice because every walker needs a dependable helper in street traffic.",
+          "t0": 42.76,
+          "t1": 48.72
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "On the brick path, Evelyn watched a retriever steer its coach past an obstacle.",
+          "t0": 48.72,
+          "t1": 54.36
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Each pedestrian on the walk gave the team room instead of reaching out to pet the dog.",
+          "t0": 54.36,
+          "t1": 59.691
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "After six months of harness work, coaches match each dog with an owner whose pace fits.",
+          "t0": 59.991,
+          "t1": 67.011
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At the spring ceremony, Doctor Brooks stayed humble and thanked the homes that raised each pup.",
+          "t0": 67.011,
+          "t1": 77.491
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Walking side by side, dog and owner ride trains, cross parks, and enter shops with ease.",
+          "t0": 77.491,
+          "t1": 84.451
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Few teams show trust more clearly than a trained, calm guide dog and its companion!",
+          "t0": 84.451,
+          "t1": 92.251
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Giving working teams space at corners helps them cross town streets in safety each day.",
+          "t0": 92.251,
+          "t1": 99.531
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "From Rainforest Pod to Chocolate Bar",
+      "duration_sec": 110.19,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "From Rainforest Pod to Chocolate Bar",
+          "t0": 0.0,
+          "t1": 3.66
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "People around the world crave chocolate bars, yet few shoppers picture the tree where cocoa begins.",
+          "t0": 3.66,
+          "t1": 10.52
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Small farms near the equator cultivate cacao trees under the leaves of taller banana palms.",
+          "t0": 10.52,
+          "t1": 18.26
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Blossoms sprout straight out of the bark, and pods form a cluster along the trunk!",
+          "t0": 18.26,
+          "t1": 23.9
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Twice a year during the annual harvest, workers cut pods down with curved knives.",
+          "t0": 23.9,
+          "t1": 30.0
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Splitting one pod in half shows forty seeds wrapped in white, sour fruit pulp.",
+          "t0": 30.0,
+          "t1": 36.18
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Growers heap those seeds in boxes for six days before spreading them on mats in sun.",
+          "t0": 36.18,
+          "t1": 42.46
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Once dried shells turn crisp and brittle, roasters crack them open to obtain cocoa nibs.",
+          "t0": 42.46,
+          "t1": 49.02
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Centuries ago, Olmec and Aztec cooks ground roasted nibs with spices into a foamy beverage.",
+          "t0": 49.02,
+          "t1": 56.24
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Cacao beans held such value in markets that traders swapped them for cloth and corn!",
+          "t0": 56.24,
+          "t1": 62.42
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Across tropical lands today, cocoa stays a farm staple supporting thousands of country households.",
+          "t0": 62.42,
+          "t1": 69.28
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Growers save a small portion for home pots and pack burlap sacks to export by ship.",
+          "t0": 69.58,
+          "t1": 76.06
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Inside port factories, steel wheels press and stir the paste with milk until bars cool.",
+          "t0": 76.06,
+          "t1": 85.34
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "For their geography chart, Victor and Hannah traced one bar's path from harbor to store shelf.",
+          "t0": 85.34,
+          "t1": 94.18
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Knowing how farmers tend each pod gives every square of chocolate a richer story!",
+          "t0": 94.18,
+          "t1": 102.28
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Growing cacao under rainforest shade trees also saves forest homes for songbirds all year.",
+          "t0": 102.28,
+          "t1": 110.19
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Feathered Fossils Locked in Stone",
+      "duration_sec": 113.791,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Feathered Fossils Locked in Stone",
+          "t0": 0.0,
+          "t1": 3.32
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "For over a century, museums showed each dinosaur as a scaly lizard walking through swamps.",
+          "t0": 3.32,
+          "t1": 10.9
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Rock pits in China and Montana soon helped scientists comprehend a richer history!",
+          "t0": 10.9,
+          "t1": 18.06
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When fine ash settled into lakes, mud sealed bones away from air and decay.",
+          "t0": 18.06,
+          "t1": 25.38
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Those stone sheets could preserve not just ribs, but delicate feather lines along both wings.",
+          "t0": 25.38,
+          "t1": 33.0
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Some hunters grew gigantic, while many runners stood no taller than farm hens.",
+          "t0": 33.0,
+          "t1": 39.38
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Curved teeth in the jaw rock indicate that each runner hunted meat as a carnivore.",
+          "t0": 39.38,
+          "t1": 45.52
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Under a hand lens, links between those runners and yard birds look clear and evident.",
+          "t0": 45.52,
+          "t1": 52.14
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Both groups share hollow leg bones, three toes, and a wishbone shaped like a fork!",
+          "t0": 52.14,
+          "t1": 59.32
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Such clues prove that birds came from a dinosaur ancestor millions of years ago.",
+          "t0": 59.32,
+          "t1": 65.78
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Wind and dirt can still obscure rock layers unless crews brush each ridge with care.",
+          "t0": 65.78,
+          "t1": 72.78
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Across the long duration of the dinosaur age, feathers kept small bodies warm at night.",
+          "t0": 72.78,
+          "t1": 80.371
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Later on, ground runners shifted into gliders through gradual steps over ages of time.",
+          "t0": 80.671,
+          "t1": 89.751
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At Saturday's lab, Evelyn drew two bone casts side by side in her pad.",
+          "t0": 89.751,
+          "t1": 98.431
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Matching old skeletons with living birds turns silent slabs into an open book!",
+          "t0": 98.431,
+          "t1": 105.551
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Fresh finds in desert rock keep adding chapters to Earth's story each spring.",
+          "t0": 105.551,
+          "t1": 113.791
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Navigating Open Oceans by Star and Compass",
+      "duration_sec": 114.78,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Navigating Open Oceans by Star and Compass",
+          "t0": 0.0,
+          "t1": 4.52
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Five centuries ago, sailing past sight of land tested every skill a captain possessed.",
+          "t0": 4.52,
+          "t1": 10.42
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Once coastal hills dropped below the sea horizon, water stretched out on all sides.",
+          "t0": 10.42,
+          "t1": 18.02
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Pilots used hand instruments to navigate across open seas toward an island destination.",
+          "t0": 18.02,
+          "t1": 24.82
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At noon or dusk, a mate lifted a brass ring to sight the sun or North Star.",
+          "t0": 24.82,
+          "t1": 30.6
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Measuring that angle let crews find their approximate latitude north or south of the equator!",
+          "t0": 30.6,
+          "t1": 39.96
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Beside the wheel, a magnetic needle floating in oil helped steer a straight, steady course.",
+          "t0": 39.96,
+          "t1": 46.28
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Builders framed ship hulls from sturdy oak beams so decks would hold in ocean waves.",
+          "t0": 46.28,
+          "t1": 52.88
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Whenever an autumn gale roared across the Atlantic, sailors dropped sails and tied ropes tight.",
+          "t0": 52.88,
+          "t1": 60.68
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before leaving dock, cooks packed beans, salt fish, and biscuits as ship provision.",
+          "t0": 60.68,
+          "t1": 68.46
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Oranges and barrels of rainwater had to last until green palms rose ahead!",
+          "t0": 68.46,
+          "t1": 74.36
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Steady trade winds could yield two hundred miles of sailing between dawn and midnight.",
+          "t0": 74.36,
+          "t1": 81.04
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Spotting white seabirds overhead told crews that a calm, safe harbor lay close at hand.",
+          "t0": 81.34,
+          "t1": 90.5
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "In history class, Marcus plotted a sea route across a grid chart with a ruler.",
+          "t0": 90.5,
+          "t1": 100.02
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Studying early voyages shows how sky math joined continents long before satellites!",
+          "t0": 100.02,
+          "t1": 107.68
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Sailors today still carry a compass on board in case screens lose power at sea.",
+          "t0": 107.68,
+          "t1": 114.78
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Science Stations Near the Mountain Summit",
+      "duration_sec": 106.791,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Science Stations Near the Mountain Summit",
+          "t0": 0.0,
+          "t1": 3.48
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High in the Andes and Rockies, glacier crews climb where trees stop and snow shines all year.",
+          "t0": 3.48,
+          "t1": 10.56
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Reaching a wind tower near a peak's summit takes months of planning before boots touch snow.",
+          "t0": 10.56,
+          "t1": 16.98
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "As researchers trudge up the slope pulling sleds, thin air makes each rise feel hard.",
+          "t0": 16.98,
+          "t1": 23.72
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Climbers clip onto one rope line so nobody slips into a crevice under snowdrifts.",
+          "t0": 23.72,
+          "t1": 30.0
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At camp below a vertical cliff, workers bolt stands onto bedrock ridges.",
+          "t0": 30.0,
+          "t1": 35.48
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Sudden gusts can whip loose snow into a white blizzard within twenty minutes!",
+          "t0": 35.48,
+          "t1": 40.36
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When storms strike, teams wait in tents or stack snow blocks as a makeshift wall.",
+          "t0": 40.36,
+          "t1": 46.64
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Expedition leaders ration stove gas and soup packs so supplies outlast delays on the ridge.",
+          "t0": 46.64,
+          "t1": 53.28
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Even when legs grow weary, geologists log wind speed and drill cylinders of glacier ice.",
+          "t0": 53.28,
+          "t1": 59.64
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Checking those tubes against ice from previous years shows how quickly snow caps shrink.",
+          "t0": 59.64,
+          "t1": 65.771
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mild spring winds now make icefields thaw weeks sooner than valley logs once showed.",
+          "t0": 66.071,
+          "t1": 75.151
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Since peak snow feeds river valleys, farms count on facts from high stations.",
+          "t0": 75.151,
+          "t1": 82.091
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Back in lab, Hannah and Victor drew a ten-year snow graph from two peak camps.",
+          "t0": 82.091,
+          "t1": 89.911
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "High fieldwork turns remote, frozen peaks into warning posts for towns miles downstream!",
+          "t0": 89.911,
+          "t1": 99.571
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Good rope rules bring every climber back down to camp before winter closes the pass.",
+          "t0": 99.571,
+          "t1": 106.791
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Emperor Penguins of the Antarctic Winter",
+      "duration_sec": 109.12,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Emperor Penguins of the Antarctic Winter",
+          "t0": 0.0,
+          "t1": 3.72
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "While most seabirds fly north when fall freezes the south, emperor penguins march inland on ice.",
+          "t0": 3.72,
+          "t1": 10.74
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Thousands gather in a large colony miles from waves so chicks hatch away from open water.",
+          "t0": 10.74,
+          "t1": 19.34
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Without twigs for nests, a mother will deposit one egg right onto her mate's feet!",
+          "t0": 19.34,
+          "t1": 24.64
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Moving with careful haste, the father rolls that egg under a warm fold of belly skin.",
+          "t0": 24.64,
+          "t1": 32.04
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Mothers then waddle back toward the ocean in a line to hunt fish for two months.",
+          "t0": 32.04,
+          "t1": 38.06
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Out on the shelf, night temperatures drop to frigid lows while gales sweep the snow.",
+          "t0": 38.06,
+          "t1": 45.72
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "No solitary bird could last nine weeks standing alone on ice in that wind.",
+          "t0": 45.72,
+          "t1": 51.5
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Fathers press chest to back in huddles and trade spots so each bird shares center heat!",
+          "t0": 51.5,
+          "t1": 56.34
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before winter starts, males build up a substantial coat of body fat for warmth.",
+          "t0": 56.34,
+          "t1": 64.54
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "That reserve helps compensate for eight weeks without meals until mothers walk back.",
+          "t0": 64.54,
+          "t1": 70.56
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Just as chicks tap free of their shells, mothers return and call across the frozen plain.",
+          "t0": 70.86,
+          "t1": 79.86
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Calls reassure hungry chicks while parents swap jobs and bring fish to nourish them!",
+          "t0": 79.86,
+          "t1": 86.76
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "For her science talk, Evelyn matched penguin huddles with heat walls in polar huts.",
+          "t0": 86.76,
+          "t1": 94.6
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Teamwork lets penguins raise chicks in the harshest, coldest habitat on Earth!",
+          "t0": 94.6,
+          "t1": 102.74
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "By winter's end, young chicks shed gray fuzz and swim out to sea together.",
+          "t0": 102.74,
+          "t1": 109.12
+        }
+      ]
+    }
+  }
+}
