@@ -1,0 +1,775 @@
+{
+  "book": "4B",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Clean Industry and Rooftop Air Gardens",
+      "duration_sec": 74.5,
+      "model": "gemini-3.1-flash-live-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Clean Industry and Rooftop Air Gardens",
+          "t0": 0.0,
+          "t1": 2.8
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "During July heat waves, tar roofs bake in sunshine and warm rooms below.",
+          "t0": 2.8,
+          "t1": 8.02
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Smoke and street traffic can also add thick, gray dust pollution to town air.",
+          "t0": 8.02,
+          "t1": 11.46
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "To protect the city environment, builders now turn flat roofs into parks!",
+          "t0": 11.46,
+          "t1": 18.66
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Town planners pursue an innovative design built from snap-in plant trays.",
+          "t0": 18.66,
+          "t1": 21.64
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Trays let rooftop gardens evolve without bending building beams underneath.",
+          "t0": 21.64,
+          "t1": 26.32
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Whenever school boards invest in roof plants, upstairs rooms feel cool relief!",
+          "t0": 26.32,
+          "t1": 32.1
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Thick, green leaves shade the roof slab and cut fan power in summer.",
+          "t0": 32.1,
+          "t1": 37.66
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soil trays also soak up storm rain before water floods street drains.",
+          "t0": 37.66,
+          "t1": 42.32
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Even baking and food industry plants now grow fresh herbs across roofs.",
+          "t0": 42.32,
+          "t1": 46.56
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "For three weeks, Gideon and Iris checked heat gauges on two school halls, where one hall had tar and the library held planted trays.",
+          "t0": 46.56,
+          "t1": 55.02
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their Friday bar chart pointed straight toward one clear conclusion!",
+          "t0": 55.02,
+          "t1": 59.12
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Planted roofs stayed thirty degrees cooler than bare tar under noon sun.",
+          "t0": 59.12,
+          "t1": 63.68
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Monday morning, Principal Cole made a proud, happy announcement to every class.",
+          "t0": 63.98,
+          "t1": 69.48
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Science clubs will plant native, hardy flowers across the gym roof in April!",
+          "t0": 69.48,
+          "t1": 74.5
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Decomposers, Minerals, and Desert Dunes",
+      "duration_sec": 85.5,
+      "model": "gemini-3.8-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Decomposers, Minerals, and Desert Dunes",
+          "t0": 0.0,
+          "t1": 3.94
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At noon, a desert sand dune looks empty beneath noon sunshine.",
+          "t0": 3.94,
+          "t1": 9.04
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Steady gusts push sand grains uphill so ridges migrate slowly eastward!",
+          "t0": 9.04,
+          "t1": 15.18
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Yet dig six inches underground, and damp sand shelters active life.",
+          "t0": 15.18,
+          "t1": 20.82
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Whenever dry stems fall, beetles and fungi work as a decomposer crew.",
+          "t0": 20.82,
+          "t1": 24.98
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "They break dead bark down and return every mineral to desert soil!",
+          "t0": 24.98,
+          "t1": 29.7
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Moss crusts build a firm foundation that keeps sand off highways.",
+          "t0": 29.7,
+          "t1": 35.12
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "If hikers trample that crust, grass patches quickly decrease across the valley.",
+          "t0": 35.12,
+          "t1": 42.58
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "After rare spring showers, white lilies emerge overnight across valley flats!",
+          "t0": 42.58,
+          "t1": 48.84
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Once sunset cools the air, kangaroo rats hop outside to gather seeds while dew drops give beetles water.",
+          "t0": 48.84,
+          "t1": 56.96
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Winds sometimes uncover a clay artifact along dry creek beds.",
+          "t0": 56.96,
+          "t1": 60.36
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Park rangers map those finds and assure guests that camp sites stay safe.",
+          "t0": 60.36,
+          "t1": 67.4
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During field camp, Jonah and Clara checked sand grains beneath a hand lens.",
+          "t0": 67.4,
+          "t1": 73.6
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Clear quartz and dark basalt proved those grains washed down from peaks!",
+          "t0": 73.6,
+          "t1": 78.6
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Walking on raised paths saves soil crusts so desert valleys bloom each spring.",
+          "t0": 78.9,
+          "t1": 85.5
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Arctic Phenomena and Ice-Core Timelines",
+      "duration_sec": 65.66,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Arctic Phenomena and Ice-Core Timelines",
+          "t0": 0.0,
+          "t1": 2.96
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On winter nights across the arctic north, ribbons dance overhead!",
+          "t0": 2.96,
+          "t1": 6.04
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sailors wondered what produced that bright night sky phenomenon.",
+          "t0": 6.04,
+          "t1": 11.42
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Physics labs traced those curtains to sun bits meeting gases miles up.",
+          "t0": 11.42,
+          "t1": 15.7
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "From a cliff viewpoint in Norway, cameras record their reflection on bay ice.",
+          "t0": 15.7,
+          "t1": 18.06
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Working in winter storms requires station architecture built on posts.",
+          "t0": 18.06,
+          "t1": 24.44
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Raising floors off snow keeps room heat from melting ice beneath camp!",
+          "t0": 24.44,
+          "t1": 26.88
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Out across the glacier, crews bolt down an array of wind meters and drills.",
+          "t0": 26.88,
+          "t1": 32.72
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Drills pull up ice tubes preserving a timeline of winters long ago while each snow layer presses down into ice.",
+          "t0": 32.72,
+          "t1": 38.72
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Air bubbles locked inside ice are essential clues for climate chemists!",
+          "t0": 38.72,
+          "t1": 42.64
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Testing gas inside each bubble lets teams decode what filled ancient skies.",
+          "t0": 42.64,
+          "t1": 46.78
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Gray ash rings even mark the exact summer when volcanoes blew!",
+          "t0": 46.78,
+          "t1": 50.66
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During science club, Iris and Gideon matched an ice chart with tree rings.",
+          "t0": 50.66,
+          "t1": 54.74
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both students aspire to visit a snow camp after finishing college.",
+          "t0": 54.74,
+          "t1": 58.32
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Deep, clear glacier sheets keep Earth's weather diary down to solid rock!",
+          "t0": 58.62,
+          "t1": 65.66
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Archeologists and Ancient Clay Formats",
+      "duration_sec": 80.762,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Archeologists and Ancient Clay Formats",
+          "t0": 0.0,
+          "t1": 2.92
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before lifting one scoop of dirt, each archeologist stakes a string grid outdoors.",
+          "t0": 2.92,
+          "t1": 9.12
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Logging the exact depth of pottery matters just as much as the clay!",
+          "t0": 9.12,
+          "t1": 13.56
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Once brushing ends, helpers bag pieces promptly so number tags never mix, and sketches record where each handle rested.",
+          "t0": 13.56,
+          "t1": 22.0
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Jar handles often look plain during the first phase of a summer dig.",
+          "t0": 22.0,
+          "t1": 26.52
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Inside the lab tent, lenses enlarge tiny rim stamps onto a wall screen!",
+          "t0": 26.52,
+          "t1": 31.88
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Matching seal prints show a close similarity between harbor towns miles apart.",
+          "t0": 31.88,
+          "t1": 36.94
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Such matches help teams determine how far wooden merchant boats once traded!",
+          "t0": 36.94,
+          "t1": 42.14
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Counting storage jars in cellars shows the magnitude of winter grain stores.",
+          "t0": 42.14,
+          "t1": 47.74
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Chemists test inner walls to see which food ingredient once filled each jar.",
+          "t0": 47.74,
+          "t1": 52.74
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Traces of honey, olive oil, and grain survive in clay pores for centuries!",
+          "t0": 52.74,
+          "t1": 58.18
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Island potters today still shape water jugs on traditional stone wheels.",
+          "t0": 58.18,
+          "t1": 63.28
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Thursday, Professor Cole showed Jonah and Clara two scanned rim seals.",
+          "t0": 63.28,
+          "t1": 68.581
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both handles came from one kiln along a sunny, blue Greek bay!",
+          "t0": 68.881,
+          "t1": 74.641
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Careful, neat grid notes turn clay pieces into chapters of sea trade.",
+          "t0": 74.641,
+          "t1": 80.761
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Mountain Observatories and Clean Waterways",
+      "duration_sec": 76.36,
+      "model": "gemini-4-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Mountain Observatories and Clean Waterways",
+          "t0": 0.0,
+          "t1": 3.18
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Why do major astronomy domes stand on peaks far above valley towns?",
+          "t0": 3.18,
+          "t1": 8.7
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Beside a river waterway, evening mist hangs in air and blurs starlight.",
+          "t0": 8.7,
+          "t1": 13.26
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Even one cloud droplet can bend faint rays arriving from space!",
+          "t0": 13.26,
+          "t1": 17.02
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Above cloud beds, mountain air lets star clusters look crisp and brilliant.",
+          "t0": 17.02,
+          "t1": 22.02
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside the dome, a post column anchors the mirror straight into bedrock.",
+          "t0": 22.02,
+          "t1": 27.7
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Mirrors swell in afternoon sun and contract when midnight frost drops!",
+          "t0": 27.7,
+          "t1": 33.68
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Pumps circulate chill water through pipes to hold the mirror curve even while motors turn the roof slit slowly.",
+          "t0": 33.68,
+          "t1": 40.56
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Whenever wind storms trigger a wire surge, switches guard drive motors.",
+          "t0": 40.56,
+          "t1": 46.32
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Sky watchers need steady endurance to log comets from sunset until dawn!",
+          "t0": 46.32,
+          "t1": 51.06
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Valley towns now implement hooded street lamps along main roads.",
+          "t0": 51.06,
+          "t1": 53.66
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Aiming street glow down saves power while keeping summit skies dark.",
+          "t0": 53.66,
+          "t1": 61.46
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Last Friday evening, Clara and Gideon visited a hilltop dome before dusk.",
+          "t0": 61.46,
+          "t1": 66.24
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Eighteen mirror tiles tilted together like one smooth, bright bowl!",
+          "t0": 66.24,
+          "t1": 70.69
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Teamwork between dark valleys and summit domes opens clear views of space.",
+          "t0": 70.99,
+          "t1": 76.36
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Mapping Shipwrecks with Sound and Magnets",
+      "duration_sec": 78.43,
+      "model": "gemini-3.1-flash-live-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Mapping Shipwrecks with Sound and Magnets",
+          "t0": 0.0,
+          "t1": 3.1
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Centuries of wild, winter storms have buried many a shipwreck beneath harbor sandbars.",
+          "t0": 3.1,
+          "t1": 10.2
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before survey boats venture offshore, teams read port logs to pick zones.",
+          "t0": 10.2,
+          "t1": 15.42
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Boats tow a detector on a cable to sense iron anchors under mud!",
+          "t0": 15.42,
+          "t1": 18.6
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sound beams send a map transmission up wires to deck screens while echoes trace hull ribs on the sea bed.",
+          "t0": 18.6,
+          "t1": 25.32
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Early sea divers helped pioneer cameras and air hoses for bay mapping.",
+          "t0": 25.32,
+          "t1": 29.84
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before teams excavate one plank, tank space is the primary criterion!",
+          "t0": 29.84,
+          "t1": 35.82
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Oak timbers crack in air unless freshwater pools draw ocean salt out.",
+          "t0": 35.82,
+          "t1": 40.8
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Leaving fragile, old hulls under mud often guards wood better than lifting it.",
+          "t0": 40.8,
+          "t1": 47.94
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Robot arms built with wrist flexibility film crates without bumping planks.",
+          "t0": 47.94,
+          "t1": 51.1
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Lab tests check which metal element coats coins recovered from the hold.",
+          "t0": 51.1,
+          "t1": 57.56
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Each mapped vessel makes a fine, lasting contribution to port museums!",
+          "t0": 57.56,
+          "t1": 62.78
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During club hour, Jonah and Iris scanned a sand tray hiding three bolts.",
+          "t0": 62.78,
+          "t1": 67.4
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their meter beeped over every bolt before brushes touched the dry sand!",
+          "t0": 67.7,
+          "t1": 72.78
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Sound mapping lets teams study sunken ships while keeping coral reefs safe.",
+          "t0": 72.78,
+          "t1": 78.43
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,727 @@
+{
+  "book": "3B",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Rainforest Layers and Hidden Camouflage",
+      "duration_sec": 58.35,
+      "model": "gemini-3.1-flash-live-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Rainforest Layers and Hidden Camouflage",
+          "t0": 0.0,
+          "t1": 2.78
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Rain and sun make a forest ecosystem burst with life all year!",
+          "t0": 2.78,
+          "t1": 6.14
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Branches weave a roof of foliage two hundred feet above the ground.",
+          "t0": 6.14,
+          "t1": 11.18
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High in the sun, figs and nuts grow abundant for birds and monkeys.",
+          "t0": 11.18,
+          "t1": 14.02
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Parrots with vibrant, green wings flash across tree tops right after dawn!",
+          "t0": 14.02,
+          "t1": 19.68
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lower down in shade, hiding quietly keeps frogs safe every day.",
+          "t0": 19.68,
+          "t1": 22.24
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tree frogs use camouflage to blend in against wet bark on stems.",
+          "t0": 22.24,
+          "t1": 26.02
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Hawks glide right past without spotting one frog resting on a branch!",
+          "t0": 26.02,
+          "t1": 30.22
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "After sunset, climbing vines open each white blossom to the night air.",
+          "t0": 30.22,
+          "t1": 33.62
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Bats sip juice from the cups and carry pollen from tree to tree.",
+          "t0": 33.62,
+          "t1": 38.56
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Those nightly visits bring a rich, sweet harvest of figs every month!",
+          "t0": 38.56,
+          "t1": 42.32
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During science club, Nadia and Lucas drew a forest diagram on paper, matching tree tops with ferns on the damp floor.",
+          "t0": 42.32,
+          "t1": 48.58
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their chart showed one clear outcome whenever rangers save shade trees.",
+          "t0": 48.58,
+          "t1": 53.2
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Saving the leaf roof keeps homes safe for frogs and birds below!",
+          "t0": 53.5,
+          "t1": 58.35
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Steamboats Along Freshwater Rivers",
+      "duration_sec": 76.17,
+      "model": "gemini-3.8-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Steamboats Along Freshwater Rivers",
+          "t0": 0.0,
+          "t1": 2.86
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before trains crossed Ohio, freshwater rivers served as main roads for towns.",
+          "t0": 2.86,
+          "t1": 8.88
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Rafts drifted south with ease, yet pushing cargo north against currents took weeks!",
+          "t0": 8.88,
+          "t1": 15.16
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Building the river steamboat brought a rapid transition in valley trips.",
+          "t0": 15.16,
+          "t1": 21.1
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Boiling water inside tanks sent steam rushing through pipes to the stern.",
+          "t0": 21.1,
+          "t1": 26.28
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Steam spun a massive, red wheel that pushed boats upstream with ease!",
+          "t0": 26.28,
+          "t1": 31.74
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "A roof horn was audible for three miles around river bends.",
+          "t0": 31.74,
+          "t1": 36.56
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Hearing that horn brought farm carts down to the pier with grain.",
+          "t0": 36.56,
+          "t1": 40.68
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Deck crews stacked flour barrels and each wood container in rows on deck.",
+          "t0": 40.68,
+          "t1": 46.2
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Thick, heavy tarps kept river moisture out of grain and flour sacks.",
+          "t0": 46.2,
+          "t1": 51.48
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Captains read water ripples well so mud bars never made a barrier!",
+          "t0": 51.48,
+          "t1": 56.54
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Weekly trips helped promote trade between country farms and port towns.",
+          "t0": 56.54,
+          "t1": 61.54
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday, Tessa and Simon visited an authentic boat from 1880 and watched an iron rod spin the wheel above waves.",
+          "t0": 61.54,
+          "t1": 70.64
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Paddle boats joined farm valleys years before paved roads crossed the land!",
+          "t0": 70.94,
+          "t1": 76.17
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Helping Sea Creatures at the Rescue Aquarium",
+      "duration_sec": 58.01,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Helping Sea Creatures at the Rescue Aquarium",
+          "t0": 0.0,
+          "t1": 3.22
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "After winter storms, rangers bring cold sea turtles to the bay aquarium.",
+          "t0": 3.22,
+          "t1": 8.14
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside the care hall, Doctor Clark works as head curator for the tanks.",
+          "t0": 8.14,
+          "t1": 12.56
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Warm pools help revive turtles found resting on beach sand after gales!",
+          "t0": 12.56,
+          "t1": 16.9
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each Saturday morning, one volunteer helps weigh fish in buckets for meals.",
+          "t0": 16.9,
+          "t1": 18.56
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next door in glass, an octopus stretches out one long tentacle.",
+          "t0": 18.56,
+          "t1": 22.96
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Suction cups let it open clams and climb up tank walls with ease!",
+          "t0": 22.96,
+          "t1": 25.82
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tessa asked how crews guard endangered otters along the coast.",
+          "t0": 25.82,
+          "t1": 29.62
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Doctor Clark pointed to a wall map to clarify where otters feed.",
+          "t0": 29.62,
+          "t1": 35.92
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Divers plant kelp stems to restore food on a rock plateau while crabs and fish move back among the stems.",
+          "t0": 35.92,
+          "t1": 41.42
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Once a turtle swims well, vets pick a suitable, calm cove.",
+          "t0": 41.42,
+          "t1": 43.28
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Sea grass beds give healed turtles a safe, clean home in the bay!",
+          "t0": 43.28,
+          "t1": 48.6
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Simon counted three turtles swimming out past the bell buoy toward waves.",
+          "t0": 48.6,
+          "t1": 52.51
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Guests leave the hall knowing how clean sand helps sea life thrive!",
+          "t0": 52.81,
+          "t1": 58.01
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Finding North Under Wilderness Stars",
+      "duration_sec": 65.69,
+      "model": "gemini-3.1-flash-live-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Finding North Under Wilderness Stars",
+          "t0": 0.0,
+          "t1": 2.72
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Miles from town lamps, wilderness skies shine with stars above the pines!",
+          "t0": 2.72,
+          "t1": 8.2
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before camp, Nadia and Lucas watched a space documentary at school.",
+          "t0": 8.2,
+          "t1": 13.18
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At dusk, hikers checked their log structure beside a quiet field.",
+          "t0": 13.18,
+          "t1": 17.86
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Firewood and wool wraps gave sufficient warmth on cold nights outdoors.",
+          "t0": 17.86,
+          "t1": 22.82
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon after supper, owls began to awaken in spruce trees.",
+          "t0": 22.82,
+          "t1": 27.24
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Above a jagged, dark ridge, seven stars formed the handle and cup of the dipper!",
+          "t0": 27.24,
+          "t1": 33.16
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lucas raised his hand to inquire how captains steered ships at sea.",
+          "t0": 33.16,
+          "t1": 35.88
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Mister Grant drew a bold line through the cup's two front stars.",
+          "t0": 35.88,
+          "t1": 40.8
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tracing that line upward five lengths pointed straight to the North Star!",
+          "t0": 40.8,
+          "t1": 46.14
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "While star groups turn all night, that single star holds its spot.",
+          "t0": 46.14,
+          "t1": 50.92
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Drawing clear, exact sky charts took intelligent watching by sailors at sea!",
+          "t0": 50.92,
+          "t1": 56.38
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Nadia drew the cup and arrow inside her trail notebook by lamp light.",
+          "t0": 56.38,
+          "t1": 61.1
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even when lamps fade, star shapes still guide hikers back to camp!",
+          "t0": 61.1,
+          "t1": 65.69
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "From Caterpillar to Monarch Chrysalis",
+      "duration_sec": 70.84,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "From Caterpillar to Monarch Chrysalis",
+          "t0": 0.0,
+          "t1": 3.08
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each fall, school clubs join a park survey of monarch wings.",
+          "t0": 3.08,
+          "t1": 7.86
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Tessa and Simon walk past fence timber to check milkweed stems in rows.",
+          "t0": 7.86,
+          "t1": 12.96
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Under one leaf hangs a green chrysalis marked with dots!",
+          "t0": 12.96,
+          "t1": 17.38
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Students inspect that case each morning on a strict schedule.",
+          "t0": 17.38,
+          "t1": 22.14
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "By day ten, wings show right through the thin, clear shell!",
+          "t0": 22.14,
+          "t1": 27.02
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Once wings dry stiff in air, monarchs fly south and overcome wind.",
+          "t0": 27.02,
+          "t1": 32.78
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When flyers rest on blooms, drops of juice help their wings recover!",
+          "t0": 32.78,
+          "t1": 38.2
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "How can bugs lighter than a coin fly two thousand miles south?",
+          "t0": 38.2,
+          "t1": 42.96
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Helpers press light tags onto wings, and those tags give clear evidence of how far one bug flies!",
+          "t0": 42.96,
+          "t1": 50.56
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When students mail tag numbers in, labs calculate miles flown each day.",
+          "t0": 50.56,
+          "t1": 55.56
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Class notes convey those trip maps to schools across the south.",
+          "t0": 55.56,
+          "t1": 60.74
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Planting blooms in town parks gives flyers food along the long road!",
+          "t0": 60.74,
+          "t1": 65.84
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Garden beds can link green, safe parks across the land every fall.",
+          "t0": 65.84,
+          "t1": 70.84
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Tracking Plankton and Ocean Migrations",
+      "duration_sec": 61.24,
+      "model": "gemini-3.8-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Tracking Plankton and Ocean Migrations",
+          "t0": 0.0,
+          "t1": 2.64
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At dawn on a tranquil bay, our boat began a sea expedition.",
+          "t0": 2.64,
+          "t1": 6.0
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Nadia lifted binoculars to spot whale spouts past the outer reef!",
+          "t0": 6.0,
+          "t1": 10.38
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Why do humpback whales make a long migration north every June?",
+          "t0": 10.38,
+          "t1": 14.72
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "That clue floats unseen inside each drop of bay water!",
+          "t0": 14.72,
+          "t1": 18.24
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Doctor Clark pulled a silk net and filled a glass cylinder on deck.",
+          "t0": 18.24,
+          "t1": 22.44
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "To bare eyes, water in the tube looked clean and transparent.",
+          "t0": 22.44,
+          "t1": 26.58
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Under a lens, hundreds of drifting plankton became visible at once!",
+          "t0": 26.58,
+          "t1": 31.32
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Like an astronomer grinding glass for stars, lens makers opened tiny worlds.",
+          "t0": 31.32,
+          "t1": 37.1
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Sea plants soak up sun all day to make food, while counting boxes on a slide gives a simple, quick method for labs.",
+          "t0": 37.1,
+          "t1": 42.46
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Schools of shrimp eat those plants, and whales scoop up the shrimp!",
+          "t0": 42.46,
+          "t1": 49.54
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Without tiny sea plants, ocean whales could not find summer meals.",
+          "t0": 49.54,
+          "t1": 53.22
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Lucas showed how northern bays feed whales from June until fall!",
+          "t0": 53.22,
+          "t1": 57.02
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Checking one drop of bay water explains journeys across the wide sea.",
+          "t0": 57.02,
+          "t1": 61.24
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,679 @@
+{
+  "book": "2B",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Kelp Forests and Ocean Divers",
+      "duration_sec": 59.61,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Kelp Forests and Ocean Divers",
+          "t0": 0.0,
+          "t1": 2.56
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Along the coast, kelp grows up from rocks in shallow water near shore.",
+          "t0": 2.56,
+          "t1": 7.22
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Like trees in woods, blades make a home in the sea for crabs and fish!",
+          "t0": 7.22,
+          "t1": 12.16
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each stem has hollow bulbs that pull blades up toward the sun.",
+          "t0": 12.16,
+          "t1": 16.48
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sun helps leaves make food and put fresh oxygen into the sea all day!",
+          "t0": 16.48,
+          "t1": 21.28
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "On Saturday, Clara and Owen watch one diver step off the boat deck.",
+          "t0": 21.28,
+          "t1": 26.14
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Coach Reed wears a rubber suit with a warm, snug layer inside.",
+          "t0": 26.14,
+          "t1": 30.24
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "He swims down a narrow gap where stems sway back and forth in the tide.",
+          "t0": 30.24,
+          "t1": 34.7
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Wide, green blades trap water inside so fish can hide from sharks!",
+          "t0": 34.7,
+          "t1": 37.74
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Up on top of the bay, otters wrap in kelp and relax on the waves.",
+          "t0": 37.74,
+          "t1": 43.74
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Coach Reed clips a small sensor onto a rock near the sand floor.",
+          "t0": 43.74,
+          "t1": 47.8
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "That tool checks water heat each hour from June until fall comes, while Clara writes the numbers down.",
+          "t0": 47.8,
+          "t1": 54.03
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Kelp beds keep coast bays clean and safe for fish all through the year!",
+          "t0": 54.33,
+          "t1": 59.61
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Morning Fog at the Harbor Market",
+      "duration_sec": 58.55,
+      "model": "gemini-4-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Morning Fog at the Harbor Market",
+          "t0": 0.0,
+          "t1": 2.48
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Right at dawn, white fog rolls across the pier by the bay.",
+          "t0": 2.48,
+          "t1": 6.88
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Gulls surround the boats while crews carry wood boxes up to the town market!",
+          "t0": 6.88,
+          "t1": 11.76
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Miles and Ruby walk down to help Mister Grant set up his fruit stand.",
+          "t0": 11.76,
+          "t1": 16.38
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, they fasten tent ropes to hooks so wind gusts cannot lift the roof.",
+          "t0": 16.38,
+          "t1": 19.38
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, Ruby helps examine figs and plums packed inside each wood box.",
+          "t0": 19.38,
+          "t1": 24.48
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Shoppers smile when they see that each peach on top is soft and ripe!",
+          "t0": 24.48,
+          "t1": 28.84
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Out on the bay, captains end their night journey home to port.",
+          "t0": 28.84,
+          "t1": 32.66
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "One fisherman opens his net to release small, brown crabs back into the waves.",
+          "t0": 32.66,
+          "t1": 39.82
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Letting crabs grow helps sea life stay strong year after year!",
+          "t0": 39.82,
+          "t1": 43.52
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "By eight o'clock, sun warms the pier with a rapid shift in light.",
+          "t0": 43.52,
+          "t1": 47.52
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mist lifts off the pier, and blue waves shine in the bay while families fill bags with bread and fish.",
+          "t0": 47.52,
+          "t1": 53.4
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Helping near the boats shows children how ports feed our whole town!",
+          "t0": 53.7,
+          "t1": 58.55
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Inside a Research Submarine",
+      "duration_sec": 63.76,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Inside a Research Submarine",
+          "t0": 0.0,
+          "t1": 2.38
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "How do sea teams visit spots too deep for swimmers to reach?",
+          "t0": 2.38,
+          "t1": 6.88
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Crews climb down a stair inside a yellow, round submarine at the dock!",
+          "t0": 6.88,
+          "t1": 12.42
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before closing the top hatch, pilots test all their gear and equipment.",
+          "t0": 12.42,
+          "t1": 17.92
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On the cabin wall, a spiral dial and gauge show air and depth.",
+          "t0": 17.92,
+          "t1": 22.84
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Sound clicks bounce off rock walls to warn the crew before cliffs get close!",
+          "t0": 22.84,
+          "t1": 28.54
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Down on the sea bed sits the rim of an old, wide crater.",
+          "t0": 28.54,
+          "t1": 32.74
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Springs under the floor make salt bits dissolve into the water.",
+          "t0": 32.74,
+          "t1": 38.0
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Bright lamps on the nose attract shrimp right up to the glass!",
+          "t0": 38.0,
+          "t1": 42.58
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "One tall spire stands as a clear, helpful landmark along the path.",
+          "t0": 42.58,
+          "t1": 47.62
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Back on the warm deck, Clara sets sea drops in a dish in the sun.",
+          "t0": 47.62,
+          "t1": 52.66
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Noon heat makes drops evaporate and leaves white salt behind in the dish!",
+          "t0": 52.66,
+          "t1": 58.48
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Checking drops in class shows kids what salts hide miles under the waves.",
+          "t0": 58.48,
+          "t1": 63.76
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Tracking Caribou Across the Tundra",
+      "duration_sec": 57.68,
+      "model": "gemini-3.1-flash-live-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Tracking Caribou Across the Tundra",
+          "t0": 0.0,
+          "t1": 2.76
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each fall in the north, deer meet in a big herd to walk south.",
+          "t0": 2.76,
+          "t1": 7.12
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Hundreds follow a dirt trail across hills and grass plains together!",
+          "t0": 7.12,
+          "t1": 11.78
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each deer holds a steady pace for fifteen miles every day.",
+          "t0": 11.78,
+          "t1": 15.94
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Wide, strong hooves work like paddles to help swimmers steer across creeks.",
+          "t0": 15.94,
+          "t1": 21.16
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When hawks soar high up, calves stay right beside their moms.",
+          "t0": 21.16,
+          "t1": 25.86
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Gusts of wind scatter dry, brown leaves before a snowstorm hits the hills!",
+          "t0": 25.86,
+          "t1": 30.94
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Thick fur holds heat inside so calves stay warm in the wind.",
+          "t0": 30.94,
+          "t1": 35.02
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Up at a steep pass, animal expert Mister Grant counts the moving line.",
+          "t0": 35.02,
+          "t1": 39.78
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Owen and Ruby watch well through glasses from a tent camp.",
+          "t0": 39.78,
+          "t1": 43.78
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both kids admire how moms guide calves right past mud!",
+          "t0": 43.78,
+          "t1": 47.7
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Neck tags send map dots back so road crews keep bridges open and clear.",
+          "t0": 47.7,
+          "t1": 52.58
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Safe paths let the animals reach pine woods in peace before winter snow falls!",
+          "t0": 52.58,
+          "t1": 57.68
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "How Buildings Ride Out an Earthquake",
+      "duration_sec": 62.24,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "How Buildings Ride Out an Earthquake",
+          "t0": 0.0,
+          "t1": 2.9
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "No team can predict the exact hour an earthquake will start.",
+          "t0": 2.9,
+          "t1": 7.28
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Even so, ground tools send a fast, clear message right on time!",
+          "t0": 7.28,
+          "t1": 11.98
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Phones and loud bells receive that sound so children drop under desks.",
+          "t0": 11.98,
+          "t1": 18.48
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Along school stairs, a handrail helps walkers keep their feet on steps.",
+          "t0": 18.48,
+          "t1": 22.8
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "How do builders keep tall, strong towers up when rock shakes below?",
+          "t0": 22.8,
+          "t1": 27.46
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "In lab class, Miles and Clara bolt wood blocks onto a platform.",
+          "t0": 27.46,
+          "t1": 31.82
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "First, they stack a stiff tower with zero pads under its base.",
+          "t0": 31.82,
+          "t1": 37.74
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "As soon as the board jerks, the top blocks fall right off!",
+          "t0": 37.74,
+          "t1": 42.2
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Next, they set a steel frame on base pads so the tower slides while the board shakes.",
+          "t0": 42.2,
+          "t1": 48.72
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Clara writes down each test detail inside her class pad.",
+          "t0": 48.72,
+          "t1": 52.76
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Her neat notes describe and explain why base pads save homes and schools.",
+          "t0": 52.76,
+          "t1": 57.78
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Lab tests help crews keep towns safe whenever Earth moves!",
+          "t0": 57.78,
+          "t1": 62.24
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Painting a Town History Mural",
+      "duration_sec": 51.08,
+      "model": "gemini-3.8-live",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Painting a Town History Mural",
+          "t0": 0.0,
+          "t1": 2.08
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "This month our art club painted a wall mural beside the town hall!",
+          "t0": 2.08,
+          "t1": 5.32
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, our group visited a hall exhibit of old port photos.",
+          "t0": 5.32,
+          "t1": 9.56
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Wood carts once rolled across a green, wide meadow toward the docks.",
+          "t0": 9.56,
+          "t1": 15.58
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sailors watched the high sea tide rise before pulling boats into port.",
+          "t0": 15.58,
+          "t1": 18.32
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Workers helped construct a wood stand along the brick wall outdoors.",
+          "t0": 18.32,
+          "t1": 20.22
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Ruby held a clean funnel to pour blue paint into glass jars.",
+          "t0": 20.22,
+          "t1": 24.26
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Students drew chalk boxes to arrange boats, hills, and pines in rows.",
+          "t0": 24.26,
+          "t1": 28.26
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Owen painted white lines to show the motion of bay waves!",
+          "t0": 28.26,
+          "t1": 32.72
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Whenever clouds hid the sun, painters stopped to adjust their paint shades.",
+          "t0": 32.72,
+          "t1": 37.64
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At dusk, Coach Reed flipped a wall switch to test two lamps.",
+          "t0": 37.64,
+          "t1": 43.32
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Warm, bright beams of light made our boats and bay hills shine!",
+          "t0": 43.32,
+          "t1": 46.46
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Happy families clapped on Sunday because paintings turn a wall into a story for all.",
+          "t0": 46.46,
+          "t1": 51.08
+        }
+      ]
+    }
+  }
+}

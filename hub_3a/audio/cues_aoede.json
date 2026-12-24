@@ -143,137 +143,6 @@
         }
       ]
     },
-    "u3": {
-      "audio": "u3_story_100x.mp3",
-      "unit": 3,
-      "title": "The Stone City in the Clouds",
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts",
-      "duration": 83.461,
-      "source_mode": "gemini_aoede_natural_v32",
-      "sentences": [
-        {
-          "idx": 0,
-          "p_idx": 0,
-          "kind": "subhead",
-          "text": "The Stone City in the Clouds",
-          "t0": 0.0,
-          "t1": 2.7
-        },
-        {
-          "idx": 1,
-          "p_idx": 1,
-          "kind": "sentence",
-          "text": "High in the mountains of Peru sits a famous old stone city.",
-          "t0": 2.7,
-          "t1": 7.94
-        },
-        {
-          "idx": 2,
-          "p_idx": 1,
-          "kind": "sentence",
-          "text": "It rests on a green ridge beside a tall rocky peak.",
-          "t0": 7.94,
-          "t1": 11.32
-        },
-        {
-          "idx": 3,
-          "p_idx": 1,
-          "kind": "sentence",
-          "text": "Hundreds of years ago, workers cut big blocks of stone by hand.",
-          "t0": 11.32,
-          "t1": 15.7
-        },
-        {
-          "idx": 4,
-          "p_idx": 1,
-          "kind": "sentence",
-          "text": "Every block fit so well that the walls still stand strong today!",
-          "t0": 15.7,
-          "t1": 20.44
-        },
-        {
-          "idx": 5,
-          "p_idx": 2,
-          "kind": "sentence",
-          "text": "Each year, walkers in a hiking club ride a train up the river valley.",
-          "t0": 20.44,
-          "t1": 26.66
-        },
-        {
-          "idx": 6,
-          "p_idx": 2,
-          "kind": "sentence",
-          "text": "Next, they climb a winding trail toward the main gate.",
-          "t0": 26.66,
-          "t1": 31.44
-        },
-        {
-          "idx": 7,
-          "p_idx": 2,
-          "kind": "sentence",
-          "text": "Before starting, each hiker clicks the metal clasp on a bag shut.",
-          "t0": 31.44,
-          "t1": 35.0
-        },
-        {
-          "idx": 8,
-          "p_idx": 2,
-          "kind": "sentence",
-          "text": "Everyone takes cautious steps when morning mist makes the stairs wet.",
-          "t0": 35.0,
-          "t1": 42.36
-        },
-        {
-          "idx": 9,
-          "p_idx": 3,
-          "kind": "sentence",
-          "text": "Inside the town, stone steps connect the lower farms to the upper homes.",
-          "t0": 42.36,
-          "t1": 47.78
-        },
-        {
-          "idx": 10,
-          "p_idx": 3,
-          "kind": "sentence",
-          "text": "Builders long ago also carved a narrow rock channel through the streets.",
-          "t0": 47.78,
-          "t1": 52.64
-        },
-        {
-          "idx": 11,
-          "p_idx": 3,
-          "kind": "sentence",
-          "text": "Fresh spring water still runs down that stone path!",
-          "t0": 52.64,
-          "t1": 56.56
-        },
-        {
-          "idx": 12,
-          "p_idx": 4,
-          "kind": "sentence",
-          "text": "At the top wall, hikers stop for a brief rest and drink water.",
-          "t0": 56.56,
-          "t1": 61.02
-        },
-        {
-          "idx": 13,
-          "p_idx": 4,
-          "kind": "sentence",
-          "text": "They glance up at the wide blue sky above the ridge.",
-          "t0": 61.02,
-          "t1": 65.171
-        },
-        {
-          "idx": 14,
-          "p_idx": 4,
-          "kind": "sentence",
-          "text": "There they see the clear outline of stone roofs while mountain birds dive through the clouds.",
-          "t0": 65.471,
-          "t1": 83.461
-        }
-      ]
-    },
     "u2": {
       "audio": "u2_story_100x.mp3",
       "unit": 2,
@@ -402,6 +271,137 @@
           "text": "One rover worked ten years longer than planned, making it a great bargain for space study!",
           "t0": 56.231,
           "t1": 75.091
+        }
+      ]
+    },
+    "u3": {
+      "audio": "u3_story_100x.mp3",
+      "unit": 3,
+      "title": "The Stone City in the Clouds",
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts",
+      "duration": 83.461,
+      "source_mode": "gemini_aoede_natural_v32",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "The Stone City in the Clouds",
+          "t0": 0.0,
+          "t1": 2.7
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High in the mountains of Peru sits a famous old stone city.",
+          "t0": 2.7,
+          "t1": 7.94
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "It rests on a green ridge beside a tall rocky peak.",
+          "t0": 7.94,
+          "t1": 11.32
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Hundreds of years ago, workers cut big blocks of stone by hand.",
+          "t0": 11.32,
+          "t1": 15.7
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every block fit so well that the walls still stand strong today!",
+          "t0": 15.7,
+          "t1": 20.44
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Each year, walkers in a hiking club ride a train up the river valley.",
+          "t0": 20.44,
+          "t1": 26.66
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, they climb a winding trail toward the main gate.",
+          "t0": 26.66,
+          "t1": 31.44
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before starting, each hiker clicks the metal clasp on a bag shut.",
+          "t0": 31.44,
+          "t1": 35.0
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Everyone takes cautious steps when morning mist makes the stairs wet.",
+          "t0": 35.0,
+          "t1": 42.36
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Inside the town, stone steps connect the lower farms to the upper homes.",
+          "t0": 42.36,
+          "t1": 47.78
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Builders long ago also carved a narrow rock channel through the streets.",
+          "t0": 47.78,
+          "t1": 52.64
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Fresh spring water still runs down that stone path!",
+          "t0": 52.64,
+          "t1": 56.56
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "At the top wall, hikers stop for a brief rest and drink water.",
+          "t0": 56.56,
+          "t1": 61.02
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "They glance up at the wide blue sky above the ridge.",
+          "t0": 61.02,
+          "t1": 65.171
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "There they see the clear outline of stone roofs while mountain birds dive through the clouds.",
+          "t0": 65.471,
+          "t1": 83.461
         }
       ]
     },
@@ -835,17 +835,17 @@
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
-    "u1_w06": {
-      "audio": "u1_w06.mp3",
-      "word": "value",
-      "duration": 24.971,
-      "voice": "Aoede",
-      "model": "gemini-2.5-flash-preview-tts"
-    },
     "u1_w07": {
       "audio": "u1_w07.mp3",
       "word": "flap",
       "duration": 24.251,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts"
+    },
+    "u1_w06": {
+      "audio": "u1_w06.mp3",
+      "word": "value",
+      "duration": 24.971,
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
@@ -856,17 +856,17 @@
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
-    "u1_w09": {
-      "audio": "u1_w09.mp3",
-      "word": "trim",
-      "duration": 21.491,
-      "voice": "Aoede",
-      "model": "gemini-2.5-flash-preview-tts"
-    },
     "u1_w10": {
       "audio": "u1_w10.mp3",
       "word": "balance",
       "duration": 22.771,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts"
+    },
+    "u1_w09": {
+      "audio": "u1_w09.mp3",
+      "word": "trim",
+      "duration": 21.491,
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
@@ -947,17 +947,17 @@
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
-    "u3_w03": {
-      "audio": "u3_w03.mp3",
-      "word": "brief",
-      "duration": 27.8,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts"
-    },
     "u3_w02": {
       "audio": "u3_w02.mp3",
       "word": "channel",
       "duration": 35.57,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts"
+    },
+    "u3_w03": {
+      "audio": "u3_w03.mp3",
+      "word": "brief",
+      "duration": 27.8,
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
@@ -989,17 +989,17 @@
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
-    "u3_w08": {
-      "audio": "u3_w08.mp3",
-      "word": "dive",
-      "duration": 19.171,
-      "voice": "Aoede",
-      "model": "gemini-2.5-flash-preview-tts"
-    },
     "u3_w09": {
       "audio": "u3_w09.mp3",
       "word": "connect",
       "duration": 10.371,
+      "voice": "Aoede",
+      "model": "gemini-2.5-flash-preview-tts"
+    },
+    "u3_w08": {
+      "audio": "u3_w08.mp3",
+      "word": "dive",
+      "duration": 19.171,
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
@@ -1038,17 +1038,17 @@
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
-    "u4_w06": {
-      "audio": "u4_w06.mp3",
-      "word": "passage",
-      "duration": 40.3,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts"
-    },
     "u4_w05": {
       "audio": "u4_w05.mp3",
       "word": "limb",
       "duration": 41.29,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts"
+    },
+    "u4_w06": {
+      "audio": "u4_w06.mp3",
+      "word": "passage",
+      "duration": 40.3,
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
@@ -1066,19 +1066,19 @@
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
     },
-    "u4_w08": {
-      "audio": "u4_w08.mp3",
-      "word": "cable",
-      "duration": 33.47,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts"
-    },
     "u4_w10": {
       "audio": "u4_w10.mp3",
       "word": "compass",
       "duration": 10.331,
       "voice": "Aoede",
       "model": "gemini-2.5-flash-preview-tts"
+    },
+    "u4_w08": {
+      "audio": "u4_w08.mp3",
+      "word": "cable",
+      "duration": 33.47,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts"
     },
     "u5_w01": {
       "audio": "u5_w01.mp3",
@@ -1143,17 +1143,17 @@
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
-    "u5_w10": {
-      "audio": "u5_w10.mp3",
-      "word": "cavern",
-      "duration": 26.31,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts"
-    },
     "u6_w01": {
       "audio": "u6_w01.mp3",
       "word": "explore",
       "duration": 26.3,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts"
+    },
+    "u5_w10": {
+      "audio": "u5_w10.mp3",
+      "word": "cavern",
+      "duration": 26.31,
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
@@ -1185,17 +1185,17 @@
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
-    "u6_w07": {
-      "audio": "u6_w07.mp3",
-      "word": "rotate",
-      "duration": 27.49,
-      "voice": "Aoede",
-      "model": "gemini-3.8-flash-tts"
-    },
     "u6_w06": {
       "audio": "u6_w06.mp3",
       "word": "trace",
       "duration": 40.38,
+      "voice": "Aoede",
+      "model": "gemini-3.8-flash-tts"
+    },
+    "u6_w07": {
+      "audio": "u6_w07.mp3",
+      "word": "rotate",
+      "duration": 27.49,
       "voice": "Aoede",
       "model": "gemini-3.8-flash-tts"
     },
