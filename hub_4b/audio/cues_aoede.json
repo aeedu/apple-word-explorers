@@ -2,5 +2,822 @@
   "book": "4B",
   "voice": "Aoede",
   "sample_rate_hz": 24000,
-  "stories": {}
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Magnetic Cranes and Canal Waterways",
+      "duration_sec": 109.58,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Magnetic Cranes and Canal Waterways",
+          "t0": 0.0,
+          "t1": 2.86
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Have you ever wondered how a busy port sorts huge piles of scrap metal without lifting pieces by hand?",
+          "t0": 2.86,
+          "t1": 9.38
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Large yard magnet cranes originate from a simple discovery about wrapping wire coils around an iron bar!",
+          "t0": 9.38,
+          "t1": 16.36
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When electric power flows through those wire coils, the round iron disk builds strong magnetic pull in one second.",
+          "t0": 16.36,
+          "t1": 22.48
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Turning one switch on lets the crane separate heavy steel beams and tin cans cleanly from wood and sand!",
+          "t0": 22.48,
+          "t1": 28.48
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Even one flat round disk hanging on cables is capable of lifting two whole tons of metal at once.",
+          "t0": 28.48,
+          "t1": 36.04
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High up in a glass tower perch, a crane worker looks down so every boat and truck stays in clear view.",
+          "t0": 36.04,
+          "t1": 42.4
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Strong cables hoist the sorted metal bundles twenty feet up and swing them smoothly across the dock!",
+          "t0": 42.4,
+          "t1": 48.3
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Small hand joysticks let the worker make precise moves so every load lands right inside a square on deck.",
+          "t0": 48.3,
+          "t1": 54.88
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "As soon as the worker turns the power off, the metal drops neatly into separate boat holds without any hooks!",
+          "t0": 55.18,
+          "t1": 63.42
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, quiet electric barges carry the sorted metal down a calm stone canal waterway toward town mills.",
+          "t0": 63.42,
+          "t1": 70.16
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "One long canal barge can carry as much metal as forty trucks while using fuel with much higher efficiency!",
+          "t0": 70.16,
+          "t1": 77.88
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At the mill, hot ovens melt that old scrap metal so factories can shape clean new bike frames and rails.",
+          "t0": 77.88,
+          "t1": 84.96
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Thursday morning, Gideon and Iris built a small battery and wire crane project for their science class.",
+          "t0": 84.96,
+          "t1": 92.8
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When Iris turned their little switch off, ten metal washers dropped straight down into a paper cup on the desk!",
+          "t0": 92.8,
+          "t1": 101.54
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Gideon and Iris saw how electric magnets and calm canal boats turn old scrap into useful new things every day.",
+          "t0": 101.54,
+          "t1": 109.58
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Limestone Quarries and Canyon Echoes",
+      "duration_sec": 99.05,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Limestone Quarries and Canyon Echoes",
+          "t0": 0.0,
+          "t1": 2.6
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Millions of years ago, warm shallow seas covered wide flat plains and left thick beds of sea shells behind.",
+          "t0": 2.6,
+          "t1": 8.68
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "As ages passed, heavy sand pressed those shell beds down until they turned into pale cream limestone rock!",
+          "t0": 8.68,
+          "t1": 14.64
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Much later, fast and turbulent river water cut deep rock gorges right through the land and showed those layers.",
+          "t0": 14.64,
+          "t1": 21.32
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Seeing sea shells high on a dry cliff wall can spark curious questions when families walk along a canyon trail!",
+          "t0": 21.32,
+          "t1": 29.0
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "For hundreds of years, stone workers visited a hill quarry to cut strong square blocks for town halls and bridges.",
+          "t0": 29.0,
+          "t1": 32.86
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "At the stone yard, skilled masons use sharp steel chisels to refine rough rock slabs into smooth doorway arches.",
+          "t0": 32.86,
+          "t1": 41.38
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Between the heavy blocks, workers spread soft lime mortar that gives tall walls a little flexibility in cold winters!",
+          "t0": 41.38,
+          "t1": 49.6
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Without that tiny bit of movement, hard stone walls would crack when frozen ground pushes up underneath them.",
+          "t0": 49.6,
+          "t1": 54.95
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High open stone arches also let cool afternoon wind circulate freely through shaded courtyards on hot summer days.",
+          "t0": 55.25,
+          "t1": 60.91
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "That long weather endurance explains why old limestone libraries and bridges still stand strong after hundreds of years!",
+          "t0": 60.91,
+          "t1": 66.89
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, some towns even turn an old, closed rock quarry into an open music park with stepped stone seats!",
+          "t0": 66.89,
+          "t1": 73.07
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tall pine hills around the pit isolate the quiet seats inside from the loud noise of cars on distant roads.",
+          "t0": 73.07,
+          "t1": 80.57
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Because the round rock cliff behind the stage is smooth and hard, even one soft flute note will echo to the top row!",
+          "t0": 80.57,
+          "t1": 86.61
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Saturday morning, Jonah and Clara sat by the center stone and clapped once to hear the sound bounce back.",
+          "t0": 86.61,
+          "t1": 93.17
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Turning an empty rock pit into a town music park makes a wonderful contribution that families can enjoy together!",
+          "t0": 93.17,
+          "t1": 99.05
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Ice Cores and Ancient Mammoths",
+      "duration_sec": 124.51,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Ice Cores and Ancient Mammoths",
+          "t0": 0.0,
+          "t1": 2.44
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High on cold northern mountains, thick sheets of glacier ice hold frozen clues from thousands of winters ago!",
+          "t0": 2.44,
+          "t1": 9.42
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each winter adds fresh white snow that slowly presses older layers underneath into hard, dense blue ice.",
+          "t0": 9.42,
+          "t1": 18.04
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Science teams wearing warm, waterproof coats and boots set up tents on the snow to study Earth's past weather.",
+          "t0": 18.04,
+          "t1": 26.6
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Spinning metal tube drills descend hundreds of feet straight down through thousands of thin yearly ice bands!",
+          "t0": 26.6,
+          "t1": 32.4
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Electric winches then pull up long, fragile rods of clear ice that must stay below zero so they never crack or melt.",
+          "t0": 32.4,
+          "t1": 41.5
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Inside every frozen band, tiny trapped air bubbles hold a natural blend of sky gases from long-ago times!",
+          "t0": 41.5,
+          "t1": 49.36
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Testing those tiny air bubbles in a cold room gives scientists vital proof about ancient ash clouds and air warmth.",
+          "t0": 49.36,
+          "t1": 56.86
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lower down in Alaska valleys, bright June sunlight melts mountain snow and makes cold tundra rivers swell.",
+          "t0": 56.86,
+          "t1": 64.13
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "As fast water cuts into muddy river banks, it sometimes uncovers the giant leg bones of an ancient mammoth!",
+          "t0": 64.43,
+          "t1": 72.85
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Frozen tundra ground kept one long round tusk and a whole jointed backbone safe under the mud for ten thousand years.",
+          "t0": 72.85,
+          "t1": 81.87
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tiny grains of plant pollen found beside those ribs even show what wild valley grasses big herds once ate!",
+          "t0": 81.87,
+          "t1": 90.61
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, warmer summers make many mountain snow fields diminish a little more with every passing year.",
+          "t0": 90.61,
+          "t1": 98.45
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Because old ice is melting faster, saving deep ice cores in cold freezers has become a mammoth job for world labs!",
+          "t0": 98.45,
+          "t1": 107.03
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Wednesday, Gideon and Clara counted bright bubble bands in an ice photo under Professor Cole's desk lamp.",
+          "t0": 107.03,
+          "t1": 116.05
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Gideon and Clara learned how trapped ice bubbles and frozen valley bones help scientists read Earth's long story!",
+          "t0": 116.05,
+          "t1": 124.51
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Pond Microscopes and Jointed Shells",
+      "duration_sec": 114.33,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Pond Microscopes and Jointed Shells",
+          "t0": 0.0,
+          "t1": 2.6
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "If you dip one clear glass jar into a quiet pond, you can see two living worlds sharing the water!",
+          "t0": 2.6,
+          "t1": 9.24
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sitting right on the jar rim is a small green frog, which is a backboned animal called a vertebrate.",
+          "t0": 9.24,
+          "t1": 15.2
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sliding slowly up a green reed beside it is a pond snail, a soft-bodied invertebrate without a spine.",
+          "t0": 15.2,
+          "t1": 21.84
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On a leaf nearby rests a bright dragonfly with six jointed legs and a shell that show it is an arthropod!",
+          "t0": 21.84,
+          "t1": 28.96
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each body segment of the dragonfly bends easily while elastic wing pads store power for fast flight.",
+          "t0": 28.96,
+          "t1": 34.42
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Swimming near the bottom is a minuscule brown water flea that looks no bigger than one grain of salt!",
+          "t0": 34.42,
+          "t1": 41.02
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Three hundred years ago in Europe, Anton van Leeuwenhoek built an ingenious hand tool out of flat brass.",
+          "t0": 41.02,
+          "t1": 47.18
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Inside a tiny hole in that brass plate, he set one round glass bead and held it close to a drop of rainwater!",
+          "t0": 47.18,
+          "t1": 53.99
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Through that single bead, he saw microscopic green algae and tiny swimming creatures no eye had ever seen.",
+          "t0": 54.29,
+          "t1": 62.45
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "His neat pen pictures in letters helped science teams establish the first facts about hidden pond life!",
+          "t0": 62.45,
+          "t1": 71.69
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, science museums still keep his antique brass hand lenses safe inside glass boxes for visitors to see.",
+          "t0": 71.69,
+          "t1": 79.83
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Classroom microscopes now put two thick glass lenses together in a tube to make one drop look four hundred times bigger!",
+          "t0": 79.83,
+          "t1": 88.21
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Tuesday afternoon, Iris and Jonah put one drop of water from Willow Creek onto a glass slide in class.",
+          "t0": 88.21,
+          "t1": 97.73
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Under the bright light, round green algae globes rolled gently past the jointed legs of a tiny pond shrimp!",
+          "t0": 97.73,
+          "t1": 105.19
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Watching frogs, snails, dragonflies, and tiny cells helped Iris and Jonah see how pond life fits together.",
+          "t0": 105.19,
+          "t1": 114.33
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Ancient Chambers and Parallel Drains",
+      "duration_sec": 112.922,
+      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Ancient Chambers and Parallel Drains",
+          "t0": 0.0,
+          "t1": 3.0
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Four thousand years ago along the Indus River, clever builders planned neat brick cities before laying one wall!",
+          "t0": 3.0,
+          "t1": 10.42
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, work crews stacked thick baked bricks on high, dry mounds to build a strong foundation above river mud.",
+          "t0": 10.42,
+          "t1": 17.54
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Main town streets did not twist in crooked lines; instead, wide avenues ran straight north to south in parallel rows!",
+          "t0": 17.54,
+          "t1": 23.64
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every house block matched the same brick size and street plan, just as if crews had followed one modern blueprint.",
+          "t0": 23.64,
+          "t1": 32.26
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High on the west hill rose a tall square brick watch tower where guards could look far out over the rooftops!",
+          "t0": 32.26,
+          "t1": 38.6
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Near that hill rose a colossal brick building where cool air moved under a raised floor to dry a grain chamber.",
+          "t0": 38.6,
+          "t1": 45.12
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Even more amazing, almost every family house courtyard connected through brick pipes into a covered street drain!",
+          "t0": 45.12,
+          "t1": 51.78
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Gently sloped brick channels carried heavy summer rain and wash water all the way outside the city walls.",
+          "t0": 51.78,
+          "t1": 58.06
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Flat limestone caps covered those street channels to keep alleys clean, while workers lifted the stone tops to sweep.",
+          "t0": 58.36,
+          "t1": 65.8
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Hundreds of years later, when the river slowly changed its path and dried up fields, families had to migrate away.",
+          "t0": 65.8,
+          "t1": 73.46
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Over thirty long centuries, dry desert wind carried fine sand across the empty walls and covered those brick avenues!",
+          "t0": 73.46,
+          "t1": 82.58
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, each visiting archeologist uses a soft brush to sweep river silt gently off old brick courtyard steps.",
+          "t0": 82.58,
+          "t1": 89.94
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Inside museum rooms, teams carefully assemble broken pieces of painted clay pottery to map ancient trade roads!",
+          "t0": 89.94,
+          "t1": 97.54
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday afternoon, Gideon and Clara built a small brick trough on a table and tilted one end up by one inch.",
+          "t0": 97.54,
+          "t1": 104.38
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When they poured water in, every drop raced cleanly down into their catch pan just like an ancient street drain!",
+          "t0": 104.38,
+          "t1": 112.92
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Reusable Shuttles and Star Trackers",
+      "duration_sec": 118.38,
+      "model": "gemini-2.5-flash-native-audio-latest",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Reusable Shuttles and Star Trackers",
+          "t0": 0.0,
+          "t1": 2.74
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In the early days of space travel, small round capsules flew up only once and splashed down into ocean waves.",
+          "t0": 2.74,
+          "t1": 10.56
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Space engineers wanted to build a winged space shuttle that could land on a runway and fly again and again!",
+          "t0": 10.56,
+          "t1": 17.78
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside its long cargo bay, the craft could haul heavy science satellites and telescopes three hundred miles into space.",
+          "t0": 17.78,
+          "t1": 26.18
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside the bright cabin interior, strong blue wall straps held hand tools and notebooks so they would not float away!",
+          "t0": 26.18,
+          "t1": 32.6
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Out in dark space, special nose cameras helped flight computers distinguish steady guide stars from bright bits of dust.",
+          "t0": 32.6,
+          "t1": 40.98
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "In the front room, astronauts trained to interpret green wave lines on star charts to match a telescope's speed.",
+          "t0": 40.98,
+          "t1": 49.6
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Small air jets on the nose helped pilots orient the open cargo bay right beside the floating space telescope!",
+          "t0": 49.6,
+          "t1": 57.14
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, a crew member moved a versatile robot arm built with three bending wrist joints to reach out into space.",
+          "t0": 57.14,
+          "t1": 64.08
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "That strong arm held work frames steady so astronauts in space suits could replace old cameras with fresh new ones!",
+          "t0": 64.38,
+          "t1": 72.06
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Putting fresh parts in high above Earth kept one famous space telescope taking sharp star photos for thirty years.",
+          "t0": 72.06,
+          "t1": 79.44
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When it was time to come home, wide triangle wings helped the craft utilize thick lower air to slow its glide!",
+          "t0": 79.44,
+          "t1": 88.12
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Special black tiles along the bottom blocked fierce air heat so the metal wing frames stayed safe and cool inside.",
+          "t0": 88.12,
+          "t1": 94.58
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "As soon as the landing wheels touched the long runway, an orange-and-white drag parachute popped open behind the tail!",
+          "t0": 94.58,
+          "t1": 103.04
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday afternoon, Iris and Jonah flew paper gliders in the gym with tiny tissue drag chutes taped to the back.",
+          "t0": 103.04,
+          "t1": 110.56
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Iris and Jonah saw how returning winged ships and robot repairs turned high space into a real working science room!",
+          "t0": 110.56,
+          "t1": 118.38
+        }
+      ]
+    }
+  }
 }
