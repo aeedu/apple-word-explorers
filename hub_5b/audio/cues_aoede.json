@@ -5,833 +5,817 @@
   "stories": {
     "u1": {
       "unit": 1,
-      "title": "High-Altitude Sailplanes and Thermal Currents",
-      "duration_sec": 92.86,
-      "model": "gemini-3.1-flash-live-preview",
+      "title": "Sailing Through Frozen Seas on an Icebreaker",
+      "duration_sec": 138.402,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "High-Altitude Sailplanes and Thermal Currents",
+          "text": "Sailing Through Frozen Seas on an Icebreaker",
           "t0": 0.0,
-          "t1": 3.32
+          "t1": 3.92
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Most travelers picture roaring engines whenever they read about aviation.",
-          "t0": 3.32,
-          "t1": 8.18
+          "text": "Ordinary steel cargo ships stay away from frozen polar bays because heavy floating ice can break thin outer walls!",
+          "t0": 3.92,
+          "t1": 13.06
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Yet gliders stay aloft for five hours without burning one drop of fuel!",
-          "t0": 8.18,
-          "t1": 13.36
+          "text": "How does a polar research vessel sail straight across frigid Arctic seas covered by thick white winter ice?",
+          "t0": 13.06,
+          "t1": 20.16
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "At sunrise, Adrian and Sylvia helped Captain Hayes roll a glider outside its hangar.",
-          "t0": 13.36,
-          "t1": 19.18
+          "text": "Instead of pushing forward with a sharp knife edge, an icebreaker has a smooth, rounded steel front hull!",
+          "t0": 20.16,
+          "t1": 29.38
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Every pilot follows a methodical check of cables, pins, and cabin dials.",
-          "t0": 19.18,
-          "t1": 24.74
+          "text": "Powerful electric motors drive that rounded front up onto the flat ice sheet until heavy gravity goes to work.",
+          "t0": 29.38,
+          "t1": 37.52
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Rudder pedals and flat wing flaps must move smoothly before launch.",
-          "t0": 24.74,
-          "t1": 29.36
+          "text": "Then the ship's substantial downward weight presses hard on the frozen slab and cracks a clean channel underneath!",
+          "t0": 37.52,
+          "t1": 45.78
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Only after checking wind socks do crews proceed onto the paved runway.",
-          "t0": 29.36,
-          "t1": 34.06
+          "text": "Along both underwater steel sides, rows of small vents blow streams of white air bubbles to cut ice friction down!",
+          "t0": 45.78,
+          "t1": 54.8
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "A small tow plane pulls a cord so both craft accelerate together into wind!",
-          "t0": 34.06,
-          "t1": 38.82
+          "text": "Whenever thick snow ridges press tight against the ship, big inside pumps move water between side tanks to tilt the deck.",
+          "t0": 54.8,
+          "t1": 63.34
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Once dials reach three thousand feet of altitude, the pilot pulls a release knob.",
-          "t0": 38.82,
-          "t1": 44.88
+          "text": "Rocking gently from left to right frees the smooth hull plates so the vessel moves ahead without getting trapped in ice!",
+          "t0": 63.34,
+          "t1": 72.491
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "The tow rope drops away, and air lifts wings shaped for maximum glide.",
-          "t0": 44.88,
-          "t1": 49.74
+          "text": "Once the captain clears an open pool of calm dark water, deck sailors open a wide rear hatch beside the lab.",
+          "t0": 72.791,
+          "t1": 81.791
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "With zero motor power to propel the nose forward, how can a glider climb?",
-          "t0": 49.74,
-          "t1": 55.04
+          "text": "Strong steel winch cables suspend a round frame of twelve open sample tubes deep down into cold ocean water below!",
+          "t0": 81.791,
+          "t1": 91.271
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Plowed fields soak up morning sun and send columns of warm air skyward!",
-          "t0": 55.04,
-          "t1": 60.22
+          "text": "Small spring valves snap shut to trap clean seawater at six depths while heavy core pipes lift mud from a seafloor deposit.",
+          "t0": 91.271,
+          "t1": 99.451
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Hawks circle inside those columns and seem to hover effortlessly above hills.",
-          "t0": 60.22,
-          "t1": 65.32
+          "text": "Up on the high top bridge, two scientists send up white weather balloons to check cold gases high in the atmosphere!",
+          "t0": 99.451,
+          "t1": 110.611
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "By banking inside rising air, a glider spirals thousands of feet upward!",
-          "t0": 65.62,
-          "t1": 71.08
+          "text": "Studying deep seafloor mud layers alongside cold water currents and upper air shows how polar seas change year by year.",
+          "t0": 110.611,
+          "t1": 117.031
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Cabin meters beep faster whenever wings enter a strong, steady updraft.",
-          "t0": 71.08,
-          "t1": 76.96
+          "text": "On Wednesday morning, Adrian and Sylvia watched live deck cameras with Professor Hayes from their warm school science room!",
+          "t0": 117.031,
+          "t1": 128.811
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Tilting the nose down turns height into speed toward the next cloud.",
-          "t0": 76.96,
-          "t1": 81.8
-        },
-        {
-          "idx": 16,
-          "p_idx": 3,
-          "kind": "sentence",
-          "text": "Clubs clip sensors onto glider wings to map waves over mountain ridges.",
-          "t0": 81.8,
-          "t1": 87.04
-        },
-        {
-          "idx": 17,
-          "p_idx": 3,
-          "kind": "sentence",
-          "text": "Reading sun warmth and wind turns air currents into clean, quiet sky roads!",
-          "t0": 87.04,
-          "t1": 92.86
+          "text": "Steady polar crews persevere through freezing ocean gales so students everywhere can understand Earth's coldest northern seas.",
+          "t0": 128.811,
+          "t1": 138.402
         }
       ]
     },
     "u2": {
       "unit": 2,
-      "title": "Solar Observatories Across Arid Plateaus",
-      "duration_sec": 89.38,
-      "model": "gemini-3.8-live",
+      "title": "How Woven Cloth Inspired the First Computers",
+      "duration_sec": 146.3,
+      "model": "gemini-3.1-flash-tts-preview",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "Solar Observatories Across Arid Plateaus",
+          "text": "How Woven Cloth Inspired the First Computers",
           "t0": 0.0,
-          "t1": 3.54
+          "t1": 2.26
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "While star telescopes wait for night, a sun observatory starts work right at dawn!",
-          "t0": 3.54,
-          "t1": 8.94
+          "text": "Long before modern silicon computer chips existed, busy cloth workshops solved a hard puzzle about saving complex thread patterns!",
+          "t0": 2.26,
+          "t1": 14.82
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Builders place sun towers across arid plateaus where rain clouds seldom gather.",
-          "t0": 8.94,
-          "t1": 14.2
+          "text": "Weaving plain cloth on an oak hand loom went fast because long cotton threads lifted in simple, even groups.",
+          "t0": 14.82,
+          "t1": 22.9
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Mountain terrain high in Chile keeps summit air dry throughout the year.",
-          "t0": 14.2,
-          "t1": 19.78
+          "text": "Flower and leaf cloth took weeks because young helpers had to lift hundreds of single colored threads by hand!",
+          "t0": 22.9,
+          "t1": 33.76
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Valley mist scatters light, whereas desert skies let rays penetrate straight to ground.",
-          "t0": 19.78,
-          "t1": 27.02
+          "text": "Before weaving started, an artist drew the smooth outer contour of each leaf using black wood charcoal on squared paper.",
+          "t0": 33.76,
+          "t1": 42.28
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Unlike turning night domes, a sun tower stands bolted down and stationary!",
-          "t0": 27.02,
-          "t1": 31.34
+          "text": "Resourceful cloth workers boiled natural indigo leaves and brown walnut shells in big copper pots to color their yarn!",
+          "t0": 42.28,
+          "t1": 50.48
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "At the top deck, one mirror tilts to bounce rays down a shaft while chill pipes keep air currents still.",
-          "t0": 31.34,
-          "t1": 39.08
+          "text": "In 1804, a French textile innovator named Joseph Jacquard built a clever top card machine for tall wooden hand looms.",
+          "t0": 50.48,
+          "t1": 62.86
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Mirrors below ground magnify dark sunspots wider than Earth onto tables!",
-          "t0": 39.08,
-          "t1": 44.3
+          "text": "His workshop team turned every squared leaf drawing into clear grid notation across rows of stiff pasteboard pattern cards!",
+          "t0": 62.86,
+          "t1": 71.4
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Prisms split that beam and illuminate lines from iron and gas.",
-          "t0": 44.3,
-          "t1": 49.28
+          "text": "Wherever one blue thread needed to rise on the cloth, a diligent card maker punched one clean round hole through paper.",
+          "t0": 71.4,
+          "t1": 81.44
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Safety rules restrict visitors from looking near beams without dark, coated filters.",
-          "t0": 49.28,
-          "t1": 54.14
+          "text": "Thin metal rods pressed lightly against each card: a hole let its wire hook lift yarn, whereas solid card held it down!",
+          "t0": 81.74,
+          "t1": 91.94
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "One notable goal of sun crews is spotting flares before blasts reach Earth.",
-          "t0": 54.14,
-          "t1": 61.14
+          "text": "Each time the wooden shuttle carried yarn across, the weaver pulled a heavy comb forward to compact the new thread row.",
+          "t0": 91.94,
+          "t1": 100.64
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Blasts from the sun can stimulate northern lights while static hits plane radios!",
-          "t0": 61.14,
-          "t1": 66.04
+          "text": "Joining hundreds of punched pasteboard cards into a turning chain let artisans weave rich leaf designs ten times faster!",
+          "t0": 100.64,
+          "t1": 109.6
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Alerts give space crews hours to shield chips circling in orbit.",
-          "t0": 66.04,
-          "t1": 70.48
+          "text": "Better yet, hanging that saved card chain on a peg let workshops weave identical flower tapestries many years later.",
+          "t0": 109.6,
+          "t1": 118.88
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Power grids on the ground also prepare fast, safe switches before gusts arrive.",
-          "t0": 70.78,
-          "t1": 76.0
+          "text": "Visiting mathematicians watched those clicking silk looms and saw that hole-or-solid cards could store math rules and numbers too!",
+          "t0": 118.88,
+          "t1": 128.58
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During science week, Trevor and Camilla shone a pinhole sun image onto card and traced three sunspots drifting across the disk!",
-          "t0": 76.0,
-          "t1": 84.2
+          "text": "Early room-sized computers borrowed that exact two-choice card system of ones and zeros that runs digital screens today.",
+          "t0": 128.58,
+          "t1": 137.38
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Watching our home star daily helps crews guard power wires on every continent.",
-          "t0": 84.2,
-          "t1": 89.38
+          "text": "On Friday afternoon, Trevor and Camilla punched stiff paper strips for compact desk looms in Missus Ward's art room!",
+          "t0": 137.38,
+          "t1": 146.3
         }
       ]
     },
     "u3": {
       "unit": 3,
-      "title": "Wetland Sanctuaries and Marsh Adaptations",
-      "duration_sec": 80.62,
-      "model": "gemini-2.5-flash-native-audio-latest",
+      "title": "Testing Solar Wings Inside a Wind Tunnel",
+      "duration_sec": 134.162,
+      "model": "gemini-2.5-pro-preview-tts",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "Wetland Sanctuaries and Marsh Adaptations",
+          "text": "Testing Solar Wings Inside a Wind Tunnel",
           "t0": 0.0,
-          "t1": 2.78
+          "t1": 3.68
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Across Florida, shallow water glides southward through miles of marsh grass.",
-          "t0": 2.78,
-          "t1": 8.18
+          "text": "How can a light pilot-free weather plane fly high in the sky for weeks without burning one drop of jet fuel?",
+          "t0": 3.68,
+          "t1": 11.62
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Forming a wildlife sanctuary saved these river wetlands from turning into highways!",
-          "t0": 8.18,
-          "t1": 13.28
+          "text": "Solar research gliders fly twelve miles up, where bright clear sunshine pours down all day above dark valley rain clouds!",
+          "t0": 11.62,
+          "t1": 20.8
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Herons, river otters, and turtles inhabit the winding channels all year.",
-          "t0": 13.28,
-          "t1": 17.74
+          "text": "Before building full thirty-meter wings, engineers test small wooden models safely indoors inside a long glass wind tunnel.",
+          "t0": 20.8,
+          "t1": 31.06
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Because reptiles make zero body heat, dawn chill leaves alligators sluggish.",
-          "t0": 17.74,
-          "t1": 20.84
+          "text": "Thick black rubber seals close every heavy glass door seam tight so zero outside room air can leak into the chamber!",
+          "t0": 31.06,
+          "t1": 39.04
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Soon after sunrise, gators climb onto mud banks to bask in warm sunbeams!",
-          "t0": 20.84,
-          "t1": 24.62
+          "text": "Wide electric tunnel fans spin smoothly at one end to simulate the exact wind velocity of cold upper skies.",
+          "t0": 39.04,
+          "t1": 46.36
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "When noon heat climbs, reeds conceal their backs beneath the water.",
-          "t0": 24.62,
-          "t1": 29.58
+          "text": "Because clear moving air cannot be seen, tiny brass nozzles pump thin white water-mist ribbons ahead of the wing!",
+          "t0": 46.36,
+          "t1": 55.96
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Only eyes and nostrils protrude above the surface while an alligator floats!",
-          "t0": 29.58,
-          "t1": 35.84
+          "text": "Students outside the glass watch each white mist line part cleanly and accelerate over the rounded top wing surface.",
+          "t0": 55.96,
+          "t1": 65.9
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Strong tails that taper toward a point push swimmers forward without making ripples.",
-          "t0": 35.84,
-          "t1": 40.48
+          "text": "Faster moving air across that rounded top lowers air pressure above the wing and pulls the light frame upward!",
+          "t0": 65.9,
+          "t1": 73.45
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Overhead on cypress branches, agile tree frogs leap across leaves to catch flies while minnows dart among roots below.",
-          "t0": 40.48,
-          "t1": 47.1
+          "text": "Whenever flat square wingtips let bottom air turn upward around the edges, spinning air drag wastes battery power.",
+          "t0": 73.75,
+          "t1": 82.25
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "During winter droughts, gators scoop mud basins that transform into deep ponds!",
-          "t0": 47.1,
-          "t1": 51.7
+          "text": "Adding smooth raised wingtips keeps every white mist ribbon straight and makes the gliding wing far more efficient!",
+          "t0": 82.25,
+          "t1": 90.31
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Fish, egrets, and turtles crowd around those waterholes until May rains return.",
-          "t0": 51.7,
-          "t1": 56.04
+          "text": "Out on the sunny runway, paper-thin dark solar panels span thirty full meters across the white wing from tip to tip.",
+          "t0": 90.31,
+          "t1": 98.65
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Tangled marsh roots also work as an effective screen trapping farm mud.",
-          "t0": 56.04,
-          "t1": 60.12
+          "text": "Inside the narrow nose, small flight computers synchronize two quiet electric propellers so left and right motors pull evenly!",
+          "t0": 98.65,
+          "t1": 107.83
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "In biology class, Sylvia and Adrian poured cloudy, brown water through sand and moss.",
-          "t0": 60.42,
-          "t1": 67.56
+          "text": "Bright daytime sunlight runs both motors and fills light battery packs while the aircraft climbs slowly to high sky altitude.",
+          "t0": 107.83,
+          "t1": 116.53
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Clear, clean drops trickled into the cup below, proving how marshes guard bays!",
-          "t0": 67.56,
-          "t1": 74.24
+          "text": "Pointed straight into steady mountain ridge wind, the light solar craft can almost hover above one valley to watch storms!",
+          "t0": 116.53,
+          "t1": 125.33
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Saving one wetland builder keeps dozens of marsh neighbors thriving every season.",
-          "t0": 74.24,
-          "t1": 80.62
+          "text": "Adrian and Camilla smiled wide when their smooth balsa test wing lifted cleanly inside Professor Hayes's glass wind tunnel.",
+          "t0": 125.33,
+          "t1": 134.161
         }
       ]
     },
     "u4": {
       "unit": 4,
-      "title": "Fault Lines, Quakes, and Bedrock Sensors",
-      "duration_sec": 87.362,
-      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "title": "Deep Prairie Roots and Flying Monarchs",
+      "duration_sec": 141.161,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "Fault Lines, Quakes, and Bedrock Sensors",
+          "text": "Deep Prairie Roots and Flying Monarchs",
           "t0": 0.0,
-          "t1": 3.52
+          "t1": 3.3
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Beneath oceans and plains, Earth's crust locks together in giant rock plates.",
-          "t0": 3.52,
-          "t1": 9.1
+          "text": "Short green yard turf grass grows tiny shallow roots underneath that reach barely deeper into dirt than your thumb!",
+          "t0": 3.3,
+          "t1": 10.66
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Immense force builds wherever two plates grind against each other along fault lines!",
-          "t0": 9.1,
-          "t1": 14.52
+          "text": "Whenever heavy summer cloudbursts hit hard packed town lawns, muddy rainwater rushes straight off into concrete street drains.",
+          "t0": 10.66,
+          "t1": 19.2
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Geologists drill holes into bedrock to investigate how strain grows below ground.",
-          "t0": 14.52,
-          "t1": 20.5
+          "text": "Tall native prairie plants grow very differently because their thick, strong roots reach ten full feet deep underground!",
+          "t0": 19.2,
+          "t1": 27.26
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Meters log dozens of minor shakes every week that people indoors never feel.",
-          "t0": 20.5,
-          "t1": 24.3
+          "text": "Those deep tangled root networks brace tall golden flower stems in strong wind and open narrow channels through stiff clay.",
+          "t0": 27.26,
+          "t1": 35.48
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Whenever locked rock slips along a fracture, stored energy bursts out in seconds!",
-          "t0": 24.3,
-          "t1": 30.48
+          "text": "Falling rainwater follows millions of deep root paths downward through clean gravel to fill a cool underground limestone aquifer!",
+          "t0": 35.48,
+          "t1": 43.88
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Ground waves spread outward in circular rings during a quake while sensors mail speed data to warning centers.",
-          "t0": 30.48,
-          "t1": 38.96
+          "text": "Throughout cold winter months, busy soil beetles and tiny fungi recycle dry fallen prairie stems into dark, rich topsoil.",
+          "t0": 43.88,
+          "t1": 52.48
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Along mountain roads, shaking can loosen boulders and trigger a landslide!",
-          "t0": 38.96,
-          "t1": 43.92
+          "text": "Sunny native wildflower meadows also shelter hundreds of wild bees and yellow songbirds that inhabit open country grasslands!",
+          "t0": 52.48,
+          "t1": 60.68
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Road crews run a thorough check of bridges and tunnels after every tremor.",
-          "t0": 43.92,
-          "t1": 48.06
+          "text": "Each warm May morning, striped caterpillars chew green milkweed leaves before hanging upside down inside smooth green cases.",
+          "t0": 60.68,
+          "t1": 69.291
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Wherever canyon slopes look hazardous, workers bolt wire nets across rock.",
-          "t0": 48.06,
-          "t1": 53.16
+          "text": "Inside two quiet weeks, every growing caterpillar finishes metamorphosis and opens bright orange-and-black monarch butterfly wings!",
+          "t0": 69.591,
+          "t1": 80.391
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Harbor towns also elevate heavy water tanks and busy clinics onto columns.",
-          "t0": 53.16,
-          "t1": 58.1
+          "text": "When cool September breezes blow south, meadows see a huge autumn surge of butterflies traveling two thousand miles to warm woods.",
+          "t0": 80.391,
+          "t1": 89.991
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Laser posts miles apart measure plates creeping two inches a year!",
-          "t0": 58.1,
-          "t1": 63.22
+          "text": "Right before crossing wide northern lake water, tired orange flocks rest overnight together on a wooded lake peninsula!",
+          "t0": 89.991,
+          "t1": 99.511
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During lab hour, Camilla and Trevor pulled two blocks linked by a spring.",
-          "t0": 63.22,
-          "t1": 67.82
+          "text": "Late-blooming yellow goldenrod flowers along that shore supply sweet liquid nectar that fuels eight-hour flights across open water.",
+          "t0": 99.511,
+          "t1": 109.451
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "The blocks stuck tight, stretched the coil, and jumped forward in one snap!",
-          "t0": 68.12,
-          "t1": 74.7
+          "text": "Last October, Sylvia and Trevor cut each straight, shallow seed furrow in sunny dirt beside their school ballfield fence!",
+          "t0": 109.451,
+          "t1": 120.931
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Simple bench models show why fault maps help crews frame safe, sturdy halls.",
-          "t0": 74.7,
-          "t1": 80.58
+          "text": "Using Missus Ward's methodical ten-meter rope grid chart, class teams counted forty tall milkweed stems blooming by August.",
+          "t0": 120.931,
+          "t1": 130.771
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Science cannot stop plates, yet planning prevents damage across coastal cities!",
-          "t0": 80.58,
-          "t1": 87.36
+          "text": "That single school prairie garden now guides clean rainwater deep underground while feeding migrating butterflies high overhead!",
+          "t0": 130.771,
+          "t1": 141.161
         }
       ]
     },
     "u5": {
       "unit": 5,
-      "title": "Harbor Ferries and Historic Island Landmarks",
-      "duration_sec": 76.62,
-      "model": "gemini-4-live",
+      "title": "Movable Type and the Apprentice Print Shop",
+      "duration_sec": 144.98,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "Harbor Ferries and Historic Island Landmarks",
+          "text": "Movable Type and the Apprentice Print Shop",
           "t0": 0.0,
-          "t1": 3.18
+          "t1": 4.6
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each weekday morning, riders board an electric ferry linking town harbor piers.",
-          "t0": 3.18,
-          "t1": 8.7
+          "text": "Six hundred years ago, patient scribes copied every book page by hand using cut goose-quill pens on dry skin!",
+          "t0": 4.6,
+          "t1": 13.08
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Sailing past a wooded peninsula cuts forty minutes off driving around shore!",
-          "t0": 8.7,
-          "t1": 13.8
+          "text": "Finishing just one thick science volume took many quiet months and cost as much gold as a country farm.",
+          "t0": 13.08,
+          "t1": 20.48
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Deckhands moor the hull against posts while riders roll bikes ashore.",
-          "t0": 13.8,
-          "t1": 18.42
+          "text": "Movable metal type changed human history because single cast metal letters could be locked in straight rows and used again!",
+          "t0": 20.48,
+          "t1": 30.64
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Shore charging arms fill batteries while riders show courtesy on ramps.",
-          "t0": 18.42,
-          "t1": 23.1
+          "text": "Inside busy town guild workshops, young teenagers began a five-year apprenticeship mixing dark walnut ink and wetting cotton rag paper.",
+          "t0": 30.64,
+          "t1": 42.5
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Captains check tide charts before backing out into the channel.",
-          "t0": 23.1,
-          "t1": 26.98
+          "text": "Every wide wooden type case held an extensive collection of backward silver letters sorted into small square boxes!",
+          "t0": 42.5,
+          "t1": 50.72
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Stone sea walls extend three hundred feet offshore to calm winter waves.",
-          "t0": 26.98,
-          "t1": 32.34
+          "text": "Months of steady bench practice built swift hand proficiency until workers picked exact metal letters without even looking down.",
+          "t0": 50.72,
+          "t1": 60.48
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Inside the park stands a lofty, bright beacon resting on a stone pedestal!",
-          "t0": 32.34,
-          "t1": 37.54
+          "text": "Skilled wood artists carved smooth pearwood blocks to illustrate clear star charts, harbor maps, and healing garden herbs!",
+          "t0": 60.48,
+          "t1": 70.9
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "One century ago, students saved coins to contribute toward that sea light.",
-          "t0": 37.54,
-          "t1": 40.78
+          "text": "Tiny brass pins on the hinged wooden frame gave crews a straight margin guideline so front and back lines matched.",
+          "t0": 70.9,
+          "t1": 79.64
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Masons chose to inscribe the names of port helpers around the stone base.",
-          "t0": 40.78,
-          "t1": 47.6
+          "text": "Pulling the heavy iron press bar served one main function: pressing damp white paper flat against inked type!",
+          "t0": 79.94,
+          "t1": 89.4
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "On Saturday, guides will unveil a boat hall beside the pier!",
-          "t0": 47.6,
-          "t1": 50.84
+          "text": "Helpers wore clean cotton gloves and lifted pages onto ceiling poles so zero ink smudge could blemish white borders.",
+          "t0": 89.4,
+          "t1": 97.7
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Display cases hold compasses, bells, and logbooks shared by fishing crews.",
-          "t0": 50.84,
-          "t1": 58.04
+          "text": "After five hundred clean copies dried overhead, apprentices unlocked the metal letters and sorted every piece back for new books!",
+          "t0": 97.7,
+          "t1": 107.7
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Adrian and Camilla taped retired captains for a booth inside the door.",
-          "t0": 58.04,
-          "t1": 62.2
+          "text": "Every Saturday morning, busy harbor families read ship schedules and town news printed in a penny gazette.",
+          "t0": 107.7,
+          "t1": 116.34
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Guests press buttons to hear how fog bells guided boats before radar!",
-          "t0": 62.2,
-          "t1": 66.84
+          "text": "Low-cost reading primers and plant guides gave ordinary carpenters, sailors, and village children access to real knowledge!",
+          "t0": 116.34,
+          "t1": 127.58
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Swapping fuel motors for battery boats keeps bay air clean by benches.",
-          "t0": 67.14,
-          "t1": 71.92
+          "text": "Across just a few decades, public reading and shared science experiments became widespread through hundreds of port towns.",
+          "t0": 127.58,
+          "t1": 134.94
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Quiet, modern ferries and beacons link a harbor's past with tomorrow!",
-          "t0": 71.92,
-          "t1": 76.62
+          "text": "During Thursday's history museum visit, Adrian and Camilla pulled a spotless black fern print beside Professor Hayes!",
+          "t0": 134.94,
+          "t1": 144.98
         }
       ]
     },
     "u6": {
       "unit": 6,
-      "title": "Clockmakers, Apprentices, and Precision Gears",
-      "duration_sec": 93.07,
-      "model": "gemini-3.1-flash-live-preview",
+      "title": "The Ferry That Runs on Water and Sunshine",
+      "duration_sec": 143.122,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
           "p_idx": 0,
           "kind": "subhead",
-          "text": "Clockmakers, Apprentices, and Precision Gears",
+          "text": "The Ferry That Runs on Water and Sunshine",
           "t0": 0.0,
-          "t1": 4.28
+          "t1": 3.84
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Three centuries ago, captains measured north and south, yet east-west miles stumped crews!",
-          "t0": 4.28,
-          "t1": 10.72
+          "text": "For generations, busy harbor ferries burned barrels of heavy dark oil that left thick gray smoke hanging over town docks!",
+          "t0": 3.84,
+          "t1": 13.62
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Pendulum clocks kept time indoors, whereas rolling waves ruined swings at sea.",
-          "t0": 10.72,
-          "t1": 16.86
+          "text": "Today a quiet two-hull passenger boat glides smoothly across Bayport water while leaving nothing behind except warm clean mist.",
+          "t0": 13.62,
+          "t1": 23.88
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Building a sea clock became the chief objective of workshops across Europe!",
-          "t0": 16.86,
-          "t1": 21.24
+          "text": "Inside the coastal boatyard, skilled welders used bright electric torches to fuse light aluminum hull plates with proud craftsmanship!",
+          "t0": 23.88,
+          "t1": 34.34
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Inside clock shops, an apprentice spent nearly a decade filing brass wheels while each tooth had to match its neighbor.",
-          "t0": 21.24,
-          "t1": 29.8
+          "text": "Two narrow silver hulls slice bay waves cleanly so smaller electric motors can propel seventy seated riders across open water.",
+          "t0": 34.34,
+          "t1": 44.48
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Cutting sixty teeth around one gear ring took attentive eyes at the bench.",
-          "t0": 29.8,
-          "t1": 35.18
+          "text": "How does this clean modern ferry make all of its own electricity right aboard without burning noisy diesel fuel?",
+          "t0": 44.48,
+          "t1": 53.56
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Master builders worked with deliberate care so zero dust slipped inside gear cases.",
-          "t0": 35.18,
-          "t1": 41.82
+          "text": "Everything begins inside a white stationary fuel unit bolted firmly onto the sunny stone harbor pier beside the ramp!",
+          "t0": 53.56,
+          "t1": 63.02
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "To beat cabin heat and chill, John Harrison joined brass and steel strips together!",
-          "t0": 41.82,
-          "t1": 47.84
+          "text": "Inside that dock unit, fine screen membranes take out every dissolved salt mineral until harbor water turns completely pure.",
+          "t0": 63.02,
+          "t1": 72.96
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Whenever warm air slowed a spring, that strip curved to regain exact, true time.",
-          "t0": 47.84,
-          "t1": 53.82
+          "text": "Wide blue solar panels covering the terminal roof send clean power through pure water to split out light hydrogen gas!",
+          "t0": 72.96,
+          "t1": 82.251
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Ocean voyages require balanced wheels that tick evenly on tilting ship decks.",
-          "t0": 53.82,
-          "t1": 59.18
+          "text": "Whenever captains moor close against rubber pier bumpers, sealed safety hoses fill deck storage tanks in seven minutes without delay.",
+          "t0": 82.551,
+          "t1": 92.431
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Workshops soon learned to manufacture matching gear parts for merchant ships!",
-          "t0": 59.18,
-          "t1": 64.96
+          "text": "Out across the blue bay, quiet fuel cells inside the boat mix stored gas with outside air to make electric current!",
+          "t0": 92.431,
+          "t1": 100.711
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Busy ports began to employ skilled watchmakers right beside harbor chart rooms.",
-          "t0": 64.96,
-          "t1": 70.66
+          "text": "Every cabin lamp circuit holds a small glass safety fuse while warm low LED strips illuminate evening boarding walkways.",
+          "t0": 100.711,
+          "t1": 109.391
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Captains checked noon sun and compared ship clocks against home port time.",
-          "t0": 70.66,
-          "t1": 75.8
+          "text": "Instead of dirty black soot, the small side vent lets out only pure warm water droplets clean enough to drink!",
+          "t0": 109.391,
+          "t1": 117.231
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Giving captains access to dependable, accurate clocks saved ships from hidden reefs.",
-          "t0": 76.1,
-          "t1": 82.0
+          "text": "Spinning underwater electric pods also keep bay noise very quiet so wild harbor seals can catch silver fish in peace.",
+          "t0": 117.231,
+          "t1": 124.771
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During Saturday's museum tour, Trevor counted gear teeth inside a clock case.",
-          "t0": 82.0,
-          "t1": 87.58
+          "text": "On Saturday morning, Sylvia and Trevor toured the solar ferry pier terminal together with Missus Ward's science club!",
+          "t0": 124.771,
+          "t1": 133.571
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Patient bench craft solved a navigation puzzle that stumped ports for centuries!",
-          "t0": 87.58,
-          "t1": 93.07
+          "text": "Planning clean solar docks years early showed wise city foresight, turning everyday sunshine and water into smoke-free bay travel.",
+          "t0": 133.571,
+          "t1": 143.122
         }
       ]
     }
