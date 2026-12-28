@@ -1,0 +1,1216 @@
+{
+  "book": "3B",
+  "edition": "2ND EDITION",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Rainforest Layers and Hidden Camouflage",
+      "duration_sec": 89.962,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Rainforest Layers and Hidden Camouflage",
+          "t0": 0.0,
+          "t1": 3.42
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Warm rain and bright sunlight keep a forest ecosystem active all year long.",
+          "t0": 3.42,
+          "t1": 9.18
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High above the forest floor, tall branches weave a thick roof of foliage two hundred feet up.",
+          "t0": 9.18,
+          "t1": 16.2
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In this bright canopy layer, ripe figs and wild nuts grow abundant for birds and monkeys.",
+          "t0": 16.2,
+          "t1": 23.1
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Soon after dawn, parrots with vibrant green and blue wings flash past the upper limbs.",
+          "t0": 23.1,
+          "t1": 29.78
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lower down in cool shade, staying still keeps small creatures safe each day.",
+          "t0": 29.78,
+          "t1": 36.12
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tiny tree frogs use green leaf camouflage to blend right in with wet mossy bark.",
+          "t0": 36.12,
+          "t1": 41.86
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Sharp hawks glide quietly past without spotting one frog resting on a damp stem.",
+          "t0": 41.86,
+          "t1": 48.7
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "After sunset, long climbing vines open each white blossom to the cool night breeze.",
+          "t0": 48.7,
+          "t1": 54.38
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Hungry bats sip sweet nectar from those open cups.",
+          "t0": 54.38,
+          "t1": 58.06
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "As they feed, they carry yellow pollen from tree to tree.",
+          "t0": 58.06,
+          "t1": 63.24
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their nightly visits bring a rich harvest of figs across the treetops each month.",
+          "t0": 63.24,
+          "t1": 69.131
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "In science club, Nadia and Lucas drew a clear forest diagram on large paper.",
+          "t0": 69.431,
+          "t1": 75.071
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their chart matched high limbs with cool ferns on the forest floor.",
+          "t0": 75.071,
+          "t1": 79.711
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "It showed one clear outcome when park rangers protect tall shade trees.",
+          "t0": 79.711,
+          "t1": 84.491
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Keeping the leafy roof intact saves safe homes and steady food for wildlife below.",
+          "t0": 84.491,
+          "t1": 89.962
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Steamboats Along Freshwater Rivers",
+      "duration_sec": 87.63,
+      "model": "gemini-3.1-flash-tts-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Steamboats Along Freshwater Rivers",
+          "t0": 0.0,
+          "t1": 1.46
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Long before trains crossed Ohio, wide freshwater rivers served as main roads for frontier towns.",
+          "t0": 1.46,
+          "t1": 9.7
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Wooden flatboats drifted south with ease, yet pushing heavy cargo north against swift water took weeks.",
+          "t0": 9.7,
+          "t1": 15.4
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Building the river steamboat brought a rapid transition to valley travel.",
+          "t0": 15.4,
+          "t1": 22.22
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside a hot steam boiler, fire heated river water into strong rushing steam.",
+          "t0": 22.22,
+          "t1": 27.8
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "That hot steam drove an iron rod that spun a massive red paddle wheel behind the hull.",
+          "t0": 27.8,
+          "t1": 35.24
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Boats could finally churn upstream against fast currents with steady speed.",
+          "t0": 35.24,
+          "t1": 39.9
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When a pilot pulled a brass cord, the roof horn was audible for three miles around river bends.",
+          "t0": 39.9,
+          "t1": 46.78
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "That clear call brought farm wagons down to the wood pier.",
+          "t0": 46.78,
+          "t1": 50.02
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Farmers hauled sacks of grain from an abundant fall harvest.",
+          "t0": 50.02,
+          "t1": 53.66
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Deck crews stacked flour barrels and each oak container in neat rows on deck.",
+          "t0": 53.66,
+          "t1": 61.46
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Thick oiled tarps kept cold river moisture off the dry grain sacks during rain.",
+          "t0": 61.46,
+          "t1": 65.81
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Pilots read each surface ripple well so low mud bars never made a barrier in the channel.",
+          "t0": 66.11,
+          "t1": 72.63
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Weekly trips helped promote steady trade between country farms and port towns.",
+          "t0": 72.63,
+          "t1": 78.15
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday, Tessa and Simon toured an authentic boat from 1880.",
+          "t0": 78.15,
+          "t1": 83.15
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "They saw one clear outcome of river steam design at work.",
+          "t0": 83.15,
+          "t1": 87.63
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Helping Sea Creatures at the Rescue Aquarium",
+      "duration_sec": 88.581,
+      "model": "gemini-2.5-pro-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Helping Sea Creatures at the Rescue Aquarium",
+          "t0": 0.0,
+          "t1": 1.82
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "After cold winter gales sweep the coast, park rangers bring chilled sea turtles to the bay aquarium.",
+          "t0": 1.82,
+          "t1": 11.16
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside the care hall, Doctor Clark works as head curator for the rescue tanks.",
+          "t0": 11.16,
+          "t1": 17.0
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Warm heated pools help revive weak turtles found on damp sand after rough storms.",
+          "t0": 17.0,
+          "t1": 23.1
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each Saturday morning, a trained volunteer weighs silver fish in a clean steel container for meals.",
+          "t0": 23.1,
+          "t1": 32.52
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "In the glass hall next door, a curious octopus stretches out one long tentacle.",
+          "t0": 32.52,
+          "t1": 38.32
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Rows of round suction cups let it pry open clams and climb glass walls with ease.",
+          "t0": 38.32,
+          "t1": 42.96
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "On the tour, Tessa asked how coastal teams guard endangered sea otters offshore.",
+          "t0": 42.96,
+          "t1": 49.02
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Doctor Clark pointed to a wide bay map to clarify where otters feed in the sea ecosystem.",
+          "t0": 49.02,
+          "t1": 55.56
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Divers also tie young kelp stems onto a flat rock plateau to restore reef food beds.",
+          "t0": 55.56,
+          "t1": 62.08
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Soon vibrant sea plants grow tall, and crabs and fish move back behind the rock barrier for shelter.",
+          "t0": 62.08,
+          "t1": 69.19
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Once a healed turtle swims well, vets choose a suitable calm cove with sea grass.",
+          "t0": 69.49,
+          "t1": 76.67
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Simon watched three healed turtles glide past the bell buoy toward open waves.",
+          "t0": 76.67,
+          "t1": 83.17
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Every guest left knowing how steady care keeps sea life safe.",
+          "t0": 83.17,
+          "t1": 88.581
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Finding North Under Wilderness Stars",
+      "duration_sec": 100.171,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Finding North Under Wilderness Stars",
+          "t0": 0.0,
+          "t1": 3.32
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Miles past town lamps, dark wilderness skies shine with bright stars above tall pines.",
+          "t0": 3.32,
+          "t1": 10.86
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Before camp, Nadia and Lucas watched a space documentary at school about sea travel.",
+          "t0": 10.86,
+          "t1": 17.12
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At dusk, hikers checked their sturdy log structure beside a quiet meadow rimmed by thick pine foliage.",
+          "t0": 17.12,
+          "t1": 23.62
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Dry split wood and warm wool wraps gave sufficient warmth on cold mountain nights.",
+          "t0": 23.62,
+          "t1": 29.54
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon after supper, barred owls began to awaken in the tall spruce trees.",
+          "t0": 29.54,
+          "t1": 36.5
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Their soft hoots were audible across the still camp.",
+          "t0": 36.5,
+          "t1": 39.96
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High above a jagged dark ridge, seven bright stars formed the bowl and long handle of the dipper.",
+          "t0": 39.96,
+          "t1": 47.56
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lucas raised his hand to inquire how early crews steered wood ships at sea.",
+          "t0": 47.56,
+          "t1": 53.02
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Mister Grant sketched a small star diagram and drew a bold chalk line up through the bowl's two front stars.",
+          "t0": 53.02,
+          "t1": 60.2
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tracing that line five bowl lengths past those pointer stars led straight to the North Star.",
+          "t0": 60.2,
+          "t1": 66.611
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "While other star groups wheel round all night, that single star holds its northern spot.",
+          "t0": 66.911,
+          "t1": 76.071
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Drawing clear sky charts took intelligent study by early sailors and guides.",
+          "t0": 76.071,
+          "t1": 84.091
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "By dim lamp light, Nadia copied the cup and arrow in her notebook inside the cozy trail shelter.",
+          "t0": 84.091,
+          "t1": 93.431
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even when camp lamps fade, clear star shapes still guide hikers home.",
+          "t0": 93.431,
+          "t1": 100.171
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "From Caterpillar to Monarch Chrysalis",
+      "duration_sec": 102.68,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "From Caterpillar to Monarch Chrysalis",
+          "t0": 0.0,
+          "t1": 3.48
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each fall, school clubs join an autumn park survey to track monarch wings.",
+          "t0": 3.48,
+          "t1": 9.76
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Tessa and Simon walk past the split-rail fence timber to check rows of green milkweed stems by the path.",
+          "t0": 9.76,
+          "t1": 17.38
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Under one broad leaf hangs a smooth green chrysalis ringed with tiny gold dots.",
+          "t0": 17.38,
+          "t1": 23.32
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On a strict morning schedule, the students inspect that hanging shell each day and note small changes.",
+          "t0": 23.32,
+          "t1": 32.16
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "By day ten, bright orange wings show right through the thin clear wall.",
+          "t0": 32.16,
+          "t1": 38.04
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Once an adult monarch dries its wings in warm air, it flies south to overcome stiff fall winds.",
+          "t0": 38.04,
+          "t1": 44.74
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When tired flyers rest on abundant fall blossoms, sweet flower nectar helps their bodies recover fast.",
+          "t0": 44.74,
+          "t1": 53.04
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "How can small insects lighter than a coin fly two thousand miles south to high mountain fir woods?",
+          "t0": 53.04,
+          "t1": 60.92
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Trained helpers gently press light wing tags onto each wing.",
+          "t0": 60.92,
+          "t1": 65.02
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Those small numbered dots give labs clear evidence of long flight routes.",
+          "t0": 65.02,
+          "t1": 71.04
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "When southern spotters mail tag codes in, labs calculate how many miles one insect flew each day.",
+          "t0": 71.34,
+          "t1": 80.66
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Class letters convey those completed flight maps to sister schools across the south.",
+          "t0": 80.66,
+          "t1": 89.3
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Planting native flower beds helps restore suitable rest stops for flyers each fall.",
+          "t0": 89.3,
+          "t1": 98.04
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Bright school gardens link green parks across the land.",
+          "t0": 98.04,
+          "t1": 102.68
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Tracking Plankton and Ocean Migrations",
+      "duration_sec": 88.002,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Tracking Plankton and Ocean Migrations",
+          "t0": 0.0,
+          "t1": 3.18
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At dawn on a tranquil bay, Doctor Clark's boat left on a coastal expedition.",
+          "t0": 3.18,
+          "t1": 9.0
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Near the bow, Nadia lifted black binoculars to spot whale spouts past the outer reef.",
+          "t0": 9.0,
+          "t1": 15.04
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Why do humpback whales make a long north migration every June?",
+          "t0": 15.04,
+          "t1": 19.64
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "One big clue floats unseen inside each drop of bay water.",
+          "t0": 19.64,
+          "t1": 24.5
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Doctor Clark pulled a fine mesh net behind the boat and filled a tall glass cylinder on deck.",
+          "t0": 24.5,
+          "t1": 31.02
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "To bare eyes, bay water in the tube looked clean and transparent.",
+          "t0": 31.02,
+          "t1": 35.88
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Yet under a curved glass lens, hundreds of green plankton became visible at once.",
+          "t0": 35.88,
+          "t1": 42.24
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Like an early astronomer grinding glass lenses to view distant moons, lens makers opened tiny worlds.",
+          "t0": 42.24,
+          "t1": 49.88
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Near the bright top zone of the bay, abundant sun helps sea plants make food for the whole sea ecosystem.",
+          "t0": 49.88,
+          "t1": 57.8
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Counting ruled boxes on a slide gives labs a quick method to calculate how many drifters fill one cup.",
+          "t0": 57.8,
+          "t1": 65.811
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Huge schools of tiny krill shrimp feed on those sea plants each day.",
+          "t0": 66.111,
+          "t1": 72.431
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Then giant whales scoop up the shrimp from June until early fall.",
+          "t0": 72.431,
+          "t1": 78.211
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Lucas saw how one drop of water gives clear evidence.",
+          "t0": 78.211,
+          "t1": 83.051
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Tiny drifters power long whale trips across the sea.",
+          "t0": 83.051,
+          "t1": 88.002
+        }
+      ]
+    }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "ecosystem",
+      "pron": "/EE-koh-sis-tum/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "camouflage",
+      "pron": "/KA-muh-flahzh/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "foliage",
+      "pron": "/FOH-lee-ij/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "abundant",
+      "pron": "/uh-BUN-dunt/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "blossom",
+      "pron": "/BLAH-sum/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "pollen",
+      "pron": "/PAH-lun/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "harvest",
+      "pron": "/HAR-vist/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "diagram",
+      "pron": "/DY-uh-gram/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "vibrant",
+      "pron": "/VY-brunt/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "outcome",
+      "pron": "/OWT-kum/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "freshwater",
+      "pron": "/FRESH-waw-tur/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "steamboat",
+      "pron": "/STEEM-boht/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "moisture",
+      "pron": "/MOYS-chur/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "container",
+      "pron": "/kun-TAY-nur/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "barrier",
+      "pron": "/BAIR-ee-ur/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "massive",
+      "pron": "/MA-siv/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "transition",
+      "pron": "/tran-ZIH-shun/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "audible",
+      "pron": "/AW-duh-bul/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "promote",
+      "pron": "/pruh-MOHT/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "authentic",
+      "pron": "/aw-THEN-tik/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "aquarium",
+      "pron": "/uh-KWAIR-ee-um/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "tentacle",
+      "pron": "/TEN-tuh-kul/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "endangered",
+      "pron": "/in-DAYN-jurd/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "restore",
+      "pron": "/rih-STOR/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "revive",
+      "pron": "/rih-VYV/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "volunteer",
+      "pron": "/vah-lun-TEER/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "curator",
+      "pron": "/kyoo-RAY-tur/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "suitable",
+      "pron": "/SOO-tuh-bul/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "plateau",
+      "pron": "/pla-TOH/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "clarify",
+      "pron": "/KLAIR-uh-fy/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "wilderness",
+      "pron": "/WIL-dur-nis/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "dipper",
+      "pron": "/DIH-pur/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "intelligent",
+      "pron": "/in-TEH-lih-junt/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "inquire",
+      "pron": "/in-KWYR/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "awaken",
+      "pron": "/uh-WAY-kun/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "bold",
+      "pron": "/BOHLD/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "jagged",
+      "pron": "/JA-gid/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "structure",
+      "pron": "/STRUK-chur/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "sufficient",
+      "pron": "/suh-FIH-shunt/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "documentary",
+      "pron": "/dah-kyuh-MEN-tuh-ree/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "chrysalis",
+      "pron": "/KRIH-suh-lis/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "survey",
+      "pron": "/SUR-vay/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "schedule",
+      "pron": "/SKEH-jool/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "evidence",
+      "pron": "/EH-vih-duns/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "inspect",
+      "pron": "/in-SPEKT/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "calculate",
+      "pron": "/KAL-kyuh-layt/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "convey",
+      "pron": "/kun-VAY/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "recover",
+      "pron": "/rih-KUH-vur/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "overcome",
+      "pron": "/oh-vur-KUM/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "timber",
+      "pron": "/TIM-bur/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "expedition",
+      "pron": "/ek-spuh-DIH-shun/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "plankton",
+      "pron": "/PLANK-tun/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "migration",
+      "pron": "/my-GRAY-shun/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "binoculars",
+      "pron": "/bih-NAH-kyuh-lurz/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "transparent",
+      "pron": "/trans-PAIR-unt/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "cylinder",
+      "pron": "/SIH-lin-dur/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "visible",
+      "pron": "/VIH-zuh-bul/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "tranquil",
+      "pron": "/TRAN-kwil/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "method",
+      "pron": "/MEH-thud/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "astronomer",
+      "pron": "/uh-STRAH-nuh-mur/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "83b4374df2c59d2a",
+    "u1_w02": "b4de23eaa3bef814",
+    "u1_w03": "d2f9e08320a3dde1",
+    "u1_w04": "0b296c2a64986321",
+    "u1_w05": "4ea75fc2c6425a3f",
+    "u1_w06": "412cb278462cf643",
+    "u1_w07": "85d16562387a637f",
+    "u1_w08": "0940ffe900bcfbe9",
+    "u1_w09": "0ca70e04e9b1e96a",
+    "u1_w10": "46bfb4416de5b3fc",
+    "u2_w01": "a22335832e46546b",
+    "u2_w02": "694d681a0157600c",
+    "u2_w03": "7902d11b8d3f6b2e",
+    "u2_w04": "bba812f683227cb6",
+    "u2_w05": "39f0ae4f3e679102",
+    "u2_w06": "f618e85ed2f0f174",
+    "u2_w07": "be21741d6c93732d",
+    "u2_w08": "918cd998d4d609d3",
+    "u2_w09": "6eed8b5ba4ef514d",
+    "u2_w10": "5fdde803617c1368",
+    "u3_w01": "0c693b38fefc9b6f",
+    "u3_w02": "fb17eada2fb7f809",
+    "u3_w03": "fdc0c60560f7e6ca",
+    "u3_w04": "dd12a6abf141df3e",
+    "u3_w05": "61a3f2b735cbba51",
+    "u3_w06": "bb6512683f715ebf",
+    "u3_w07": "0997fc947b725b48",
+    "u3_w08": "4fff1e99b28eacea",
+    "u3_w09": "81e1462c2f35b3a5",
+    "u3_w10": "98ffea19c115b3f6",
+    "u4_w01": "9ce03b50853d7794",
+    "u4_w02": "1db58f4b209b7ac1",
+    "u4_w03": "281a673f01c321dd",
+    "u4_w04": "39a86f3ae4263fc6",
+    "u4_w05": "a8db2c0df4e4157b",
+    "u4_w06": "a13c1ae6b08a526e",
+    "u4_w07": "3ceef367b484f6eb",
+    "u4_w08": "6f8636de829afae8",
+    "u4_w09": "0d8dd1d398e0db47",
+    "u4_w10": "f6e3aae1d9f1c75a",
+    "u5_w01": "b564e4b7f675c0e0",
+    "u5_w02": "61b73c2f9becb5c3",
+    "u5_w03": "d1a9628952a3a546",
+    "u5_w04": "6682820a102b90df",
+    "u5_w05": "0ee55fa33f6b84ce",
+    "u5_w06": "df9fddb639a0a7c3",
+    "u5_w07": "ca1edcc3fa3c647f",
+    "u5_w08": "b442864b2453a9bd",
+    "u5_w09": "f1d6cf8ad4eb7674",
+    "u5_w10": "4995beb7c8f1f963",
+    "u6_w01": "f4ebfca87da75c5c",
+    "u6_w02": "59d6101f5d466bee",
+    "u6_w03": "1bf2f3b7185eb489",
+    "u6_w04": "11de45b55daa30a3",
+    "u6_w05": "856b875359c37b66",
+    "u6_w06": "6688797dcb117104",
+    "u6_w07": "7a5187b78696cf7f",
+    "u6_w08": "30d06101d9f0c793",
+    "u6_w09": "b8b0381caab23339",
+    "u6_w10": "9ac8086044a9f43c"
+  },
+  "story_hashes": {
+    "u1": "c5e7b027410bf6c6",
+    "u2": "7971eecb13aedbe2",
+    "u3": "675d317c240efa45",
+    "u4": "83e47f13a175fc9f",
+    "u5": "55ba64ffc1c358e9",
+    "u6": "a95cbf732189aa24"
+  }
+}

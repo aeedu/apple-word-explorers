@@ -1,13 +1,14 @@
 {
   "book": "2A",
+  "edition": "2027 EDITION",
   "voice": "Aoede",
   "sample_rate_hz": 24000,
   "stories": {
     "u1": {
       "unit": 1,
       "title": "Crossing the Stream with Mister Wells",
-      "duration_sec": 48.411,
-      "model": "gemini-2.5-flash-preview-tts",
+      "duration_sec": 70.331,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -15,127 +16,127 @@
           "kind": "subhead",
           "text": "Crossing the Stream with Mister Wells",
           "t0": 0.0,
-          "t1": 2.64
+          "t1": 2.9
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
           "text": "On Sunday, Ella and Toby walk down to Cedar Stream.",
-          "t0": 2.64,
-          "t1": 6.7
+          "t0": 2.9,
+          "t1": 6.76
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Mister Wells is a kind neighbor who checks the park trails.",
-          "t0": 6.7,
-          "t1": 9.04
+          "text": "Mister Wells is a kind neighbor who checks the park trails after big storms.",
+          "t0": 6.76,
+          "t1": 11.1
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Heavy rain last night pushed the creek to a high level.",
-          "t0": 9.04,
-          "t1": 12.7
+          "text": "Steady rain last night pushed the clear stream to a high level.",
+          "t0": 11.1,
+          "t1": 15.04
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Today the team will measure the water near the bridge.",
-          "t0": 12.7,
-          "t1": 16.56
+          "text": "Today the three helpers will measure the water near the old wood bridge.",
+          "t0": 15.04,
+          "t1": 18.96
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Toby drops a wooden pole until it hits the sand.",
-          "t0": 16.56,
-          "t1": 19.92
+          "text": "Toby drops a tall wooden pole until it hits the sand.",
+          "t0": 18.96,
+          "t1": 22.46
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Ella reads the mark and writes the length on her pad.",
-          "t0": 19.92,
-          "t1": 22.88
+          "text": "Ella reads the wet water mark and writes the exact length on her pad.",
+          "t0": 22.46,
+          "t1": 26.44
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Dry leaves float past their boots toward the bend!",
-          "t0": 22.88,
-          "t1": 25.86
+          "text": "Bright yellow leaves float past their boots toward the creek bend.",
+          "t0": 26.44,
+          "t1": 30.08
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Next, they cross the bridge and follow a quiet path.",
-          "t0": 25.86,
-          "t1": 29.26
+          "text": "Next, they cross the bridge and follow a quiet dirt path through the trees.",
+          "t0": 30.08,
+          "t1": 34.74
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Soon a young duck cries out from grass by the bank!",
-          "t0": 29.26,
-          "t1": 30.52
+          "text": "Soon a young duck calls out from thick grass by the bank.",
+          "t0": 34.74,
+          "t1": 38.2
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Its foot is caught between two tree roots above the creek.",
-          "t0": 30.52,
-          "t1": 35.62
+          "text": "One small foot is stuck between two tree roots above the creek.",
+          "t0": 38.2,
+          "t1": 41.98
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Ella stays calm and brave on a flat rock in reach.",
-          "t0": 35.62,
-          "t1": 38.68
+          "text": "Ella kneels on a flat rock and stays calm and brave in reach.",
+          "t0": 41.98,
+          "t1": 46.08
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Mister Wells holds her hand while they rescue the small bird.",
-          "t0": 38.68,
-          "t1": 42.34
+          "text": "Mister Wells holds her hand while they gently rescue the little bird.",
+          "t0": 46.08,
+          "t1": 50.011
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "The duck swims back to its mom in the green, shady pond!",
-          "t0": 42.34,
-          "t1": 45.58
+          "text": "Once free, the duck swims back to its mom in the shady pond.",
+          "t0": 50.311,
+          "t1": 61.391
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Helping ducks makes our walk by the creek feel great.",
-          "t0": 45.58,
-          "t1": 48.411
+          "text": "Helping wild birds makes their Sunday walk feel great!",
+          "t0": 61.391,
+          "t1": 70.331
         }
       ]
     },
     "u2": {
       "unit": 2,
       "title": "Earthworms Under Our Backyard Soil",
-      "duration_sec": 59.57,
-      "model": "gemini-3.8-flash-tts",
+      "duration_sec": 83.65,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -143,119 +144,127 @@
           "kind": "subhead",
           "text": "Earthworms Under Our Backyard Soil",
           "t0": 0.0,
-          "t1": 1.54
+          "t1": 3.16
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
           "text": "Can you spot a nature clue right in your own backyard?",
-          "t0": 1.54,
-          "t1": 5.74
+          "t0": 3.16,
+          "t1": 7.34
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "After dinner, Evan and Nora take a lantern out to the garden.",
-          "t0": 5.74,
-          "t1": 11.32
+          "text": "After dinner, Evan and Nora take a camp lantern and pad out to the garden.",
+          "t0": 7.34,
+          "t1": 13.22
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "The fence casts a long, dark shadow across the lawn.",
-          "t0": 11.32,
-          "t1": 17.02
+          "text": "The tall fence casts a long, dark shadow across the wet grass.",
+          "t0": 13.22,
+          "t1": 18.28
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "After rain, one earthworm crawls out onto the damp soil!",
-          "t0": 17.02,
-          "t1": 20.88
+          "text": "After light rain, one brown earthworm crawls out onto the damp soil.",
+          "t0": 18.28,
+          "t1": 23.88
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Its skin feels wet and slippery, yet hairs grip the dirt.",
-          "t0": 20.88,
-          "t1": 25.3
+          "text": "Its wet skin feels slippery, yet tiny short hairs help it grip the dirt.",
+          "t0": 23.88,
+          "t1": 30.14
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "All night, worms dig tunnels through tough clay under the grass.",
-          "t0": 25.3,
-          "t1": 29.94
+          "text": "Evan and Nora follow small dirt mounds by the bean rows.",
+          "t0": 30.14,
+          "t1": 34.86
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Those tunnels let fresh air and rain reach garden roots.",
-          "t0": 29.94,
-          "t1": 33.28
+          "text": "They use a wood ruler to measure one worm's length on the path.",
+          "t0": 34.86,
+          "t1": 38.96
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Worms eat dead leaves and turn them into rich, dark dirt!",
-          "t0": 33.28,
-          "t1": 40.12
+          "text": "All night, worms dig deep tunnels through tough clay under the lawn.",
+          "t0": 38.96,
+          "t1": 44.76
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Evan counts seven worms beside the bean rows.",
-          "t0": 40.12,
-          "t1": 43.26
+          "text": "Those open tunnels let fresh air and rain reach plant roots.",
+          "t0": 44.76,
+          "t1": 48.78
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Nora opens her notebook to record that number on a chart.",
-          "t0": 43.26,
-          "t1": 46.56
+          "text": "Worms also eat dead leaves and turn them into rich plant food.",
+          "t0": 48.78,
+          "t1": 53.98
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "On Monday, both students will trade notes with friends in class.",
-          "t0": 46.56,
-          "t1": 50.64
+          "text": "Evan counts seven worms near the beans.",
+          "t0": 53.98,
+          "t1": 57.08
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Farmers need these small helpers under our shoes every spring!",
-          "t0": 50.64,
-          "t1": 56.94
+          "text": "Nora opens her pad to record that count on a neat chart.",
+          "t0": 57.08,
+          "t1": 60.92
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Worms work at night to keep our garden green.",
-          "t0": 56.94,
-          "t1": 59.57
+          "text": "On Monday, both friends will trade notes and compare counts in class.",
+          "t0": 60.92,
+          "t1": 66.76
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even their kind neighbor loves how these small worms help the yard.",
+          "t0": 67.06,
+          "t1": 83.65
         }
       ]
     },
     "u3": {
       "unit": 3,
       "title": "Secrets of the Desert Lizard",
-      "duration_sec": 63.04,
-      "model": "gemini-3.1-flash-tts-preview",
+      "duration_sec": 70.202,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -263,119 +272,119 @@
           "kind": "subhead",
           "text": "Secrets of the Desert Lizard",
           "t0": 0.0,
-          "t1": 2.84
+          "t1": 3.04
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "In a hot, dry desert, one lizard rests inside a shaded bush.",
-          "t0": 2.84,
-          "t1": 7.32
+          "text": "In a hot, dry desert, one green lizard rests inside a shaded bush.",
+          "t0": 3.04,
+          "t1": 8.9
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "This clever creature has neat ways to catch insects!",
-          "t0": 7.32,
-          "t1": 13.92
+          "text": "This smart creature has neat ways to catch bugs for lunch.",
+          "t0": 8.9,
+          "t1": 13.34
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Its tail curls in a loop around a branch to hold tight.",
-          "t0": 13.92,
-          "t1": 16.14
+          "text": "Its long tail curls in a loop around a dry branch to hold tight.",
+          "t0": 13.34,
+          "t1": 17.88
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each eye turns by itself to watch two places at once.",
-          "t0": 16.14,
-          "t1": 21.16
+          "text": "Four sharp toes grip the tough bark with ease.",
+          "t0": 17.88,
+          "t1": 21.64
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "When a beetle lands, the lizard will unfold its long tongue!",
-          "t0": 21.16,
-          "t1": 25.7
+          "text": "Each eye turns by itself to watch two spots at once.",
+          "t0": 21.64,
+          "t1": 25.0
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Four sharp toes grip the bark so the lizard never slips.",
-          "t0": 25.7,
-          "t1": 30.62
+          "text": "When a small beetle lands nearby, the lizard can unfold its sticky tongue to the full length of its body.",
+          "t0": 25.0,
+          "t1": 34.02
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "How did teams solve the puzzle of its changing skin?",
-          "t0": 30.62,
-          "t1": 33.76
+          "text": "For years, science teams checked each small clue to solve the puzzle of its skin.",
+          "t0": 34.02,
+          "t1": 41.04
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "People once thought it just matched brown bark or sand.",
-          "t0": 33.76,
-          "t1": 38.98
+          "text": "Folks once thought the lizard just matched brown sand or dark shadow.",
+          "t0": 41.04,
+          "t1": 46.44
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "In fact, its skin shifts color to cool off in sunlight!",
-          "t0": 38.98,
-          "t1": 43.7
+          "text": "Now teams know its skin shifts color to cool off in hot sun.",
+          "t0": 46.44,
+          "t1": 50.9
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Bold stripes also warn other lizards on the rocks nearby.",
-          "t0": 43.7,
-          "t1": 47.68
+          "text": "Bold stripes also warn other lizards on nearby rocks.",
+          "t0": 50.9,
+          "t1": 56.32
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "At the zoo, keepers scrub the window walls every morning.",
-          "t0": 47.68,
-          "t1": 53.14
+          "text": "At the zoo, keepers scrub the glass window walls each day.",
+          "t0": 56.32,
+          "t1": 59.58
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "They polish a clear, smooth jar where crickets stay for lunch.",
-          "t0": 53.14,
-          "t1": 58.32
+          "text": "Next, they polish a clear glass jar full of crickets for lunch.",
+          "t0": 59.58,
+          "t1": 64.811
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Children stand by the glass to watch the lizard climb!",
-          "t0": 58.32,
-          "t1": 63.04
+          "text": "Keepers also record each meal while kids watch the lizard climb.",
+          "t0": 65.111,
+          "t1": 70.202
         }
       ]
     },
     "u4": {
       "unit": 4,
       "title": "How Sailors Mapped the Sea",
-      "duration_sec": 63.17,
-      "model": "gemini-3.8-flash-lite-tts",
+      "duration_sec": 78.18,
+      "model": "gemini-3.1-flash-tts-preview",
       "sentences": [
         {
           "idx": 0,
@@ -383,119 +392,127 @@
           "kind": "subhead",
           "text": "How Sailors Mapped the Sea",
           "t0": 0.0,
-          "t1": 2.78
+          "t1": 2.42
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Long ago, crossing the wide, blue ocean took brave teamwork.",
-          "t0": 2.78,
-          "t1": 6.26
+          "text": "Long ago, crossing the wide blue sea took hard work and brave teams.",
+          "t0": 2.42,
+          "t1": 7.48
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "No phone could share weather news with a ship at sea!",
-          "t0": 6.26,
-          "t1": 11.74
+          "text": "Back then, no phone could share storm news with a ship far from land.",
+          "t0": 7.48,
+          "t1": 13.1
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Near shore, men pulled a wooden paddle to turn their boats.",
-          "t0": 11.74,
-          "t1": 16.12
+          "text": "Near rocky shores, men pulled a wood paddle to turn small boats.",
+          "t0": 13.1,
+          "t1": 19.46
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Farther out, wind filled the sails and made vessels glide.",
-          "t0": 16.12,
-          "t1": 22.7
+          "text": "Out on open waves, strong wind filled white sails and made ships glide fast.",
+          "t0": 19.46,
+          "t1": 25.36
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Each sailor watched the North Star at night to steer home.",
-          "t0": 22.7,
-          "t1": 26.06
+          "text": "Each sailor watched the bright North Star at night.",
+          "t0": 25.36,
+          "t1": 29.5
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Even on stormy nights, captains kept notes in a dry log.",
-          "t0": 26.06,
-          "t1": 30.5
+          "text": "That star helped crews follow the right way home.",
+          "t0": 29.5,
+          "t1": 34.82
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "When ships reached islands, crews drew every harbor and hill.",
-          "t0": 30.5,
-          "t1": 35.3
+          "text": "Even on dark, stormy nights, they kept a warm lantern lit on deck.",
+          "t0": 34.82,
+          "t1": 37.88
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Back in town, a mapmaker drew those lines on clean paper.",
-          "t0": 35.3,
-          "t1": 39.32
+          "text": "Captains sat inside to record wind notes in a dry log.",
+          "t0": 37.88,
+          "t1": 42.94
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Straight lines helped divide each ocean chart into equal parts.",
-          "t0": 39.32,
-          "t1": 45.2
+          "text": "When ships reached new islands, crews drew each quiet harbor and rocky hill.",
+          "t0": 42.94,
+          "t1": 49.0
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "One simple symbol marked ports, while stars showed rocks.",
-          "t0": 45.2,
-          "t1": 49.7
+          "text": "Back in town, a skilled mapmaker traced those lines onto clean paper.",
+          "t0": 49.0,
+          "t1": 54.3
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Captains read the map key before putting food on board.",
-          "t0": 49.7,
-          "t1": 53.44
+          "text": "Straight grid lines helped divide each chart into equal parts.",
+          "t0": 54.3,
+          "t1": 59.18
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Careful charts helped ships cross the ocean and sail back home!",
-          "t0": 53.44,
-          "t1": 59.92
+          "text": "One simple symbol marked each safe port, while small star marks showed hidden rocks near shore.",
+          "t0": 59.18,
+          "t1": 65.6
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Even today, boats keep paper maps inside the cabin.",
-          "t0": 59.92,
-          "t1": 63.17
+          "text": "Crews would unfold the chart and read the map key before loading food.",
+          "t0": 65.6,
+          "t1": 72.16
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even now, boats keep paper maps in the cabin as safe backup guides.",
+          "t0": 72.46,
+          "t1": 78.18
         }
       ]
     },
     "u5": {
       "unit": 5,
       "title": "Coral Reefs Under the Sea",
-      "duration_sec": 55.211,
-      "model": "gemini-2.5-flash-preview-tts",
+      "duration_sec": 66.15,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -503,119 +520,119 @@
           "kind": "subhead",
           "text": "Coral Reefs Under the Sea",
           "t0": 0.0,
-          "t1": 2.26
+          "t1": 1.72
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Just under the ocean surface sits a village of sea animals.",
-          "t0": 2.26,
-          "t1": 7.32
+          "text": "Just under the bright ocean surface sits a busy town of sea creatures.",
+          "t0": 1.72,
+          "t1": 6.3
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Year by year, coral builds walls and tunnels out of shell.",
-          "t0": 7.32,
-          "t1": 11.36
+          "text": "Year by year, small sea animals build hard coral walls and shaded tunnels out of shell.",
+          "t0": 6.3,
+          "t1": 13.26
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "This reef feeds crabs, turtles, and hundreds of fish!",
-          "t0": 11.36,
-          "t1": 15.92
+          "text": "This wide reef feeds crabs and fish, while green sea turtles glide smoothly past the rocks.",
+          "t0": 13.26,
+          "t1": 20.2
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "One bright clownfish swims among sea plants that can sting.",
-          "t0": 15.92,
-          "t1": 20.28
+          "text": "One bright clownfish swims among soft sea plants that can sting.",
+          "t0": 20.2,
+          "t1": 24.7
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "A thick coat on its skin helps protect the fish!",
-          "t0": 20.28,
-          "t1": 23.68
+          "text": "A thick coat on its skin helps protect the fish from stings.",
+          "t0": 24.7,
+          "t1": 29.68
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "In turn, the clownfish chases hungry biters away from its home.",
-          "t0": 23.68,
-          "t1": 27.82
+          "text": "In turn, the clownfish chases hungry biters away to help protect its home.",
+          "t0": 29.68,
+          "t1": 33.88
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Each shiny scale flashes when morning sun enters the water.",
-          "t0": 27.82,
-          "t1": 32.56
+          "text": "Each shiny scale flashes when warm sun shines into the clear sea.",
+          "t0": 33.88,
+          "t1": 40.96
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "White bands make a bold, clear pattern across its body.",
-          "t0": 32.56,
-          "t1": 36.2
+          "text": "White bands form a bold stripe pattern down its side.",
+          "t0": 40.96,
+          "t1": 41.76
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Those stripes trick sharks that swim past the reef!",
-          "t0": 36.2,
-          "t1": 39.64
+          "text": "Those bright stripes trick sharks that swim past the reef.",
+          "t0": 41.76,
+          "t1": 48.7
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Swimmers never kick the coral or drop a sharp hook there.",
-          "t0": 39.64,
-          "t1": 43.88
+          "text": "Good swimmers never kick the hard coral or drop a sharp hook there.",
+          "t0": 48.7,
+          "t1": 51.98
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Old snail shells never go to waste on the sand.",
-          "t0": 43.88,
-          "t1": 46.88
+          "text": "Old snail shells on the sand never go to waste.",
+          "t0": 51.98,
+          "t1": 55.48
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Crabs reuse empty shells as cozy, safe homes while they grow!",
-          "t0": 46.88,
-          "t1": 51.06
+          "text": "Small crabs reuse those shells as cozy, safe homes while they grow.",
+          "t0": 55.48,
+          "t1": 61.62
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Healthy reefs also block big waves from hitting the beach.",
-          "t0": 51.06,
-          "t1": 55.211
+          "text": "Strong coral reefs also protect the beach by blocking big ocean waves.",
+          "t0": 61.62,
+          "t1": 66.15
         }
       ]
     },
     "u6": {
       "unit": 6,
       "title": "Music Camp on Pine Mountain",
-      "duration_sec": 58.94,
-      "model": "gemini-3.8-flash-tts",
+      "duration_sec": 71.522,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -623,113 +640,545 @@
           "kind": "subhead",
           "text": "Music Camp on Pine Mountain",
           "t0": 0.0,
-          "t1": 2.24
+          "t1": 2.68
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "This week our school band rode a bus up Pine Mountain!",
-          "t0": 2.24,
-          "t1": 5.86
+          "text": "This week, our school band rode a yellow bus up Pine Mountain for camp.",
+          "t0": 2.68,
+          "t1": 8.62
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each big wheel rolled up a steep lane in the woods.",
-          "t0": 5.86,
-          "t1": 10.4
+          "text": "Each big wheel rolled up a steep lane past a clear stream.",
+          "t0": 8.62,
+          "t1": 13.64
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Halfway up, our bus drove right through a tunnel cut in rock.",
-          "t0": 10.4,
-          "t1": 16.0
+          "text": "Halfway up the ridge, our bus drove right through a cool tunnel cut in rock.",
+          "t0": 13.64,
+          "t1": 19.52
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "By the camp path, Missus Baker showed us a rabbit burrow.",
-          "t0": 16.0,
-          "t1": 20.18
+          "text": "Beside the camp path, Missus Baker showed us a warm rabbit burrow under tree roots.",
+          "t0": 19.52,
+          "t1": 25.92
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Deep, warm rooms in dirt help rabbits survive winter snow!",
-          "t0": 20.18,
-          "t1": 24.16
+          "text": "Deep rooms under the soil protect wild rabbits.",
+          "t0": 25.92,
+          "t1": 30.42
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Each day, we set our chairs out on the wooden stage.",
-          "t0": 24.16,
-          "t1": 28.16
+          "text": "Warm walls help them survive winter snow.",
+          "t0": 30.42,
+          "t1": 33.58
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Kids listen well because each band friend earns respect.",
-          "t0": 28.16,
-          "t1": 32.28
+          "text": "Each day, we set stands and chairs out on the wood stage.",
+          "t0": 33.58,
+          "t1": 38.5
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "At noon, we decide which three songs to play on Friday.",
-          "t0": 32.28,
-          "t1": 37.82
+          "text": "Kids listen well at practice because each friend earns true respect.",
+          "t0": 38.5,
+          "t1": 43.5
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Folks from town bring cans of soup to donate at the gate!",
-          "t0": 37.82,
-          "t1": 41.42
+          "text": "At noon, we vote to decide which three songs to play on Friday.",
+          "t0": 43.5,
+          "t1": 48.2
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Helpers pack those heavy cans in boxes for the food drive.",
-          "t0": 41.42,
-          "t1": 45.62
+          "text": "Kind neighbors from town bring cans of soup to donate at the camp gate.",
+          "t0": 48.2,
+          "t1": 53.68
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "At dusk, we play our last march under a clear, blue sky.",
-          "t0": 45.62,
-          "t1": 49.08
+          "text": "Helpers pack those cans into boxes for the food drive so town families can share warm meals.",
+          "t0": 53.68,
+          "t1": 60.66
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Making music outside feels great when it helps town homes too!",
-          "t0": 49.08,
-          "t1": 54.18
+          "text": "At dusk, camp lanterns glow as we play our closing march under a clear sky.",
+          "t0": 60.66,
+          "t1": 66.931
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "On Sunday, our yellow bus rolls back down the hill.",
-          "t0": 54.18,
-          "t1": 58.94
+          "text": "Making music outdoors feels great when it helps town folks too!",
+          "t0": 67.231,
+          "t1": 71.522
         }
       ]
     }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "brave",
+      "pron": "/BRAYV/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "float",
+      "pron": "/FLOHT/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "stream",
+      "pron": "/STREEM/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "follow",
+      "pron": "/FAH-loh/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "measure",
+      "pron": "/MEH-zhur/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "length",
+      "pron": "/LENGTH/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "level",
+      "pron": "/LEH-vul/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "rescue",
+      "pron": "/RES-kyoo/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "neighbor",
+      "pron": "/NAY-bur/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "cross",
+      "pron": "/KRAWS/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "backyard",
+      "pron": "/BAK-yard/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "earthworm",
+      "pron": "/URTH-wurm/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "soil",
+      "pron": "/SOYL/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "record",
+      "pron": "/ri-KORD/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "lantern",
+      "pron": "/LAN-turn/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "shadow",
+      "pron": "/SHA-doh/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "slippery",
+      "pron": "/SLIP-uh-ree/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "tough",
+      "pron": "/TUF/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "trade",
+      "pron": "/TRAYD/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "clue",
+      "pron": "/KLOO/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "desert",
+      "pron": "/DEH-zurt/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "creature",
+      "pron": "/KREE-chur/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "shaded",
+      "pron": "/SHAY-did/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "loop",
+      "pron": "/LOOP/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "polish",
+      "pron": "/PAH-lish/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "scrub",
+      "pron": "/SKRUB/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "solve",
+      "pron": "/SAHLV/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "unfold",
+      "pron": "/un-FOHLD/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "sharp",
+      "pron": "/SHARP/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "jar",
+      "pron": "/JAR/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "sailor",
+      "pron": "/SAY-lur/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "mapmaker",
+      "pron": "/MAP-may-kur/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "divide",
+      "pron": "/di-VYD/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "paddle",
+      "pron": "/PA-dul/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "glide",
+      "pron": "/GLYD/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "symbol",
+      "pron": "/SIM-bul/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "share",
+      "pron": "/SHAIR/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "stormy",
+      "pron": "/STOR-mee/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "wide",
+      "pron": "/WYD/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "simple",
+      "pron": "/SIM-pul/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "surface",
+      "pron": "/SUR-fis/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "coral",
+      "pron": "/KOR-ul/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "clownfish",
+      "pron": "/KLOWN-fish/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "scale",
+      "pron": "/SKAYL/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "protect",
+      "pron": "/pruh-TEKT/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "pattern",
+      "pron": "/PA-turn/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "reuse",
+      "pron": "/ree-YOOZ/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "ocean",
+      "pron": "/OH-shun/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "thick",
+      "pron": "/THIK/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "hook",
+      "pron": "/HOOK/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "mountain",
+      "pron": "/MOWN-tun/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "tunnel",
+      "pron": "/TUH-nul/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "burrow",
+      "pron": "/BUR-oh/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "stage",
+      "pron": "/STAYJ/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "survive",
+      "pron": "/sur-VYV/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "donate",
+      "pron": "/DOH-nayt/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "decide",
+      "pron": "/di-SYD/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "respect",
+      "pron": "/ri-SPEKT/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "wheel",
+      "pron": "/WEEL/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "lane",
+      "pron": "/LAYN/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "25e0c0208c7a9b9d",
+    "u1_w02": "533b43c2e335b142",
+    "u1_w03": "30d06cf0f654f8ea",
+    "u1_w04": "140816f413f5c356",
+    "u1_w05": "643e519a6976ed0f",
+    "u1_w06": "98b2b5735f55118f",
+    "u1_w07": "d6979b0de74c7e3c",
+    "u1_w08": "f282910c730b02df",
+    "u1_w09": "bc768a0e5bd93f08",
+    "u1_w10": "e3c6e77e4beac996",
+    "u2_w01": "92af1b81db19facb",
+    "u2_w02": "a9ac0a8d70b3ca94",
+    "u2_w03": "1151518ce6eec7db",
+    "u2_w04": "362f5b255743aa0d",
+    "u2_w05": "769840ae1acbcb67",
+    "u2_w06": "70745799ac954b2f",
+    "u2_w07": "84ed9c41d238addc",
+    "u2_w08": "0f47cdfcf2ee9c9e",
+    "u2_w09": "a04b8938fc6edd85",
+    "u2_w10": "a019cdeef4abca58",
+    "u3_w01": "499d323a1b752b50",
+    "u3_w02": "f520543e14b08b6a",
+    "u3_w03": "b1fd43b198587c6e",
+    "u3_w04": "4c50b94592ec8f44",
+    "u3_w05": "4c08d6389cc48f68",
+    "u3_w06": "cd324d2567d8fe8b",
+    "u3_w07": "5330e64337a10dd2",
+    "u3_w08": "795be77f42c14f8d",
+    "u3_w09": "7198dac1c00982c1",
+    "u3_w10": "18c86c1d6995fd38",
+    "u4_w01": "e4f1df0c9fe3bd04",
+    "u4_w02": "0620a43f2a39dcee",
+    "u4_w03": "2889d3c3a8aca3fb",
+    "u4_w04": "2cbe9753dfa4f8d4",
+    "u4_w05": "e0425e8293107f49",
+    "u4_w06": "9321ed79b5417d8e",
+    "u4_w07": "0156cbcff3b02657",
+    "u4_w08": "331a892fccf20c03",
+    "u4_w09": "3552f78be5618198",
+    "u4_w10": "53870c31b276726f",
+    "u5_w01": "c678ae10f22b031b",
+    "u5_w02": "7a8e50dd78b7b9a4",
+    "u5_w03": "80230ef52901426d",
+    "u5_w04": "11a11616af739cde",
+    "u5_w05": "d97936a73cccc8c6",
+    "u5_w06": "4fc42087fa90c347",
+    "u5_w07": "6c080e787be6d59e",
+    "u5_w08": "89c21a0e313191c4",
+    "u5_w09": "761a561bfc9e3bc2",
+    "u5_w10": "f87a2dfd506e3bcb",
+    "u6_w01": "5a49675fe531a3eb",
+    "u6_w02": "116546db338a389a",
+    "u6_w03": "eed8c2908eff412e",
+    "u6_w04": "d6df680ed3420098",
+    "u6_w05": "a4d9d63c5ce5b6be",
+    "u6_w06": "d56dc421efe4ec85",
+    "u6_w07": "72cacda263546438",
+    "u6_w08": "5bdb6e9b73a560a8",
+    "u6_w09": "bc596a7746d5a7ff",
+    "u6_w10": "a7a19f18a6545733"
+  },
+  "story_hashes": {
+    "u1": "e0bee6e3d720f652",
+    "u2": "d81e9bd9e24cb35b",
+    "u3": "346f8d7efcfc87f6",
+    "u4": "7fc1b6b0f82010b9",
+    "u5": "1d0d6fa9fefc43e1",
+    "u6": "1ad900629b1732d9"
   }
 }

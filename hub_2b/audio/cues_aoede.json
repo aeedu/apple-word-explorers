@@ -1,13 +1,14 @@
 {
   "book": "2B",
+  "edition": "2027 EDITION",
   "voice": "Aoede",
   "sample_rate_hz": 24000,
   "stories": {
     "u1": {
       "unit": 1,
       "title": "Kelp Forests and Ocean Divers",
-      "duration_sec": 59.61,
-      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "duration_sec": 84.83,
+      "model": "gemini-3.1-flash-tts-preview",
       "sentences": [
         {
           "idx": 0,
@@ -15,111 +16,135 @@
           "kind": "subhead",
           "text": "Kelp Forests and Ocean Divers",
           "t0": 0.0,
-          "t1": 2.56
+          "t1": 2.18
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Along the coast, kelp grows up from rocks in shallow water near shore.",
-          "t0": 2.56,
-          "t1": 7.22
+          "text": "Along the rocky coast, tall kelp grows from stones in shallow water near shore.",
+          "t0": 2.18,
+          "t1": 9.64
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Like trees in woods, blades make a home in the sea for crabs and fish!",
-          "t0": 7.22,
-          "t1": 12.16
+          "text": "Like forest trees, wide golden blades shelter crabs and small fish beneath the waves.",
+          "t0": 9.64,
+          "t1": 16.22
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each stem has hollow bulbs that pull blades up toward the sun.",
-          "t0": 12.16,
-          "t1": 16.48
+          "text": "Each strong stem holds hollow air bulbs.",
+          "t0": 16.22,
+          "t1": 20.06
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Sun helps leaves make food and put fresh oxygen into the sea all day!",
-          "t0": 16.48,
-          "t1": 21.28
+          "text": "Those gas bulbs lift green leaves toward bright morning sun.",
+          "t0": 20.06,
+          "t1": 25.42
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "On Saturday, Clara and Owen watch one diver step off the boat deck.",
-          "t0": 21.28,
-          "t1": 26.14
+          "text": "Sunlit leaves make plant food and put fresh oxygen into the ocean all day.",
+          "t0": 25.42,
+          "t1": 32.52
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Coach Reed wears a rubber suit with a warm, snug layer inside.",
-          "t0": 26.14,
-          "t1": 30.24
+          "text": "On Saturday, Clara and Owen watch one diver step off the deck of a study boat.",
+          "t0": 32.52,
+          "t1": 37.5
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "He swims down a narrow gap where stems sway back and forth in the tide.",
-          "t0": 30.24,
-          "t1": 34.7
+          "text": "Coach Reed wears a warm fleece layer inside his suit.",
+          "t0": 37.5,
+          "t1": 43.02
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Wide, green blades trap water inside so fish can hide from sharks!",
-          "t0": 34.7,
-          "t1": 37.74
+          "text": "He straps a metal air tank firmly onto his back.",
+          "t0": 43.02,
+          "t1": 46.46
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Up on top of the bay, otters wrap in kelp and relax on the waves.",
-          "t0": 37.74,
-          "t1": 43.74
+          "text": "Then he swims down through a narrow gap where long blades sway in the tide.",
+          "t0": 46.46,
+          "t1": 52.46
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Coach Reed clips a small sensor onto a rock near the sand floor.",
-          "t0": 43.74,
-          "t1": 47.8
+          "text": "Wide kelp fronds trap calm water so young fish can hide well from big sharks.",
+          "t0": 52.46,
+          "t1": 57.8
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "That tool checks water heat each hour from June until fall comes, while Clara writes the numbers down.",
-          "t0": 47.8,
-          "t1": 54.03
+          "text": "Up on top of the bay, a furry sea otter wraps in kelp to relax on gentle waves.",
+          "t0": 57.8,
+          "t1": 64.4
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Kelp beds keep coast bays clean and safe for fish all through the year!",
-          "t0": 54.33,
-          "t1": 59.61
+          "text": "Down near the sandy floor, Coach Reed clips a small sensor onto a flat reef stone.",
+          "t0": 64.4,
+          "t1": 71.57
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "That neat meter checks water heat each hour from June through fall.",
+          "t0": 71.87,
+          "t1": 77.05
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Back on deck, Clara writes each reading in her notebook.",
+          "t0": 77.05,
+          "t1": 81.29
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Healthy kelp beds keep bays safe all year!",
+          "t0": 81.29,
+          "t1": 84.83
         }
       ]
     },
     "u2": {
       "unit": 2,
       "title": "Morning Fog at the Harbor Market",
-      "duration_sec": 58.55,
-      "model": "gemini-4-live",
+      "duration_sec": 85.621,
+      "model": "gemini-2.5-pro-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -127,111 +152,135 @@
           "kind": "subhead",
           "text": "Morning Fog at the Harbor Market",
           "t0": 0.0,
-          "t1": 2.48
+          "t1": 1.7
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Right at dawn, white fog rolls across the pier by the bay.",
-          "t0": 2.48,
-          "t1": 6.88
+          "text": "Right at dawn, thick white fog rolls across the harbor pier.",
+          "t0": 1.7,
+          "t1": 8.84
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Gulls surround the boats while crews carry wood boxes up to the town market!",
-          "t0": 6.88,
-          "t1": 11.76
+          "text": "Out on the bay, a bell buoy rings as soft waves rock it.",
+          "t0": 8.84,
+          "t1": 12.5
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Miles and Ruby walk down to help Mister Grant set up his fruit stand.",
-          "t0": 11.76,
-          "t1": 16.38
+          "text": "Boats glide over shallow water while hungry gulls surround the wood decks.",
+          "t0": 12.5,
+          "t1": 19.5
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "First, they fasten tent ropes to hooks so wind gusts cannot lift the roof.",
-          "t0": 16.38,
-          "t1": 19.38
+          "text": "Crews carry full wood crates up to the town market.",
+          "t0": 19.5,
+          "t1": 23.98
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Next, Ruby helps examine figs and plums packed inside each wood box.",
-          "t0": 19.38,
-          "t1": 24.48
+          "text": "Miles and Ruby wear a warm fleece layer against the cool mist.",
+          "t0": 23.98,
+          "t1": 29.08
         },
         {
           "idx": 6,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Shoppers smile when they see that each peach on top is soft and ripe!",
-          "t0": 24.48,
-          "t1": 28.84
+          "text": "They walk down to help Mister Grant open his stand.",
+          "t0": 29.08,
+          "t1": 32.82
         },
         {
           "idx": 7,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Out on the bay, captains end their night journey home to port.",
-          "t0": 28.84,
-          "t1": 32.66
+          "text": "First, they fasten tent ropes through iron tie loops so salty gusts will not lift the roof.",
+          "t0": 32.82,
+          "t1": 40.12
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "One fisherman opens his net to release small, brown crabs back into the waves.",
-          "t0": 32.66,
-          "t1": 39.82
+          "text": "Next, Ruby helps examine dark figs and a wood plum box on the table.",
+          "t0": 40.12,
+          "t1": 46.14
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Letting crabs grow helps sea life stay strong year after year!",
-          "t0": 39.82,
-          "t1": 43.52
+          "text": "Early shoppers smile because each sweet peach on top feels soft and ripe.",
+          "t0": 46.14,
+          "t1": 52.56
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "By eight o'clock, sun warms the pier with a rapid shift in light.",
-          "t0": 43.52,
-          "t1": 47.52
+          "text": "Out near the dock planks, tired crews finish their night sea journey back to port.",
+          "t0": 52.56,
+          "t1": 58.04
         },
         {
           "idx": 11,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Mist lifts off the pier, and blue waves shine in the bay while families fill bags with bread and fish.",
-          "t0": 47.52,
-          "t1": 53.4
+          "text": "One kind man opens his wood trap to release tiny brown crabs back into the waves.",
+          "t0": 58.04,
+          "t1": 66.36
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Helping near the boats shows children how ports feed our whole town!",
-          "t0": 53.7,
-          "t1": 58.55
+          "text": "Letting young crabs grow keeps bay life strong season after season.",
+          "t0": 66.36,
+          "t1": 71.03
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "By eight o'clock, bright sun warms the pier with a rapid shift in light.",
+          "t0": 71.33,
+          "t1": 77.05
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mist lifts off the bay, and blue waves shine.",
+          "t0": 77.05,
+          "t1": 81.17
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Families fill cloth bags with warm bread and fresh fish.",
+          "t0": 81.17,
+          "t1": 85.621
         }
       ]
     },
     "u3": {
       "unit": 3,
       "title": "Inside a Research Submarine",
-      "duration_sec": 63.76,
-      "model": "gemini-2.5-flash-native-audio-latest",
+      "duration_sec": 85.641,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -239,111 +288,127 @@
           "kind": "subhead",
           "text": "Inside a Research Submarine",
           "t0": 0.0,
-          "t1": 2.38
+          "t1": 2.46
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "How do sea teams visit spots too deep for swimmers to reach?",
-          "t0": 2.38,
+          "text": "How do sea teams visit spots too deep for any diver to reach?",
+          "t0": 2.46,
           "t1": 6.88
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Crews climb down a stair inside a yellow, round submarine at the dock!",
+          "text": "Crews climb down a short ladder through the top hatch into a yellow submarine.",
           "t0": 6.88,
-          "t1": 12.42
+          "t1": 12.28
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Before closing the top hatch, pilots test all their gear and equipment.",
-          "t0": 12.42,
-          "t1": 17.92
+          "text": "Before closing the round door for their deep journey, pilots check all their safety equipment.",
+          "t0": 12.28,
+          "t1": 18.96
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "On the cabin wall, a spiral dial and gauge show air and depth.",
-          "t0": 17.92,
-          "t1": 22.84
+          "text": "On the cabin wall, a spiral depth dial and brass gauge track cabin oxygen and water depth.",
+          "t0": 18.96,
+          "t1": 25.64
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Sound clicks bounce off rock walls to warn the crew before cliffs get close!",
-          "t0": 22.84,
-          "t1": 28.54
+          "text": "As the craft sinks into dark water, a short sound ping bounces off stony walls.",
+          "t0": 25.64,
+          "t1": 31.46
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Down on the sea bed sits the rim of an old, wide crater.",
-          "t0": 28.54,
-          "t1": 32.74
+          "text": "Those clicks warn the crew before rocky cliffs get too close.",
+          "t0": 31.46,
+          "t1": 35.84
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Springs under the floor make salt bits dissolve into the water.",
-          "t0": 32.74,
-          "t1": 38.0
+          "text": "Down on the gray sea floor sits the rim of an old seafloor cone and wide crater.",
+          "t0": 35.84,
+          "t1": 42.06
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Bright lamps on the nose attract shrimp right up to the glass!",
-          "t0": 38.0,
-          "t1": 42.58
+          "text": "Warm springs under the sand make white salt bits dissolve into the cold waves.",
+          "t0": 42.06,
+          "t1": 47.46
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "One tall spire stands as a clear, helpful landmark along the path.",
-          "t0": 42.58,
-          "t1": 47.62
+          "text": "Bright lamps on the nose attract pale shrimp right up to the glass.",
+          "t0": 47.46,
+          "t1": 52.02
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Back on the warm deck, Clara sets sea drops in a dish in the sun.",
-          "t0": 47.62,
-          "t1": 52.66
+          "text": "One tall rock spire stands as a clear landmark on the way back.",
+          "t0": 52.02,
+          "t1": 56.52
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Noon heat makes drops evaporate and leaves white salt behind in the dish!",
-          "t0": 52.66,
-          "t1": 58.48
+          "text": "Up on the warm deck, Clara puts clear sea drops in a dish to examine them.",
+          "t0": 56.52,
+          "t1": 61.931
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Checking drops in class shows kids what salts hide miles under the waves.",
-          "t0": 58.48,
-          "t1": 63.76
+          "text": "Noon sun makes liquid drops evaporate.",
+          "t0": 62.231,
+          "t1": 68.411
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Soon crisp white salt stays behind in the dish.",
+          "t0": 68.411,
+          "t1": 74.771
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Studying drops in class shows kids what salts hide deep under the sea.",
+          "t0": 74.771,
+          "t1": 85.641
         }
       ]
     },
     "u4": {
       "unit": 4,
       "title": "Tracking Caribou Across the Tundra",
-      "duration_sec": 57.68,
-      "model": "gemini-3.1-flash-live-preview",
+      "duration_sec": 88.57,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -351,111 +416,119 @@
           "kind": "subhead",
           "text": "Tracking Caribou Across the Tundra",
           "t0": 0.0,
-          "t1": 2.76
+          "t1": 3.28
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each fall in the north, deer meet in a big herd to walk south.",
-          "t0": 2.76,
-          "t1": 7.12
+          "text": "Each fall in the far north, caribou gather in a big herd to start their long journey south.",
+          "t0": 3.28,
+          "t1": 10.82
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Hundreds follow a dirt trail across hills and grass plains together!",
-          "t0": 7.12,
-          "t1": 11.78
+          "text": "These northern deer walk along a dirt trail across open tundra full of moss and grass.",
+          "t0": 10.82,
+          "t1": 15.88
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Each deer holds a steady pace for fifteen miles every day.",
-          "t0": 11.78,
-          "t1": 15.94
+          "text": "Each adult holds a steady pace for fifteen miles a day so calves keep up.",
+          "t0": 15.88,
+          "t1": 21.88
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Wide, strong hooves work like paddles to help swimmers steer across creeks.",
-          "t0": 15.94,
-          "t1": 21.16
+          "text": "When cold creeks block the path, wide hooves work like oars.",
+          "t0": 21.88,
+          "t1": 27.48
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "When hawks soar high up, calves stay right beside their moms.",
-          "t0": 21.16,
-          "t1": 25.86
+          "text": "They help swimmers steer straight to the far bank.",
+          "t0": 27.48,
+          "t1": 31.22
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Gusts of wind scatter dry, brown leaves before a snowstorm hits the hills!",
-          "t0": 25.86,
-          "t1": 30.94
+          "text": "When brown hawks soar high up, watchful mothers keep young calves close beside them.",
+          "t0": 31.22,
+          "t1": 37.42
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Thick fur holds heat inside so calves stay warm in the wind.",
-          "t0": 30.94,
-          "t1": 35.02
+          "text": "Cold wind gusts scatter dry leaves across the ground before the first snowstorm hits.",
+          "t0": 37.42,
+          "t1": 43.34
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Up at a steep pass, animal expert Mister Grant counts the moving line.",
-          "t0": 35.02,
-          "t1": 39.78
+          "text": "Thick fur coats trap warm air inside so deer stay snug in freezing gusts.",
+          "t0": 43.34,
+          "t1": 49.38
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Owen and Ruby watch well through glasses from a tent camp.",
-          "t0": 39.78,
-          "t1": 43.78
+          "text": "Up at a steep ridge pass, wildlife expert Mister Grant counts each group moving through the narrow gap.",
+          "t0": 49.38,
+          "t1": 56.64
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Both kids admire how moms guide calves right past mud!",
-          "t0": 43.78,
-          "t1": 47.7
+          "text": "From a quiet tent camp, Owen and Ruby admire how mothers guide calves past deep mud.",
+          "t0": 56.64,
+          "t1": 63.2
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Neck tags send map dots back so road crews keep bridges open and clear.",
-          "t0": 47.7,
-          "t1": 52.58
+          "text": "One lead animal wears a light map tag on its neck.",
+          "t0": 63.2,
+          "t1": 67.16
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Safe paths let the animals reach pine woods in peace before winter snow falls!",
-          "t0": 52.58,
-          "t1": 57.68
+          "text": "That band sends trail dots back so road crews keep bridges open and clear.",
+          "t0": 67.46,
+          "t1": 79.14
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Safe paths help the herd reach pine woods before deep snow falls.",
+          "t0": 79.14,
+          "t1": 88.57
         }
       ]
     },
     "u5": {
       "unit": 5,
       "title": "How Buildings Ride Out an Earthquake",
-      "duration_sec": 62.24,
-      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "duration_sec": 75.802,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -463,111 +536,135 @@
           "kind": "subhead",
           "text": "How Buildings Ride Out an Earthquake",
           "t0": 0.0,
-          "t1": 2.9
+          "t1": 2.96
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "No team can predict the exact hour an earthquake will start.",
-          "t0": 2.9,
-          "t1": 7.28
+          "text": "Scientists cannot predict the exact hour an earthquake will start deep underground.",
+          "t0": 2.96,
+          "t1": 8.92
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Even so, ground tools send a fast, clear message right on time!",
-          "t0": 7.28,
-          "t1": 11.98
+          "text": "Still, ground sensors feel early rock waves.",
+          "t0": 8.92,
+          "t1": 12.5
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Phones and loud bells receive that sound so children drop under desks.",
-          "t0": 11.98,
-          "t1": 18.48
+          "text": "They send a rapid alert message right to nearby towns.",
+          "t0": 12.5,
+          "t1": 16.14
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Along school stairs, a handrail helps walkers keep their feet on steps.",
-          "t0": 18.48,
-          "t1": 22.8
+          "text": "Phones and a loud wall chime receive that sound right away.",
+          "t0": 16.14,
+          "t1": 20.08
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "How do builders keep tall, strong towers up when rock shakes below?",
-          "t0": 22.8,
-          "t1": 27.46
+          "text": "Kids hear the bell and drop calmly under sturdy desks.",
+          "t0": 20.08,
+          "t1": 23.9
         },
         {
           "idx": 6,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "In lab class, Miles and Clara bolt wood blocks onto a platform.",
-          "t0": 27.46,
-          "t1": 31.82
+          "text": "Along school stairs, a smooth handrail helps walkers keep steady feet if steps shake.",
+          "t0": 23.9,
+          "t1": 29.7
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "First, they stack a stiff tower with zero pads under its base.",
-          "t0": 31.82,
-          "t1": 37.74
+          "text": "How do builders keep tall walls standing when rock shifts below?",
+          "t0": 29.7,
+          "t1": 34.9
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "As soon as the board jerks, the top blocks fall right off!",
-          "t0": 37.74,
-          "t1": 42.2
+          "text": "In lab class, Miles and Clara fasten wood blocks onto a moving shake table platform.",
+          "t0": 34.9,
+          "t1": 40.28
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Next, they set a steel frame on base pads so the tower slides while the board shakes.",
-          "t0": 42.2,
-          "t1": 48.72
+          "text": "First, they stack a stiff tower on bare wood with no rubber pads under it.",
+          "t0": 40.28,
+          "t1": 46.14
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Clara writes down each test detail inside her class pad.",
-          "t0": 48.72,
-          "t1": 52.76
+          "text": "As soon as the board jerks to the side, the top blocks fall right off.",
+          "t0": 46.14,
+          "t1": 50.66
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Her neat notes describe and explain why base pads save homes and schools.",
-          "t0": 52.76,
-          "t1": 57.78
+          "text": "Next, they set a steel frame braced with metal cross bars on thick rubber pads.",
+          "t0": 50.66,
+          "t1": 55.74
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Lab tests help crews keep towns safe whenever Earth moves!",
-          "t0": 57.78,
-          "t1": 62.24
+          "text": "When the wood platform slides back and forth, soft pads soak up the shake.",
+          "t0": 55.74,
+          "t1": 61.94
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "The walls stay upright and firm.",
+          "t0": 61.94,
+          "t1": 64.211
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Clara writes down each test detail inside her class pad.",
+          "t0": 64.511,
+          "t1": 69.251
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Her neat drawings describe the test and explain why rubber pads protect towers and schools.",
+          "t0": 69.251,
+          "t1": 75.802
         }
       ]
     },
     "u6": {
       "unit": 6,
       "title": "Painting a Town History Mural",
-      "duration_sec": 51.08,
-      "model": "gemini-3.8-live",
+      "duration_sec": 80.19,
+      "model": "gemini-3.1-flash-tts-preview",
       "sentences": [
         {
           "idx": 0,
@@ -575,105 +672,553 @@
           "kind": "subhead",
           "text": "Painting a Town History Mural",
           "t0": 0.0,
-          "t1": 2.08
+          "t1": 1.76
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "This month our art club painted a wall mural beside the town hall!",
-          "t0": 2.08,
-          "t1": 5.32
+          "text": "This spring our art club painted a wide history mural next to town hall.",
+          "t0": 1.76,
+          "t1": 7.52
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "First, our group visited a hall exhibit of old port photos.",
-          "t0": 5.32,
-          "t1": 9.56
+          "text": "First, our group went to a hall exhibit to examine old port photos and maps.",
+          "t0": 7.52,
+          "t1": 14.48
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Wood carts once rolled across a green, wide meadow toward the docks.",
-          "t0": 9.56,
-          "t1": 15.58
+          "text": "One old print showed wood carts rolling across a sunny green meadow toward the docks.",
+          "t0": 14.48,
+          "t1": 20.6
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Sailors watched the high sea tide rise before pulling boats into port.",
-          "t0": 15.58,
-          "t1": 18.32
+          "text": "Another print showed crews watching the high sea tide rise by the stone dock wall.",
+          "t0": 20.6,
+          "t1": 26.84
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Workers helped construct a wood stand along the brick wall outdoors.",
-          "t0": 18.32,
-          "t1": 20.22
+          "text": "Kind builders helped construct a sturdy wood platform along the red brick wall.",
+          "t0": 26.84,
+          "t1": 33.66
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Ruby held a clean funnel to pour blue paint into glass jars.",
-          "t0": 20.22,
-          "t1": 24.26
+          "text": "On Saturday, Ruby held a clean funnel to pour bright blue paint into glass jars.",
+          "t0": 33.66,
+          "t1": 39.88
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Students drew chalk boxes to arrange boats, hills, and pines in rows.",
-          "t0": 24.26,
-          "t1": 28.26
+          "text": "Kids drew a chalk wall grid in neat squares.",
+          "t0": 39.88,
+          "t1": 41.32
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Owen painted white lines to show the motion of bay waves!",
-          "t0": 28.26,
-          "t1": 32.72
+          "text": "That plan helped them arrange boats, hills, and pine trees in rows.",
+          "t0": 41.32,
+          "t1": 48.56
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Whenever clouds hid the sun, painters stopped to adjust their paint shades.",
-          "t0": 32.72,
-          "t1": 37.64
+          "text": "Owen painted white wave curves to show the lively motion of the bay.",
+          "t0": 48.56,
+          "t1": 52.92
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "At dusk, Coach Reed flipped a wall switch to test two lamps.",
-          "t0": 37.64,
-          "t1": 43.32
+          "text": "When gray clouds hid the sun, painters stopped to adjust their blue paint shades.",
+          "t0": 52.92,
+          "t1": 59.42
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Warm, bright beams of light made our boats and bay hills shine!",
-          "t0": 43.32,
-          "t1": 46.46
+          "text": "Next, they brushed a clear seal coat over dry paint to block rain.",
+          "t0": 59.42,
+          "t1": 65.09
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Happy families clapped on Sunday because paintings turn a wall into a story for all.",
-          "t0": 46.46,
-          "t1": 51.08
+          "text": "At dusk, Coach Reed flipped a wall switch to test two bright lamps.",
+          "t0": 65.39,
+          "t1": 71.17
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Warm light lit every small detail before Sunday open day.",
+          "t0": 71.17,
+          "t1": 76.27
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Proud neighbors came to admire our town story.",
+          "t0": 76.27,
+          "t1": 80.19
         }
       ]
     }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "kelp",
+      "pron": "/KELP/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "diver",
+      "pron": "/DY-vur/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "shallow",
+      "pron": "/SHA-loh/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "oxygen",
+      "pron": "/AHK-sih-jun/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "layer",
+      "pron": "/LAY-ur/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "trap",
+      "pron": "/TRAP/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "hollow",
+      "pron": "/HAH-loh/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "sensor",
+      "pron": "/SEN-sur/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "narrow",
+      "pron": "/NAIR-oh/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "relax",
+      "pron": "/rih-LAKS/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "market",
+      "pron": "/MAR-kit/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "fog",
+      "pron": "/FAWG/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "surround",
+      "pron": "/suh-ROWND/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "examine",
+      "pron": "/ig-ZA-min/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "rapid",
+      "pron": "/RA-pid/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "ripe",
+      "pron": "/RYP/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "fasten",
+      "pron": "/FA-sun/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "release",
+      "pron": "/rih-LEES/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "journey",
+      "pron": "/JUR-nee/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "dawn",
+      "pron": "/DAWN/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "submarine",
+      "pron": "/SUB-muh-reen/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "equipment",
+      "pron": "/ih-KWIP-munt/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "gauge",
+      "pron": "/GAYJ/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "landmark",
+      "pron": "/LAND-mark/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "spiral",
+      "pron": "/SPY-rul/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "dissolve",
+      "pron": "/dih-ZAHLV/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "evaporate",
+      "pron": "/ih-VA-puh-rayt/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "attract",
+      "pron": "/uh-TRAKT/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "crater",
+      "pron": "/KRAY-tur/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "warn",
+      "pron": "/WARN/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "herd",
+      "pron": "/HURD/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "trail",
+      "pron": "/TRAYL/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "scatter",
+      "pron": "/SKA-tur/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "steady",
+      "pron": "/STEH-dee/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "soar",
+      "pron": "/SOR/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "steer",
+      "pron": "/STEER/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "steep",
+      "pron": "/STEEP/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "expert",
+      "pron": "/EK-spurt/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "admire",
+      "pron": "/ad-MYR/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "snowstorm",
+      "pron": "/SNOH-storm/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "earthquake",
+      "pron": "/URTH-kwayk/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "predict",
+      "pron": "/prih-DIKT/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "frame",
+      "pron": "/FRAYM/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "handrail",
+      "pron": "/HAND-rayl/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "platform",
+      "pron": "/PLAT-form/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "describe",
+      "pron": "/dih-SKRYB/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "explain",
+      "pron": "/ik-SPLAYN/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "detail",
+      "pron": "/DEE-tayl/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "message",
+      "pron": "/MEH-sij/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "receive",
+      "pron": "/rih-SEEV/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "mural",
+      "pron": "/MYOOR-ul/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "exhibit",
+      "pron": "/ig-ZIH-bit/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "construct",
+      "pron": "/kun-STRUKT/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "arrange",
+      "pron": "/uh-RAYNJ/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "funnel",
+      "pron": "/FUH-nul/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "motion",
+      "pron": "/MOH-shun/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "switch",
+      "pron": "/SWICH/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "adjust",
+      "pron": "/uh-JUST/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "meadow",
+      "pron": "/MEH-doh/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "tide",
+      "pron": "/TYD/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "f8e56f54fceac96a",
+    "u1_w02": "bd4d6ad68e3e3df5",
+    "u1_w03": "08490fe754d37921",
+    "u1_w04": "96dbbbfb272ee64e",
+    "u1_w05": "dc259c218756cc38",
+    "u1_w06": "3856c6414b117ff8",
+    "u1_w07": "6a3d154949f28ad6",
+    "u1_w08": "922dd0016820efae",
+    "u1_w09": "5070177af7d484d4",
+    "u1_w10": "1d91f83d192eb98a",
+    "u2_w01": "def3210c4619db07",
+    "u2_w02": "80d88b6cc3506616",
+    "u2_w03": "65cec2257e2ec536",
+    "u2_w04": "ec957c67a4545935",
+    "u2_w05": "3832ff8b8f6decdb",
+    "u2_w06": "6ef3e42a4cd31ae9",
+    "u2_w07": "272d895a6a344da1",
+    "u2_w08": "421c5dbee29b89ee",
+    "u2_w09": "b9b15bf3a39db69d",
+    "u2_w10": "7932a06bb6ef9109",
+    "u3_w01": "6c479a9e46ef0906",
+    "u3_w02": "81c97bb1b82d7340",
+    "u3_w03": "7d2ca8f04a5efb95",
+    "u3_w04": "b4b68a1c2958bef8",
+    "u3_w05": "83052476f64b22ec",
+    "u3_w06": "3da852c49dbf0130",
+    "u3_w07": "f422ec2a54be1cb0",
+    "u3_w08": "75f471d7b91bc278",
+    "u3_w09": "a467a29626e2dc77",
+    "u3_w10": "daf7e8d9349c3cac",
+    "u4_w01": "a8ae24f5fd43f727",
+    "u4_w02": "1096f0434e81baa8",
+    "u4_w03": "2d3b4a2c8b1e7420",
+    "u4_w04": "3b5276f05f5f8f66",
+    "u4_w05": "9262e74094980dc5",
+    "u4_w06": "accded5d1bc822ab",
+    "u4_w07": "4932038d45ee5119",
+    "u4_w08": "ee765eda6852be4d",
+    "u4_w09": "3d3285465c40ed57",
+    "u4_w10": "25eb418b129bf3e0",
+    "u5_w01": "8ffb168a0c9a3c38",
+    "u5_w02": "fa3bbead1a64b0f2",
+    "u5_w03": "aa8bce44d3bd7e12",
+    "u5_w04": "60da21cb2e5870c0",
+    "u5_w05": "1e469e64521c9582",
+    "u5_w06": "73ee5aba7a8237d4",
+    "u5_w07": "3c259ec2adbfb139",
+    "u5_w08": "29477674af2deb18",
+    "u5_w09": "f6d35278b1f0dc87",
+    "u5_w10": "17d974b0cf85af0a",
+    "u6_w01": "6774d299ba34c36b",
+    "u6_w02": "b076070d22a5dcb9",
+    "u6_w03": "bfa88612b29757ef",
+    "u6_w04": "7fabd0cf996e8b8b",
+    "u6_w05": "eb4f73c11a72d539",
+    "u6_w06": "9be7482bc155b33a",
+    "u6_w07": "11a797cdfe34159c",
+    "u6_w08": "583f5c6185a4aac7",
+    "u6_w09": "7549f8d8f301c928",
+    "u6_w10": "314d4960a69d8d30"
+  },
+  "story_hashes": {
+    "u1": "d436e76429247826",
+    "u2": "01ce3b0ea2070e62",
+    "u3": "62f4a13568578b14",
+    "u4": "0ab32b6f9e065d69",
+    "u5": "9963d77dc69f78ab",
+    "u6": "31b55c8cf454a83f"
   }
 }

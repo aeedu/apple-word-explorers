@@ -1,0 +1,1320 @@
+{
+  "book": "4A",
+  "edition": "2ND EDITION",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Creek Caves and Crystal Water",
+      "duration_sec": 121.362,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Creek Caves and Crystal Water",
+          "t0": 0.0,
+          "t1": 2.76
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High in the hills, a clear mountain creek forms a healthy environment for trout, frogs, and forest birds.",
+          "t0": 2.76,
+          "t1": 10.92
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Willow trees line both muddy banks with flexible branches that bend smoothly in strong wind without snapping.",
+          "t0": 10.92,
+          "t1": 18.74
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On warm afternoons, those leafy limbs lean over the stream and shelter cool pools where trout rest.",
+          "t0": 18.74,
+          "t1": 26.32
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Heavy spring rain can flood the low trail beside the water.",
+          "t0": 26.32,
+          "t1": 30.48
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When that happens, deep tree roots and thick moss work like a sponge.",
+          "t0": 30.48,
+          "t1": 35.66
+        },
+        {
+          "idx": 6,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "They slow rushing water and hold rich soil in place.",
+          "t0": 35.66,
+          "t1": 40.22
+        },
+        {
+          "idx": 7,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Trail hikers also pack all trash home so road pollution stays out of the creek.",
+          "t0": 40.22,
+          "t1": 46.34
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "One Saturday morning, Oliver and Audrey walked up the hillside trail with Mister Reed.",
+          "t0": 46.34,
+          "t1": 52.66
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Outside a wide limestone cave opening, Mister Reed set three clear jars on a table.",
+          "t0": 52.66,
+          "t1": 59.32
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "He used them to demonstrate how earth layers trap mud.",
+          "t0": 59.32,
+          "t1": 63.54
+        },
+        {
+          "idx": 11,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, both kids ran a hands-on filter experiment by pouring brown pond water through pebbles, sand, and damp moss.",
+          "t0": 63.54,
+          "t1": 72.851
+        },
+        {
+          "idx": 12,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Water crept down through the wet sand until clear drops dripped into the bottom jar.",
+          "t0": 73.151,
+          "t1": 79.611
+        },
+        {
+          "idx": 13,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "This simple test helped Oliver and Audrey determine that sand and gravel trap dirt before rain sinks deep.",
+          "t0": 79.611,
+          "t1": 87.311
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Then Mister Reed led both kids inside the cool cave opening.",
+          "t0": 87.311,
+          "t1": 91.991
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Audrey aimed her flashlight at the damp wall, and the beam hit a sharp white quartz crystal.",
+          "t0": 91.991,
+          "t1": 98.191
+        },
+        {
+          "idx": 16,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Right under that rock lay a calm cave pool whose flat surface seemed to reflect light like night stars!",
+          "t0": 98.191,
+          "t1": 106.011
+        },
+        {
+          "idx": 17,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Mister Reed explained that rainwater creeps slowly through deep earth layers and cracks to fill these cool pools.",
+          "t0": 106.011,
+          "t1": 113.271
+        },
+        {
+          "idx": 18,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Walking back into daylight, both kids saw how caring for hill woods keeps water clean above and below ground.",
+          "t0": 113.271,
+          "t1": 121.362
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "Earthquake Alerts and Orbiting Relays",
+      "duration_sec": 128.2,
+      "model": "gemini-3.1-flash-tts-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Earthquake Alerts and Orbiting Relays",
+          "t0": 0.0,
+          "t1": 2.8
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Deep under the hills, giant plates of rock press hard against each other.",
+          "t0": 2.8,
+          "t1": 8.74
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At times, those slabs slip fast and shake the ground above.",
+          "t0": 8.74,
+          "t1": 15.52
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Inside deep stone rooms, neat coils of copper wire sit in tools that feel the first shift.",
+          "t0": 15.52,
+          "t1": 20.92
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In two seconds, quick computers read those signals to measure the magnitude of the quake.",
+          "t0": 20.92,
+          "t1": 28.0
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Right away, warning centers classify a mild shake separately from a strong quake that could harm towns.",
+          "t0": 28.0,
+          "t1": 36.88
+        },
+        {
+          "idx": 6,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "By checking three stations at once, computers estimate the exact spot where rock broke.",
+          "t0": 36.88,
+          "t1": 43.86
+        },
+        {
+          "idx": 7,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "That math helps teams determine how many seconds remain before big waves arrive.",
+          "t0": 43.86,
+          "t1": 49.22
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Ground cables can snap during a quake, so tall radio dishes transfer the alert straight to space.",
+          "t0": 49.22,
+          "t1": 56.52
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High above the clouds, an artificial relay built by people waits to pass the call along.",
+          "t0": 56.52,
+          "t1": 65.46
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "These solar relays orbit Earth day and night so coastal towns never lose contact.",
+          "t0": 65.46,
+          "t1": 70.66
+        },
+        {
+          "idx": 11,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Land towers then distribute stop alerts to fast rail lines and schools across the valley.",
+          "t0": 70.96,
+          "t1": 77.52
+        },
+        {
+          "idx": 12,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Ten short seconds let train crews brake before strong waves or a second aftershock rolls in.",
+          "t0": 77.52,
+          "t1": 84.16
+        },
+        {
+          "idx": 13,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Teachers also guide kids under strong desks for quick shelter until the room grows still.",
+          "t0": 84.16,
+          "t1": 90.58
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Good building architecture keeps city towers standing when ground waves sweep past.",
+          "t0": 90.58,
+          "t1": 96.58
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Crews set thick rubber pads under the base and bolt steel cross bars inside each wall.",
+          "t0": 96.58,
+          "t1": 102.82
+        },
+        {
+          "idx": 16,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Those flexible parts let a tall frame sway gently instead of cracking open.",
+          "t0": 102.82,
+          "t1": 108.4
+        },
+        {
+          "idx": 17,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Friday, Julian and Naomi ran a shake experiment on a moving table with Doctor Brooks.",
+          "t0": 108.4,
+          "t1": 115.24
+        },
+        {
+          "idx": 18,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Their wood model held cross bars in every corner, so each floor stayed straight and firm!",
+          "t0": 115.24,
+          "t1": 121.56
+        },
+        {
+          "idx": 19,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both kids saw how space relays and smart frames work side by side to keep cities safe.",
+          "t0": 121.56,
+          "t1": 128.2
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "Forest Recyclers and Sky Samplers",
+      "duration_sec": 119.181,
+      "model": "gemini-2.5-pro-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Forest Recyclers and Sky Samplers",
+          "t0": 0.0,
+          "t1": 3.52
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Walk beside a damp oak log in the woods, and you can spot tiny teams that keep soil rich.",
+          "t0": 3.52,
+          "t1": 9.68
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every shelf fungus on wet bark and every group of soil bacteria acts as a busy forest decomposer.",
+          "t0": 9.68,
+          "t1": 16.26
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Without these living helpers, dead twigs and old leaves would pile deep on the trail each fall.",
+          "t0": 16.26,
+          "t1": 23.0
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Thin white threads spread under bark and let out a soft substance that turns hard wood into dark dirt.",
+          "t0": 23.0,
+          "t1": 31.72
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When rain falls on that log, water washes rich minerals into the soil for young pine trees.",
+          "t0": 31.72,
+          "t1": 38.8
+        },
+        {
+          "idx": 6,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In this way, wood recyclers keep the whole forest environment healthy year after year.",
+          "t0": 38.8,
+          "t1": 45.34
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Oliver and Naomi asked how tiny mushroom spores cross tall hills to grow in new woods.",
+          "t0": 45.34,
+          "t1": 51.32
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "On Tuesday morning, Doctor Brooks invited both kids to her clean hill laboratory to find out.",
+          "t0": 51.32,
+          "t1": 58.78
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Out on the wide grass yard, they helped her launch a white weather balloon into the cool sky.",
+          "t0": 58.78,
+          "t1": 65.95
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "A light cord held an air detector and a tray with four clear glass slides below it.",
+          "t0": 66.25,
+          "t1": 72.75
+        },
+        {
+          "idx": 11,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "High above the pine tops, steady wind carried the craft along while sticky glass slides worked to capture drifting spores.",
+          "t0": 72.75,
+          "t1": 81.97
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At noon, a cloth chute floated the closed tray safely back down to the grass field.",
+          "t0": 81.97,
+          "t1": 88.37
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Back in the lab, Doctor Brooks showed the kids how to extract stuck grains from each slide with clean water.",
+          "t0": 88.37,
+          "t1": 96.61
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Next, Oliver and Naomi peered through microscopes to analyze fifty round oak spores and classify each shape!",
+          "t0": 96.61,
+          "t1": 104.79
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Finding forest spores two miles up helped them determine that wind lifts life over tall ridges.",
+          "t0": 104.79,
+          "t1": 112.37
+        },
+        {
+          "idx": 16,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Both kids smiled to see how moving air and small soil helpers keep far woods green.",
+          "t0": 112.37,
+          "t1": 119.181
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Harbor Watchfires and Storm Charts",
+      "duration_sec": 116.151,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Harbor Watchfires and Storm Charts",
+          "t0": 0.0,
+          "t1": 2.88
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Long ago in ancient harbor towns, tower crews stacked dry pine logs on high sea cliffs each dusk.",
+          "t0": 2.88,
+          "t1": 10.38
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Through the dark hours, the warm glow of those fires guided wooden boats past sharp reef rocks.",
+          "t0": 10.38,
+          "t1": 16.5
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Tending that night watch became a proud sea tradition passed from old keepers to young helpers.",
+          "t0": 16.5,
+          "t1": 22.62
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Far from land, ship crews watched clear night stars to check their north or south latitude on a map.",
+          "t0": 22.62,
+          "t1": 29.58
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Still, thick sea fog often hid wood smoke, so port towns needed a more practical lamp that cut through mist.",
+          "t0": 29.58,
+          "t1": 37.28
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Years later, builders placed curved glass rings around one oil flame inside a tall stone tower.",
+          "t0": 37.28,
+          "t1": 44.04
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Those thick rings bent weak light and helped shiny copper backs reflect one strong beam twenty miles out to sea!",
+          "t0": 44.04,
+          "t1": 51.78
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "At the same time, keepers began to document wind speed and air shifts in a neat book every hour.",
+          "t0": 51.78,
+          "t1": 58.291
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When the hand on a brass air dial dropped fast, crews gained credible proof that rough waves were near.",
+          "t0": 58.591,
+          "t1": 67.311
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "They raised red pier flags at dawn to share a clear storm forecast with small boats seeking safe shelter.",
+          "t0": 67.311,
+          "t1": 75.871
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, sea teachers still emphasize checking sky flags and rock charts before any boat leaves the dock.",
+          "t0": 75.871,
+          "t1": 84.171
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Each winter, port teams publish new tide books so crews can estimate safe depth in shallow bays.",
+          "t0": 84.171,
+          "t1": 91.351
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Saturday, Audrey and Julian climbed thirty stone steps to the lamp deck inside Cape Light.",
+          "t0": 91.351,
+          "t1": 100.271
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "From that high rail, they saw how one small bulb inside the glass rings sends light across the whole bay.",
+          "t0": 100.271,
+          "t1": 108.071
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Careful weather logs and steady lamps still help crews determine safe paths home through heavy fog.",
+          "t0": 108.071,
+          "t1": 116.151
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Rain-Harvest Gardens in Dry Climates",
+      "duration_sec": 120.04,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Rain-Harvest Gardens in Dry Climates",
+          "t0": 0.0,
+          "t1": 3.12
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In both the north and south hemisphere, many farm towns sit where almost no rain falls all summer.",
+          "t0": 3.12,
+          "t1": 10.64
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "A hot, dry climate can bring four long months of bright sun with clear blue skies every day.",
+          "t0": 10.64,
+          "t1": 17.34
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When a harsh drought bakes the soil, spraying plants with an open hose wastes half the water into warm air.",
+          "t0": 17.34,
+          "t1": 26.44
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Wild desert plants adapt by growing thick waxy leaves and deep roots that hunt for cool damp dirt.",
+          "t0": 26.44,
+          "t1": 32.98
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Smart builders copy this practical plan and convert roof gutters so fall rain fills big yard tanks.",
+          "t0": 32.98,
+          "t1": 40.62
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "This spring, Oliver and Naomi helped Mister Reed build three cedar plant beds behind their school.",
+          "t0": 40.62,
+          "t1": 48.46
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Between rows of green bean seeds, they dug neat holes and buried round clay pots up to their rims.",
+          "t0": 48.46,
+          "t1": 55.6
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, they poured saved tank water inside and set flat stone covers on top to block hot noon sun.",
+          "t0": 55.6,
+          "t1": 63.48
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Tiny pores in the baked clay walls regulate how fast water leaves, sending slow drops right to thirsty roots.",
+          "t0": 63.78,
+          "t1": 72.4
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Dry straw on top shades the soil, keeping the root environment cool all day.",
+          "t0": 72.4,
+          "t1": 78.48
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Along the tank wall, clear tubes display the water height and give an accurate count of every drop used.",
+          "t0": 78.48,
+          "t1": 88.3
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Each week, the kids document rainfall and check the local weather forecast to plan the next refill.",
+          "t0": 88.3,
+          "t1": 95.96
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Growing food with half as much water brings a huge benefit to towns facing dry summers.",
+          "t0": 95.96,
+          "t1": 103.46
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "By June, the three school beds held leafy vines and full crates of crisp produce like beans and peppers!",
+          "t0": 103.46,
+          "t1": 111.24
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Visiting parents saw how saved rain and buried clay pots help young gardeners turn dry yards into green beds.",
+          "t0": 111.24,
+          "t1": 120.04
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "Strait Bridges and Steam Valleys",
+      "duration_sec": 123.082,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Strait Bridges and Steam Valleys",
+          "t0": 0.0,
+          "t1": 3.14
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every bold landform on Earth shapes how teams build safe roads and bridges across wild ground.",
+          "t0": 3.14,
+          "t1": 10.6
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "On cold north coasts, deep blue tides rush fast between high rock cliffs through a narrow sea strait.",
+          "t0": 10.6,
+          "t1": 18.92
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "In the hills nearby, hot rock under the ground warms wet caves until a tall geyser shoots steam into the sky.",
+          "t0": 18.92,
+          "t1": 27.88
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Because fierce sea winds and warm steam ground sit so close, rock crews and builders must cooperate from day one.",
+          "t0": 27.88,
+          "t1": 36.88
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "First, drill teams map the sea floor and take accurate tests to find hard bedrock for heavy stone piers.",
+          "t0": 36.88,
+          "t1": 45.18
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, builders design a long road deck that lets fast sea wind slip past instead of slamming into flat steel.",
+          "t0": 45.18,
+          "t1": 54.14
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Lab wind tests show a sharp contrast between a thick box deck and a slim wing shape.",
+          "t0": 54.14,
+          "t1": 61.32
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "A flat box shakes hard in stiff gusts, while the smooth wing stays calm and level over rough waves.",
+          "t0": 61.32,
+          "t1": 69.451
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Staying steady in fierce coastal winds is the top safety criterion for every sea span plan.",
+          "t0": 69.751,
+          "t1": 77.231
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Above the road, crews bolt long steel bars at a sixty-degree angle to form strong triangle trusses.",
+          "t0": 77.231,
+          "t1": 84.951
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Joined triangles spread the load of big trucks from the middle span out to both rock shores.",
+          "t0": 84.951,
+          "t1": 90.231
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Near the warm steam hills, smart architecture adds an innovative row of sliding joints across the deck.",
+          "t0": 90.231,
+          "t1": 98.771
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "These flexible metal gaps adapt to heat so steel can stretch on warm days without cracking stone piers.",
+          "t0": 98.771,
+          "t1": 104.911
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Last, thick rock pins lock the main cables down to ensure safe trips in this harsh environment for years.",
+          "t0": 104.911,
+          "t1": 113.611
+        },
+        {
+          "idx": 15,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On Monday, Audrey and Julian tested a wooden truss model in class, and their practical frame held ten bricks without bending!",
+          "t0": 113.611,
+          "t1": 123.082
+        }
+      ]
+    }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "environment",
+      "pron": "/in-VY-run-munt/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "pollution",
+      "pron": "/puh-LOO-shun/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "crystal",
+      "pron": "/KRIS-tul/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "shelter",
+      "pron": "/SHEL-tur/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "demonstrate",
+      "pron": "/DEM-un-strayt/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "flexible",
+      "pron": "/FLEK-suh-bul/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "flood",
+      "pron": "/FLUD/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "reflect",
+      "pron": "/rih-FLEKT/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "experiment",
+      "pron": "/ik-SPER-uh-munt/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "determine",
+      "pron": "/dih-TUR-min/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "magnitude",
+      "pron": "/MAG-nuh-tood/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "aftershock",
+      "pron": "/AF-tur-shahk/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "artificial",
+      "pron": "/ar-tuh-FISH-ul/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "orbit",
+      "pron": "/OR-bit/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "classify",
+      "pron": "/KLAS-uh-fy/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "copper",
+      "pron": "/KAH-pur/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "estimate",
+      "pron": "/ES-tuh-mayt/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "architecture",
+      "pron": "/AR-kuh-tek-chur/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "transfer",
+      "pron": "/trans-FUR/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "distribute",
+      "pron": "/dih-STRIB-yoot/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "decomposer",
+      "pron": "/dee-kum-POH-zur/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "fungus",
+      "pron": "/FUNG-gus/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "bacteria",
+      "pron": "/bak-TEER-ee-uh/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "extract",
+      "pron": "/ik-STRAKT/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "substance",
+      "pron": "/SUB-stuns/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "laboratory",
+      "pron": "/LAB-ruh-tor-ee/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "launch",
+      "pron": "/LAWNCH/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "analyze",
+      "pron": "/AN-uh-lyz/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "capture",
+      "pron": "/KAP-chur/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "detector",
+      "pron": "/dih-TEK-tur/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "ancient",
+      "pron": "/AYN-shunt/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "tradition",
+      "pron": "/truh-DISH-un/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "practical",
+      "pron": "/PRAK-tih-kul/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "glow",
+      "pron": "/GLOH/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "latitude",
+      "pron": "/LAT-uh-tood/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "credible",
+      "pron": "/KRED-uh-bul/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "forecast",
+      "pron": "/FOR-kast/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "emphasize",
+      "pron": "/EM-fuh-syz/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "document",
+      "pron": "/DAHK-yuh-munt/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "publish",
+      "pron": "/PUB-lish/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "hemisphere",
+      "pron": "/HEM-ih-sfeer/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "drought",
+      "pron": "/DROWT/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "adapt",
+      "pron": "/uh-DAPT/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "produce",
+      "pron": "/pruh-DOOS/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "climate",
+      "pron": "/KLY-mit/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "regulate",
+      "pron": "/REG-yuh-layt/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "display",
+      "pron": "/dih-SPLAY/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "convert",
+      "pron": "/kun-VURT/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "benefit",
+      "pron": "/BEN-uh-fit/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "accurate",
+      "pron": "/AK-yuh-rit/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "landform",
+      "pron": "/LAND-form/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "strait",
+      "pron": "/STRAYT/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "geyser",
+      "pron": "/GY-zur/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "design",
+      "pron": "/dih-ZYN/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "criterion",
+      "pron": "/kry-TEER-ee-un/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "cooperate",
+      "pron": "/koh-AH-puh-rayt/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "contrast",
+      "pron": "/KAHN-trast/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "innovative",
+      "pron": "/IN-uh-vay-tiv/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "angle",
+      "pron": "/ANG-gul/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "ensure",
+      "pron": "/in-SHUR/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "b403fed9d324e241",
+    "u1_w02": "c7311f47652df9aa",
+    "u1_w03": "41b1a1ab7a81034f",
+    "u1_w04": "20528d1975878ee6",
+    "u1_w05": "ea274fa2e93c2de0",
+    "u1_w06": "cf1e18883565becd",
+    "u1_w07": "64f808fee87d3809",
+    "u1_w08": "44765abb075c1731",
+    "u1_w09": "7b9dbce2b174447c",
+    "u1_w10": "3a6c6c57fbeca99b",
+    "u2_w01": "1e8a6783f7f8f114",
+    "u2_w02": "157d2dd7c81f133b",
+    "u2_w03": "fd6af9b22d9ce6a4",
+    "u2_w04": "8860872876236ae7",
+    "u2_w05": "46282e84927ae822",
+    "u2_w06": "3518545c830ab072",
+    "u2_w07": "220ea86a337ae926",
+    "u2_w08": "e6033799ebc19e3c",
+    "u2_w09": "ea80f5d688f90e18",
+    "u2_w10": "0969615cb8a0eafe",
+    "u3_w01": "6d32832ed0dfde93",
+    "u3_w02": "b5b9608ac3f7f3e1",
+    "u3_w03": "c630876cfe969230",
+    "u3_w04": "0d3e7afee960eaf2",
+    "u3_w05": "dd906bb819d55311",
+    "u3_w06": "f90de848a9410a1f",
+    "u3_w07": "65fba5543c195165",
+    "u3_w08": "a2d58ec17276e7d1",
+    "u3_w09": "ab43d7fb5a0c3600",
+    "u3_w10": "6fcc871ec0b75329",
+    "u4_w01": "d26869ed8dcc197b",
+    "u4_w02": "87cb8f0751ab24ad",
+    "u4_w03": "71611fb91eeecb92",
+    "u4_w04": "0e2504ebeb9628c6",
+    "u4_w05": "66406e8fed7b9ac0",
+    "u4_w06": "e805e3f8916335b2",
+    "u4_w07": "0a34e16de5473879",
+    "u4_w08": "d810afb7dbda7100",
+    "u4_w09": "86cee327e20c8628",
+    "u4_w10": "002c7509e92faa1f",
+    "u5_w01": "69bc52ef1a4e6d9a",
+    "u5_w02": "bc42e25f5fbc41ed",
+    "u5_w03": "a8f20dd1109623df",
+    "u5_w04": "8255ada339887a7e",
+    "u5_w05": "30d3dc6badd7478d",
+    "u5_w06": "ef5a1f011e98244f",
+    "u5_w07": "ec08672f56e73831",
+    "u5_w08": "9be4e58ce574635e",
+    "u5_w09": "dc3195e5f9e7b294",
+    "u5_w10": "721c1ebcab3bbe09",
+    "u6_w01": "126f44b20d1b6209",
+    "u6_w02": "6055dcb2d4df9c33",
+    "u6_w03": "e5d20d4b1d255de6",
+    "u6_w04": "44861bcdcc42e848",
+    "u6_w05": "ba2e141df924522b",
+    "u6_w06": "970e26d91924a5ee",
+    "u6_w07": "8e9314196630bbdc",
+    "u6_w08": "1997ba888b4edfe4",
+    "u6_w09": "5b00e9ddd24759d1",
+    "u6_w10": "e39bf4c4f7a4afa5"
+  },
+  "story_hashes": {
+    "u1": "0d8e4a37c3edd771",
+    "u2": "ceb29f0aaf575e9c",
+    "u3": "d07035b1e97513af",
+    "u4": "f82f3f7d83cd3195",
+    "u5": "bae38995bdfcf043",
+    "u6": "47e54e8740a321f9"
+  }
+}

@@ -1,0 +1,1240 @@
+{
+  "book": "3A",
+  "edition": "2ND EDITION",
+  "voice": "Aoede",
+  "sample_rate_hz": 24000,
+  "stories": {
+    "u1": {
+      "unit": 1,
+      "title": "Tiny Birds with Fierce Speed",
+      "duration_sec": 80.762,
+      "model": "gemini-2.5-pro-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Tiny Birds with Fierce Speed",
+          "t0": 0.0,
+          "t1": 2.22
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "A hummingbird weighs less than a small coin, yet it is a fierce flyer when it guards its food.",
+          "t0": 2.22,
+          "t1": 9.7
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Its tiny wings flap about fifty times each second.",
+          "t0": 9.7,
+          "t1": 14.52
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "That quick beat makes a soft hum and lets the bird pause in one spot in the air.",
+          "t0": 14.52,
+          "t1": 20.02
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "It is the only bird that can fly backward.",
+          "t0": 20.02,
+          "t1": 21.86
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "In spring, green buds sprout in yards and sunny town parks.",
+          "t0": 21.86,
+          "t1": 28.04
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Hungry hummingbirds fly low to locate bright red flowers full of sweet juice.",
+          "t0": 28.04,
+          "t1": 32.18
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Sometimes two speedy birds compete for the richest bush in the yard.",
+          "t0": 32.18,
+          "t1": 37.72
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon the winner lands to balance calmly on a thin stem and rest its wings.",
+          "t0": 37.72,
+          "t1": 43.3
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Skilled gardeners value these tiny birds for a good reason.",
+          "t0": 43.3,
+          "t1": 47.66
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "As a bird drinks, fine yellow dust sticks lightly to its head and feathers.",
+          "t0": 47.66,
+          "t1": 53.54
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Then it carries that yellow dust to the next blossom so new seeds can grow.",
+          "t0": 53.54,
+          "t1": 59.96
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Many people trim dry twigs from garden bushes every spring.",
+          "t0": 59.96,
+          "t1": 63.53
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Careful helpers always check inside the leafy branches before they cut.",
+          "t0": 63.83,
+          "t1": 70.11
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "They work quietly so they do not disturb a tiny nest.",
+          "t0": 70.11,
+          "t1": 74.53
+        },
+        {
+          "idx": 15,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Inside the soft cup sit two white eggs the size of beans.",
+          "t0": 74.53,
+          "t1": 80.761
+        }
+      ]
+    },
+    "u2": {
+      "unit": 2,
+      "title": "A Robot Helper on Mars",
+      "duration_sec": 93.771,
+      "model": "gemini-3.8-flash-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "A Robot Helper on Mars",
+          "t0": 0.0,
+          "t1": 2.7
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "At our local space museum stands a full-size model of a real Mars rover.",
+          "t0": 2.7,
+          "t1": 8.92
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Far away on Mars, the strong robot rolls on six wheels across red dust.",
+          "t0": 8.92,
+          "t1": 12.54
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "It keeps steady balance even over sharp rocks.",
+          "t0": 12.54,
+          "t1": 17.24
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Each cold morning, it unfolds flat panels on its back.",
+          "t0": 17.24,
+          "t1": 20.88
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "It must expose those panels to bright sun to make power.",
+          "t0": 20.88,
+          "t1": 25.84
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "When teams spot a deep crater, the rover can pause beside the rim.",
+          "t0": 25.84,
+          "t1": 30.46
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "A strong arm on the front reaches out to grasp rocks and scoop up dirt.",
+          "t0": 30.46,
+          "t1": 35.96
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Inside the robot sits a small test instrument.",
+          "t0": 35.96,
+          "t1": 39.42
+        },
+        {
+          "idx": 9,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "It checks the soil to locate signs of old ice under the ground.",
+          "t0": 39.42,
+          "t1": 44.2
+        },
+        {
+          "idx": 10,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Future space crews may melt that ice and purify it for clean drinking water.",
+          "t0": 44.2,
+          "t1": 49.72
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "On top of the robot stands a round dish antenna that points toward home and sends clear photos to Earth.",
+          "t0": 49.72,
+          "t1": 58.2
+        },
+        {
+          "idx": 12,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Even during fierce Martian dust storms, huge dishes on Earth catch a faint radio call from space.",
+          "t0": 58.2,
+          "t1": 65.291
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "No person lives on Mars to repair a broken wheel with tools.",
+          "t0": 65.591,
+          "t1": 72.511
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Builders test each part so the rover will refuse to stop on rough rocks.",
+          "t0": 72.511,
+          "t1": 83.791
+        },
+        {
+          "idx": 15,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "One rover worked ten years longer than planned, making it a great bargain for space study.",
+          "t0": 83.791,
+          "t1": 93.771
+        }
+      ]
+    },
+    "u3": {
+      "unit": 3,
+      "title": "The Stone City in the Clouds",
+      "duration_sec": 90.95,
+      "model": "gemini-3.8-flash-lite-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "The Stone City in the Clouds",
+          "t0": 0.0,
+          "t1": 2.64
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "High in the Andes mountains of Peru sits a famous old stone city.",
+          "t0": 2.64,
+          "t1": 8.3
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "It rests on a green ridge beside a tall rocky peak.",
+          "t0": 8.3,
+          "t1": 11.2
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Hundreds of years ago, skilled workers cut big stone blocks by hand.",
+          "t0": 11.2,
+          "t1": 16.3
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every block fit so closely that the walls still stand strong today.",
+          "t0": 16.3,
+          "t1": 21.32
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Each year, walkers in a hiking club ride a scenic train up the local river valley.",
+          "t0": 21.32,
+          "t1": 28.28
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Next, they climb a winding trail toward the main stone gate.",
+          "t0": 28.28,
+          "t1": 34.54
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before starting, each hiker snaps the metal clasp on a bag shut.",
+          "t0": 34.54,
+          "t1": 36.54
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Everyone keeps steady balance and takes cautious steps when morning mist makes the stairs wet.",
+          "t0": 36.54,
+          "t1": 45.8
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Inside the old town, steep stone steps connect the lower farms to the upper homes.",
+          "t0": 45.8,
+          "t1": 51.2
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Clever builders long ago also carved a narrow rock channel through the streets.",
+          "t0": 51.2,
+          "t1": 57.2
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Fresh spring water still runs down that stone path, showing why guests value such smart work.",
+          "t0": 57.2,
+          "t1": 64.44
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "At the top wall, hikers stop for a brief rest and drink cool water.",
+          "t0": 64.74,
+          "t1": 73.56
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "They glance up at the wide blue sky above the ridge.",
+          "t0": 73.56,
+          "t1": 80.48
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "There they see the crisp outline of stone roofs while mountain birds dive through drifting clouds.",
+          "t0": 80.48,
+          "t1": 90.95
+        }
+      ]
+    },
+    "u4": {
+      "unit": 4,
+      "title": "Giants of the Foggy Forest",
+      "duration_sec": 75.882,
+      "model": "gemini-2.5-flash-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Giants of the Foggy Forest",
+          "t0": 0.0,
+          "t1": 2.5
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Along a coastal hill slope in California grow the tallest trees on Earth.",
+          "t0": 2.5,
+          "t1": 8.54
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "An enormous redwood tree can stand higher than a city building.",
+          "t0": 8.54,
+          "t1": 13.46
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Its roots do not grow very deep into the dirt.",
+          "t0": 13.46,
+          "t1": 14.64
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Instead, wide roots spread out and connect under the soil.",
+          "t0": 14.64,
+          "t1": 19.84
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "They lock together to anchor the heavy trunk in place.",
+          "t0": 19.84,
+          "t1": 24.6
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Cool sea fog drifts into these shady woods almost every morning.",
+          "t0": 24.6,
+          "t1": 29.32
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Under the shade, the forest air feels ten degrees cooler than in sunny towns nearby.",
+          "t0": 29.32,
+          "t1": 35.22
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soft green moss and small ferns cling tightly to damp bark high above the ground.",
+          "t0": 35.22,
+          "t1": 39.38
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "One upper limb on an old redwood can grow wider than a park bench.",
+          "t0": 39.38,
+          "t1": 46.04
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At the bottom of one famous tree, an open arch forms a tunnel passage.",
+          "t0": 46.04,
+          "t1": 51.16
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Guests on the path often pause there before walking right through the giant trunk.",
+          "t0": 51.16,
+          "t1": 56.46
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Sometimes a tree scholar climbs up to study leaves near the top.",
+          "t0": 56.46,
+          "t1": 61.12
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "First, she checks a pocket compass on the dim forest floor.",
+          "t0": 61.12,
+          "t1": 65.291
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Then she stays cautious and hooks her belt to a strong rope cable.",
+          "t0": 65.591,
+          "t1": 70.631
+        },
+        {
+          "idx": 15,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "That lets her climb safely without hurting the bark or disturbing birds.",
+          "t0": 70.631,
+          "t1": 75.882
+        }
+      ]
+    },
+    "u5": {
+      "unit": 5,
+      "title": "Pictures Inside the Dark Cavern",
+      "duration_sec": 90.59,
+      "model": "gemini-3.1-flash-tts-preview",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "Pictures Inside the Dark Cavern",
+          "t0": 0.0,
+          "t1": 2.5
+        },
+        {
+          "idx": 1,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Deep under a wooded hill in France lies a huge rock cavern.",
+          "t0": 2.5,
+          "t1": 7.64
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "One cool autumn day, four boys followed a narrow rocky passage under a fallen tree with a lamp.",
+          "t0": 7.64,
+          "t1": 15.98
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "When they lifted the bright light inside, they could hardly believe their eyes!",
+          "t0": 15.98,
+          "t1": 23.08
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Red and black horses seemed to race across the stone walls.",
+          "t0": 23.08,
+          "t1": 28.04
+        },
+        {
+          "idx": 5,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Long ago, a swift stream had cut smooth halls through the rock.",
+          "t0": 28.04,
+          "t1": 33.4
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Early artists mixed red and black earth to paint superb animal scenes by firelight.",
+          "t0": 33.4,
+          "t1": 39.2
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "At first, town leaders thought the drawings were new.",
+          "t0": 39.2,
+          "t1": 45.2
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon careful tests of the old tools and paint by visiting scholars helped convince everyone.",
+          "t0": 45.2,
+          "t1": 52.46
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Today, park guides limit how many guests can enter the cave each hour.",
+          "t0": 52.46,
+          "t1": 58.44
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Warm air from big crowds could expose and harm the old paint on the rock.",
+          "t0": 58.44,
+          "t1": 62.78
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Visitors wait outside in a patient line and discard snack wrappers in bins at the gate.",
+          "t0": 62.78,
+          "t1": 71.81
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Inside the cool cave, guests tread softly along a dry walk with railings.",
+          "t0": 72.11,
+          "t1": 78.79
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Soft floor lamps light the path so no one will slip or struggle in the dark.",
+          "t0": 78.79,
+          "t1": 84.79
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Every visitor pauses to consider how smart those first artists were.",
+          "t0": 84.79,
+          "t1": 90.59
+        }
+      ]
+    },
+    "u6": {
+      "unit": 6,
+      "title": "A Letter from Sea Star Camp",
+      "duration_sec": 83.961,
+      "model": "gemini-2.5-pro-preview-tts",
+      "sentences": [
+        {
+          "idx": 0,
+          "p_idx": 0,
+          "kind": "subhead",
+          "text": "A Letter from Sea Star Camp",
+          "t0": 0.0,
+          "t1": 1.62
+        },
+        {
+          "idx": 1,
+          "p_idx": 0,
+          "kind": "letter_greeting",
+          "text": "Dear Uncle Reid,",
+          "t0": 1.62,
+          "t1": 6.18
+        },
+        {
+          "idx": 2,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Sea Star Camp on Harbor Island has been a superb week of fun!",
+          "t0": 6.18,
+          "t1": 8.92
+        },
+        {
+          "idx": 3,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Every morning after breakfast, Liam and I pack a small compass and explore the wide sandy shore with our group.",
+          "t0": 8.92,
+          "t1": 18.86
+        },
+        {
+          "idx": 4,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Near the sandy dunes, we search beside tall sea-grass stalks for smooth shells.",
+          "t0": 18.86,
+          "t1": 24.84
+        },
+        {
+          "idx": 5,
+          "p_idx": 1,
+          "kind": "sentence",
+          "text": "Today I used a stick to trace a winding crab trail in the wet sand.",
+          "t0": 24.84,
+          "t1": 29.28
+        },
+        {
+          "idx": 6,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Before lunch, our team shaped wet sand into a high fort wall by the waves.",
+          "t0": 29.28,
+          "t1": 36.72
+        },
+        {
+          "idx": 7,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "Soon the tide rolled in and made two sand towers collapse into white foam.",
+          "t0": 36.72,
+          "t1": 41.7
+        },
+        {
+          "idx": 8,
+          "p_idx": 2,
+          "kind": "sentence",
+          "text": "The cool splash made us laugh and did not alarm anyone.",
+          "t0": 41.7,
+          "t1": 46.44
+        },
+        {
+          "idx": 9,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "In a calm rock pool, Liam found a round white sand dollar on a stone.",
+          "t0": 46.44,
+          "t1": 51.58
+        },
+        {
+          "idx": 10,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "We took cautious steps over wet rocks and held it with two hands because its thin shell is very delicate.",
+          "t0": 51.58,
+          "t1": 58.36
+        },
+        {
+          "idx": 11,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "After a brief look, we placed it safely back into the water.",
+          "t0": 58.36,
+          "t1": 64.17
+        },
+        {
+          "idx": 12,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "At night, beach games and sky science combine up on the green hill.",
+          "t0": 64.47,
+          "t1": 70.01
+        },
+        {
+          "idx": 13,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Each camper takes a turn at a white scope to observe round craters on the moon.",
+          "t0": 70.01,
+          "t1": 75.93
+        },
+        {
+          "idx": 14,
+          "p_idx": 4,
+          "kind": "sentence",
+          "text": "Then our leader spins a globe to show how Earth continues to rotate until morning.",
+          "t0": 75.93,
+          "t1": 82.05
+        },
+        {
+          "idx": 15,
+          "p_idx": 5,
+          "kind": "letter_closing",
+          "text": "Your niece, Zoe",
+          "t0": 82.05,
+          "t1": 83.961
+        }
+      ]
+    }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "fierce",
+      "pron": "/FEERS/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "locate",
+      "pron": "/LOH-kayt/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "pause",
+      "pron": "/PAWZ/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "compete",
+      "pron": "/kum-PEET/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "sprout",
+      "pron": "/SPROWT/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "value",
+      "pron": "/VAL-yoo/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "flap",
+      "pron": "/FLAP/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "disturb",
+      "pron": "/dih-STURB/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "trim",
+      "pron": "/TRIM/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "balance",
+      "pron": "/BAL-uns/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "purify",
+      "pron": "/PYOOR-uh-fy/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "expose",
+      "pron": "/ik-SPOHZ/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "local",
+      "pron": "/LOH-kul/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "refuse",
+      "pron": "/rih-FYOOZ/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "instrument",
+      "pron": "/IN-struh-munt/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "bargain",
+      "pron": "/BAR-gin/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "grasp",
+      "pron": "/GRASP/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "faint",
+      "pron": "/FAYNT/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "antenna",
+      "pron": "/an-TEN-uh/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "repair",
+      "pron": "/rih-PAIR/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "cautious",
+      "pron": "/KAW-shus/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "channel",
+      "pron": "/CHAN-ul/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "brief",
+      "pron": "/BREEF/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "glance",
+      "pron": "/GLANS/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "outline",
+      "pron": "/OWT-lyn/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "peak",
+      "pron": "/PEEK/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "club",
+      "pron": "/KLUB/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "dive",
+      "pron": "/DYV/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "connect",
+      "pron": "/kuh-NEKT/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "clasp",
+      "pron": "/KLASP/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "scholar",
+      "pron": "/SKAHL-ur/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "degree",
+      "pron": "/dih-GREE/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "cling",
+      "pron": "/KLING/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "enormous",
+      "pron": "/ih-NOR-mus/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "limb",
+      "pron": "/LIM/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "passage",
+      "pron": "/PAS-ij/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "slope",
+      "pron": "/SLOHP/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "cable",
+      "pron": "/KAY-bul/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "anchor",
+      "pron": "/ANG-kur/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "compass",
+      "pron": "/KUM-pus/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "superb",
+      "pron": "/soo-PURB/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "consider",
+      "pron": "/kun-SID-ur/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "struggle",
+      "pron": "/STRUG-ul/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "discard",
+      "pron": "/dis-KARD/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "patient",
+      "pron": "/PAY-shunt/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "limit",
+      "pron": "/LIM-it/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "convince",
+      "pron": "/kun-VINS/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "tread",
+      "pron": "/TRED/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "swift",
+      "pron": "/SWIFT/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "cavern",
+      "pron": "/KAV-urn/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "explore",
+      "pron": "/ik-SPLOR/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "search",
+      "pron": "/SURCH/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "combine",
+      "pron": "/kum-BYN/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "observe",
+      "pron": "/ub-ZURV/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "stalk",
+      "pron": "/STAWK/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "trace",
+      "pron": "/TRAYS/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "rotate",
+      "pron": "/ROH-tayt/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "collapse",
+      "pron": "/kuh-LAPS/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "alarm",
+      "pron": "/uh-LARM/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "delicate",
+      "pron": "/DEL-ih-kit/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "e4949af9aeddcb31",
+    "u1_w02": "e0b1cf239a9af1d2",
+    "u1_w03": "c020eaff49ac65b8",
+    "u1_w04": "acbc48b2787beb0c",
+    "u1_w05": "39c227a769c6182d",
+    "u1_w06": "47d2fedd9bf6c36d",
+    "u1_w07": "4ddb86960f58d8b6",
+    "u1_w08": "cb2e0b7853c33ab1",
+    "u1_w09": "aadaf039c77af0b2",
+    "u1_w10": "025f065d2402d0a2",
+    "u2_w01": "d878d4e488870ae1",
+    "u2_w02": "daa74c0ed539e226",
+    "u2_w03": "7dae231a1e1776e2",
+    "u2_w04": "7dc95993fc524b60",
+    "u2_w05": "9de91048635b3b02",
+    "u2_w06": "b1bd7b9d78e71443",
+    "u2_w07": "4b834b6eed35cfb5",
+    "u2_w08": "b2154b5a596e52f0",
+    "u2_w09": "e33360248a32fe2b",
+    "u2_w10": "a04e19bd849c3806",
+    "u3_w01": "33934764e7cff6e1",
+    "u3_w02": "1b0ddd1e31893671",
+    "u3_w03": "304abb496a7c04c9",
+    "u3_w04": "a186cbc228c117e4",
+    "u3_w05": "8f8fac491265166a",
+    "u3_w06": "e97bbe41b541ed2d",
+    "u3_w07": "7c4016647a149db1",
+    "u3_w08": "7d88c1dca84e673f",
+    "u3_w09": "f3855384443364ba",
+    "u3_w10": "865829a2b1a67dc9",
+    "u4_w01": "859f9ae2ba140458",
+    "u4_w02": "330877b343a91da7",
+    "u4_w03": "a931e14b7edce517",
+    "u4_w04": "bd49f89347552658",
+    "u4_w05": "d611fba43663dc71",
+    "u4_w06": "e9b174c66b033e88",
+    "u4_w07": "83edf2b422c333d7",
+    "u4_w08": "b59b4edb9425a6f8",
+    "u4_w09": "746ee3299c5884e9",
+    "u4_w10": "eec8c2a63630fc7a",
+    "u5_w01": "5b296379f6f74b21",
+    "u5_w02": "e8f1813d8a74c24b",
+    "u5_w03": "ad7d6cf887458fb8",
+    "u5_w04": "6a220c4456ff1378",
+    "u5_w05": "ecd56e2a02b570c2",
+    "u5_w06": "d03d63adde78fba4",
+    "u5_w07": "b1f53aecd17e84b7",
+    "u5_w08": "c227adbd31181684",
+    "u5_w09": "af1f6618b9c9fb39",
+    "u5_w10": "65513d0513d61b0a",
+    "u6_w01": "140289d0c08400e4",
+    "u6_w02": "403e66717d28d899",
+    "u6_w03": "ab9d8c21ac7db098",
+    "u6_w04": "fb9cedd0d6f46a1a",
+    "u6_w05": "4607e15be60b4f60",
+    "u6_w06": "e835937bd3f96e08",
+    "u6_w07": "78a22fff547450dd",
+    "u6_w08": "c7be9322c7737f30",
+    "u6_w09": "f002383cf50cb98e",
+    "u6_w10": "de82c55fd8c19ca0"
+  },
+  "story_hashes": {
+    "u1": "124635df28ef7fe9",
+    "u2": "b06bf7dcb6830481",
+    "u3": "1d7184ba9255ba16",
+    "u4": "b2f2da2951f4caf2",
+    "u5": "0d0efbb61c47bd9d",
+    "u6": "1551f92f92fbe7d9"
+  }
+}

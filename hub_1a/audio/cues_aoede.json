@@ -1,5 +1,6 @@
 {
   "book": "1A",
+  "edition": "2027 EDITION",
   "voice": "Aoede",
   "sample_rate_hz": 24000,
   "stories": {
@@ -126,8 +127,8 @@
     "u2": {
       "unit": 2,
       "title": "Fall Days on Grandpa's Farm",
-      "duration_sec": 55.96,
-      "model": "gemini-3.8-flash-tts",
+      "duration_sec": 50.971,
+      "model": "gemini-2.5-pro-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -135,111 +136,127 @@
           "kind": "subhead",
           "text": "Fall Days on Grandpa's Farm",
           "t0": 0.0,
-          "t1": 1.4
+          "t1": 2.78
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
           "text": "Fall is a fun season to visit Grandpa on his farm.",
-          "t0": 1.4,
-          "t1": 7.46
+          "t0": 2.78,
+          "t1": 7.06
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
           "text": "Behind his barn stands a tall, quiet forest.",
-          "t0": 7.46,
-          "t1": 12.84
+          "t0": 7.06,
+          "t1": 11.0
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
           "text": "The morning air feels fresh and cool.",
-          "t0": 12.84,
-          "t1": 16.24
+          "t0": 11.0,
+          "t1": 13.98
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Jake and Grandpa walk along the fence together.",
-          "t0": 16.24,
-          "t1": 20.64
+          "text": "Jake holds a heavy basket of red apples.",
+          "t0": 13.98,
+          "t1": 17.42
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Up in a tree sits a round bird nest.",
-          "t0": 20.64,
-          "t1": 24.16
+          "text": "They walk along the fence together.",
+          "t0": 17.42,
+          "t1": 19.66
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Farther up the hill hides a dark, rocky cave.",
-          "t0": 24.16,
-          "t1": 27.44
+          "text": "Up in a tree sits a round bird nest.",
+          "t0": 19.66,
+          "t1": 22.06
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Bears sleep inside caves when winter snow comes!",
-          "t0": 27.44,
-          "t1": 33.04
+          "text": "Farther up the hill hides a dark, rocky cave.",
+          "t0": 22.06,
+          "t1": 26.08
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Soon the bell rings by the house.",
-          "t0": 33.04,
-          "t1": 36.52
+          "text": "Bears sleep in caves when winter snow comes.",
+          "t0": 26.08,
+          "t1": 30.44
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Jake and Grandpa walk back to do each chore.",
-          "t0": 36.52,
-          "t1": 40.54
+          "text": "Soon the bell rings by the house.",
+          "t0": 30.44,
+          "t1": 33.18
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "First, Jake takes a broom to sweep leaves off the steps.",
-          "t0": 40.54,
-          "t1": 45.88
+          "text": "Jake and Grandpa head back to feed the hens.",
+          "t0": 33.18,
+          "t1": 36.24
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Next, he uses a clean cloth to wipe the table.",
-          "t0": 45.88,
-          "t1": 50.64
+          "text": "Next, they do each farm chore.",
+          "t0": 36.24,
+          "t1": 38.88
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "At sunset, Jake helps Grandpa close the wide gate.",
-          "t0": 50.64,
-          "t1": 55.96
+          "text": "First, Jake takes a broom to sweep leaves off the steps.",
+          "t0": 38.88,
+          "t1": 43.26
+        },
+        {
+          "idx": 13,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Then he uses a clean cloth to wipe the table.",
+          "t0": 43.26,
+          "t1": 46.62
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "At sunset, Jake helps Grandpa close the wide gate!",
+          "t0": 46.62,
+          "t1": 50.971
         }
       ]
     },
     "u3": {
       "unit": 3,
       "title": "How a Bean Seed Grows",
-      "duration_sec": 54.68,
-      "model": "gemini-3.1-flash-tts-preview",
+      "duration_sec": 50.011,
+      "model": "gemini-2.5-flash-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -247,119 +264,127 @@
           "kind": "subhead",
           "text": "How a Bean Seed Grows",
           "t0": 0.0,
-          "t1": 2.9
+          "t1": 2.5
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Look in this pot to see how a plant grows!",
-          "t0": 2.9,
-          "t1": 6.2
+          "text": "Look in this pot to see how a plant grows.",
+          "t0": 2.5,
+          "t1": 5.38
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
           "text": "First, press one dry, brown seed down into the dirt.",
-          "t0": 6.2,
-          "t1": 11.12
+          "t0": 5.38,
+          "t1": 8.84
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Water from the sink keeps the dirt wet each day.",
-          "t0": 11.12,
-          "t1": 15.26
+          "text": "Watering the pot is a daily chore for Ben.",
+          "t0": 8.84,
+          "t1": 13.16
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Ben sets the pot by the sunny window.",
-          "t0": 15.26,
-          "t1": 19.18
+          "text": "Water from the sink keeps the dirt wet each day.",
+          "t0": 13.16,
+          "t1": 16.04
         },
         {
           "idx": 5,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Nothing can block the sunlight there.",
-          "t0": 19.18,
-          "t1": 22.04
+          "text": "Ben sets the pot by the sunny window.",
+          "t0": 16.04,
+          "t1": 18.46
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Under the dirt, a white root grows down for water.",
-          "t0": 22.04,
-          "t1": 26.64
+          "text": "Nothing can block the sunlight there.",
+          "t0": 18.46,
+          "t1": 22.02
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Soon a green stem pushes up into the air!",
-          "t0": 26.64,
-          "t1": 30.48
+          "text": "Under the dirt, a white root grows down for water.",
+          "t0": 22.02,
+          "t1": 25.52
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "It grows taller week by week.",
-          "t0": 30.48,
-          "t1": 33.42
+          "text": "Soon a green stem pushes up into the air.",
+          "t0": 25.52,
+          "t1": 28.98
         },
         {
           "idx": 9,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Leaves open on each small, green branch.",
-          "t0": 33.42,
-          "t1": 37.42
+          "text": "It grows taller week by week in the warm spring season.",
+          "t0": 28.98,
+          "t1": 32.92
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "At last, fresh, crisp beans hang from the plant!",
-          "t0": 37.42,
-          "t1": 42.46
+          "text": "Leaves open on each small, green branch.",
+          "t0": 32.92,
+          "t1": 35.86
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Miss Clark lets each child pick two beans.",
-          "t0": 42.46,
-          "t1": 45.88
+          "text": "At last, fresh, crisp beans hang from the plant.",
+          "t0": 35.86,
+          "t1": 39.36
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "On Friday, four kids act out how a tiny seed wakes up.",
-          "t0": 45.88,
-          "t1": 51.1
+          "text": "Miss Clark lets each child pick two beans for a small basket.",
+          "t0": 39.36,
+          "t1": 43.56
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
+          "text": "On Friday, four kids act out how a tiny seed wakes up.",
+          "t0": 43.56,
+          "t1": 47.72
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
           "text": "All the children clap for the class show!",
-          "t0": 51.1,
-          "t1": 54.68
+          "t0": 47.72,
+          "t1": 50.011
         }
       ]
     },
     "u4": {
       "unit": 4,
       "title": "Animal Tracks in Acorn Park",
-      "duration_sec": 54.95,
-      "model": "gemini-3.8-flash-lite-tts",
+      "duration_sec": 63.71,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -367,119 +392,119 @@
           "kind": "subhead",
           "text": "Animal Tracks in Acorn Park",
           "t0": 0.0,
-          "t1": 2.34
+          "t1": 2.96
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "On a bright, cold morning, June and Luke walk to Acorn Park.",
-          "t0": 2.34,
-          "t1": 8.76
+          "text": "On a bright, cool morning, June and Luke walk to Acorn Park.",
+          "t0": 2.96,
+          "t1": 9.82
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
           "text": "First, Luke stops to wrap a warm scarf around his neck.",
-          "t0": 8.76,
-          "t1": 13.72
+          "t0": 9.82,
+          "t1": 15.06
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
           "text": "June bends down on the step.",
-          "t0": 13.72,
-          "t1": 16.38
+          "t0": 15.06,
+          "t1": 18.0
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
           "text": "She takes time to tie her shoe in a neat bow.",
-          "t0": 16.38,
-          "t1": 21.36
+          "t0": 18.0,
+          "t1": 22.06
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Near the park sign, they spot prints in the snow!",
-          "t0": 21.36,
-          "t1": 25.0
+          "text": "Near the park sign, they spot prints in the snow.",
+          "t0": 22.06,
+          "t1": 27.54
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
           "text": "Small footprints make a clear track beside the wall.",
-          "t0": 25.0,
-          "t1": 29.54
+          "t0": 27.54,
+          "t1": 32.5
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Two gray squirrels bounce onto a bench!",
-          "t0": 29.54,
-          "t1": 33.36
+          "text": "Two gray squirrels bounce onto a wooden bench.",
+          "t0": 32.5,
+          "t1": 36.96
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Their tails move up and down.",
-          "t0": 33.36,
-          "t1": 36.48
+          "text": "Their tails move up and down in the crisp air.",
+          "t0": 36.96,
+          "t1": 41.04
         },
         {
           "idx": 9,
           "p_idx": 3,
           "kind": "sentence",
           "text": "Then they run and chase each other around the corner.",
-          "t0": 36.48,
-          "t1": 39.72
+          "t0": 41.04,
+          "t1": 46.56
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "June and Luke stand still on the path.",
-          "t0": 39.72,
-          "t1": 44.14
+          "text": "June and Luke stand still on the forest path.",
+          "t0": 46.56,
+          "t1": 51.32
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Both kids stare up into a tall, green tree.",
-          "t0": 44.14,
-          "t1": 47.12
+          "text": "Both kids stare up into a tall, green pine tree.",
+          "t0": 51.32,
+          "t1": 55.72
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
           "text": "A sweet surprise waits on a branch!",
-          "t0": 47.12,
-          "t1": 51.92
+          "t0": 55.72,
+          "t1": 60.38
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
           "text": "Three red birds sit together and eat seeds.",
-          "t0": 51.92,
-          "t1": 54.95
+          "t0": 60.38,
+          "t1": 63.71
         }
       ]
     },
     "u5": {
       "unit": 5,
       "title": "Inside a Space Rocket",
-      "duration_sec": 47.771,
-      "model": "gemini-2.5-flash-preview-tts",
+      "duration_sec": 58.64,
+      "model": "gemini-3.1-flash-tts-preview",
       "sentences": [
         {
           "idx": 0,
@@ -487,119 +512,127 @@
           "kind": "subhead",
           "text": "Inside a Space Rocket",
           "t0": 0.0,
-          "t1": 2.2
+          "t1": 3.04
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "At the museum stands a tall, white rocket built for space!",
-          "t0": 2.2,
-          "t1": 7.38
+          "text": "At the museum stands a tall, white rocket built for space.",
+          "t0": 3.04,
+          "t1": 7.6
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Look inside its three parts to see how pilots fly.",
-          "t0": 7.38,
-          "t1": 10.74
+          "text": "Kids stare up at its three parts to see how pilots fly.",
+          "t0": 7.6,
+          "t1": 13.54
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
           "text": "At the nose sits a cabin shaped like a fast sled.",
-          "t0": 10.74,
-          "t1": 15.12
+          "t0": 13.54,
+          "t1": 16.62
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Workers check every part two times.",
-          "t0": 15.12,
-          "t1": 17.38
+          "text": "Workers check each heavy part two times.",
+          "t0": 16.62,
+          "t1": 21.16
         },
         {
           "idx": 5,
           "p_idx": 2,
           "kind": "sentence",
           "text": "Each builder is careful with every pin.",
-          "t0": 17.38,
-          "t1": 21.16
+          "t0": 21.16,
+          "t1": 23.86
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
           "text": "Next, our class plays a game to win a high score.",
-          "t0": 21.16,
-          "t1": 24.96
+          "t0": 23.86,
+          "t1": 28.36
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Soon the bell begins to ring!",
-          "t0": 24.96,
-          "t1": 25.56
+          "text": "Soon the bell begins to ring.",
+          "t0": 28.36,
+          "t1": 31.68
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Kay smiles and gives the button a quick tap.",
-          "t0": 25.56,
-          "t1": 30.42
+          "text": "Kay smiles and gives the bright button a quick tap.",
+          "t0": 31.68,
+          "t1": 35.84
         },
         {
           "idx": 9,
           "p_idx": 3,
           "kind": "sentence",
           "text": "On the screen, rockets land and splash into the sea.",
-          "t0": 30.42,
-          "t1": 34.22
+          "t0": 35.84,
+          "t1": 40.56
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Last, we walk into the art room.",
-          "t0": 34.22,
-          "t1": 37.44
+          "text": "Our whole class begins to clap.",
+          "t0": 40.56,
+          "t1": 44.34
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "We paste gold stars onto dark, smooth paper.",
-          "t0": 37.44,
-          "t1": 40.68
+          "text": "Last, we walk into the art room.",
+          "t0": 44.34,
+          "t1": 47.0
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Outside, Coach Brooks blows his whistle by the bus.",
-          "t0": 40.68,
-          "t1": 44.66
+          "text": "We paste gold stars onto dark blue paper.",
+          "t0": 47.0,
+          "t1": 50.18
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
+          "text": "Outside, Coach Brooks blows his whistle by the bus.",
+          "t0": 50.18,
+          "t1": 55.4
+        },
+        {
+          "idx": 14,
+          "p_idx": 3,
+          "kind": "sentence",
           "text": "Everyone waves to the big rocket!",
-          "t0": 44.66,
-          "t1": 47.771
+          "t0": 55.4,
+          "t1": 58.64
         }
       ]
     },
     "u6": {
       "unit": 6,
       "title": "A Note from the Clay Fair",
-      "duration_sec": 55.2,
-      "model": "gemini-3.8-flash-tts",
+      "duration_sec": 58.47,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -607,121 +640,553 @@
           "kind": "subhead",
           "text": "A Note from the Clay Fair",
           "t0": 0.0,
-          "t1": 1.62
+          "t1": 2.48
         },
         {
           "idx": 1,
           "p_idx": 0,
           "kind": "letter_greeting",
           "text": "Dear Aunt Rose,",
-          "t0": 1.62,
-          "t1": 6.22
+          "t0": 2.48,
+          "t1": 6.28
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Today Mom brings me to the art festival by Silver Lake!",
-          "t0": 6.22,
-          "t1": 8.46
+          "text": "Today Mom brings me to the art festival by Silver Lake.",
+          "t0": 6.28,
+          "t1": 8.54
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Flags blow in the wind above each tent.",
-          "t0": 8.46,
-          "t1": 13.08
+          "text": "Flags wave in the cool wind above each tent.",
+          "t0": 8.54,
+          "t1": 13.2
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
           "text": "A kind guide leads us to the work table.",
-          "t0": 13.08,
-          "t1": 15.96
+          "t0": 13.2,
+          "t1": 15.86
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
           "text": "Each child gets a ball of gray clay to mold.",
-          "t0": 15.96,
-          "t1": 19.52
+          "t0": 15.86,
+          "t1": 19.04
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
           "text": "First, I roll my clay until the sides feel smooth.",
-          "t0": 19.52,
-          "t1": 23.84
+          "t0": 19.04,
+          "t1": 24.02
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Next, I press a cone in to make a bumpy, round ring.",
-          "t0": 23.84,
-          "t1": 29.42
+          "text": "Next, I press a pine cone in to make a bumpy, round ring.",
+          "t0": 24.02,
+          "t1": 29.24
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "With a stick, I draw a wing, a feather, and a sharp claw!",
-          "t0": 29.42,
-          "t1": 36.72
+          "text": "With a stick, I draw a wing, a feather, and a sharp claw.",
+          "t0": 29.24,
+          "t1": 33.62
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "I walk slowly with two hands.",
-          "t0": 36.72,
-          "t1": 37.58
+          "text": "Then I wipe my clay hands clean and walk slowly with two hands.",
+          "t0": 33.62,
+          "t1": 40.1
         },
         {
           "idx": 10,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "I do not drop my new bowl!",
-          "t0": 37.58,
-          "t1": 40.38
+          "text": "I am careful so I do not drop my new bowl.",
+          "t0": 40.1,
+          "t1": 43.84
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
           "text": "After art time, Dad buys pie as a sweet, warm treat.",
-          "t0": 40.38,
-          "t1": 45.1
+          "t0": 43.84,
+          "t1": 48.66
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
           "text": "Now my bowl sits on the table at home!",
-          "t0": 45.1,
-          "t1": 48.74
+          "t0": 48.66,
+          "t1": 51.08
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Tonight I shine my flashlight on it beside my bed.",
-          "t0": 48.74,
-          "t1": 53.94
+          "text": "Tonight I shine my bright flashlight on it beside my bed.",
+          "t0": 51.08,
+          "t1": 56.88
         },
         {
           "idx": 14,
           "p_idx": 4,
           "kind": "letter_closing",
           "text": "Your nephew, Luke",
-          "t0": 53.94,
-          "t1": 55.2
+          "t0": 56.88,
+          "t1": 58.47
         }
       ]
     }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "beach",
+      "pron": "/BEECH/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "wave",
+      "pron": "/WAYV/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "wet",
+      "pron": "/WET/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "heavy",
+      "pron": "/HEV-ee/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "basket",
+      "pron": "/BAS-kit/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "feed",
+      "pron": "/FEED/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "pet",
+      "pron": "/PET/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "insect",
+      "pron": "/IN-sekt/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "hive",
+      "pron": "/HYV/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "web",
+      "pron": "/WEB/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "forest",
+      "pron": "/FOR-ist/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "nest",
+      "pron": "/NEST/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "cave",
+      "pron": "/KAYV/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "season",
+      "pron": "/SEE-zun/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "cool",
+      "pron": "/KOOL/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "close",
+      "pron": "/KLOHZ/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "chore",
+      "pron": "/CHOR/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "sweep",
+      "pron": "/SWEEP/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "wipe",
+      "pron": "/WYP/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "barn",
+      "pron": "/BARN/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "seed",
+      "pron": "/SEED/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "root",
+      "pron": "/ROOT/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "stem",
+      "pron": "/STEM/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "branch",
+      "pron": "/BRANCH/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "pick",
+      "pron": "/PIK/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "plant",
+      "pron": "/PLANT/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "block",
+      "pron": "/BLOK/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "sink",
+      "pron": "/SINK/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "act",
+      "pron": "/AKT/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "clap",
+      "pron": "/KLAP/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "chase",
+      "pron": "/CHAYS/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "wrap",
+      "pron": "/RAP/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "tie",
+      "pron": "/TY/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "corner",
+      "pron": "/KOR-ner/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "surprise",
+      "pron": "/ser-PRYZ/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "sign",
+      "pron": "/SYN/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "stare",
+      "pron": "/STAIR/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "track",
+      "pron": "/TRAK/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "bounce",
+      "pron": "/BOWNS/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "bright",
+      "pron": "/BRYT/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "sled",
+      "pron": "/SLED/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "splash",
+      "pron": "/SPLASH/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "rocket",
+      "pron": "/ROK-it/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "score",
+      "pron": "/SKOR/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "whistle",
+      "pron": "/WIS-ul/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "tap",
+      "pron": "/TAP/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "paste",
+      "pron": "/PAYST/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "ring",
+      "pron": "/RING/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "space",
+      "pron": "/SPAYS/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "careful",
+      "pron": "/KAIR-ful/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "flashlight",
+      "pron": "/FLASH-lyt/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "feather",
+      "pron": "/FETH-er/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "claw",
+      "pron": "/KLAW/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "festival",
+      "pron": "/FES-tuh-vul/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "treat",
+      "pron": "/TREET/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "drop",
+      "pron": "/DROP/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "guide",
+      "pron": "/GYD/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "mold",
+      "pron": "/MOHLD/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "smooth",
+      "pron": "/SMOOTH/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "bumpy",
+      "pron": "/BUM-pee/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "fb38b50aa20a2502",
+    "u1_w02": "b51f3eb102e9e0ef",
+    "u1_w03": "00f2dee1fcb1a211",
+    "u1_w04": "13a71717b03ea68a",
+    "u1_w05": "3d536e87f44b37dc",
+    "u1_w06": "74f9a3d6b240b0cb",
+    "u1_w07": "31604590d2467274",
+    "u1_w08": "23fa714f276a2a4b",
+    "u1_w09": "ed9166ddecc0c7c3",
+    "u1_w10": "e809b67acbdbd1e6",
+    "u2_w01": "6e2d97ead07f92fc",
+    "u2_w02": "717c96aefc4820b6",
+    "u2_w03": "bde54540a35d5895",
+    "u2_w04": "e746655ddf39dba3",
+    "u2_w05": "b194c284b7b59773",
+    "u2_w06": "472bfc7a3125b437",
+    "u2_w07": "63229dd82abcd489",
+    "u2_w08": "a2fba34e4a563fc8",
+    "u2_w09": "bed17443acae1405",
+    "u2_w10": "d549d19473ccc88d",
+    "u3_w01": "bf23e01ad69051b6",
+    "u3_w02": "5ca7bbbc522a7470",
+    "u3_w03": "d37787948384eda7",
+    "u3_w04": "aa8cde1658a99e1c",
+    "u3_w05": "784db23b5f805fb3",
+    "u3_w06": "fd18472234da7055",
+    "u3_w07": "3842025cd337c860",
+    "u3_w08": "4bb99a687ad6d9f9",
+    "u3_w09": "517c8a9918b2f8b7",
+    "u3_w10": "e9e9d965127a4bad",
+    "u4_w01": "9867498cfe08aa90",
+    "u4_w02": "607506a8a7cc6c95",
+    "u4_w03": "86e8149264f26016",
+    "u4_w04": "d1b2a9bd4f3b7dd3",
+    "u4_w05": "acf4ae36e4b736af",
+    "u4_w06": "84e55b0ff0717c52",
+    "u4_w07": "8ca07fc55a6a412e",
+    "u4_w08": "d636927194436ba9",
+    "u4_w09": "709517f3b204cf3a",
+    "u4_w10": "0afe41d337a1c195",
+    "u5_w01": "73ec373425ebaa7d",
+    "u5_w02": "4a9b555a952a4a7c",
+    "u5_w03": "5cc5c68a9e07f61a",
+    "u5_w04": "20c8b0c8874ec54b",
+    "u5_w05": "d835f08edcefa554",
+    "u5_w06": "bfcfa9c1d6250362",
+    "u5_w07": "6091b38b0f85b8fa",
+    "u5_w08": "fb49a9f7726421de",
+    "u5_w09": "9076b091fba12513",
+    "u5_w10": "0a5c90f150d501e5",
+    "u6_w01": "7d6db17c9f9c8809",
+    "u6_w02": "bb7ac5585efaad36",
+    "u6_w03": "57a7cdccdd984556",
+    "u6_w04": "82e4c129388eeb1e",
+    "u6_w05": "dbbee1bfac5e3ad8",
+    "u6_w06": "5d9b07f93166bded",
+    "u6_w07": "8db8650da6474254",
+    "u6_w08": "997b387dbcf10ea7",
+    "u6_w09": "f33f840d9ede25cb",
+    "u6_w10": "4d63bcb826c4420e"
+  },
+  "story_hashes": {
+    "u1": "6825a6c94591520c",
+    "u2": "b1edb2ee6b4f5064",
+    "u3": "bf239a70e2ebdbc8",
+    "u4": "d0aec1dedd265250",
+    "u5": "92a51bdbb32130da",
+    "u6": "53f4e789d63977db"
   }
 }

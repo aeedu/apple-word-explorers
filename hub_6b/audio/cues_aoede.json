@@ -1,13 +1,14 @@
 {
   "book": "6B",
+  "edition": "2027 EDITION",
   "voice": "Aoede",
   "sample_rate_hz": 24000,
   "stories": {
     "u1": {
       "unit": 1,
       "title": "Reading Rock Layers to Fortify Fault Zones",
-      "duration_sec": 92.56,
-      "model": "gemini-2.5-flash-native-audio-latest",
+      "duration_sec": 169.342,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -15,151 +16,167 @@
           "kind": "subhead",
           "text": "Reading Rock Layers to Fortify Fault Zones",
           "t0": 0.0,
-          "t1": 3.3
+          "t1": 3.94
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Long before crews erect a hospital tower or rail bridge, teams test ground fifty feet down.",
-          "t0": 3.3,
-          "t1": 7.3
+          "text": "Long before crews erect a new hospital tower or coastal rail bridge, survey teams test the ground fifty feet down.",
+          "t0": 3.94,
+          "t1": 13.38
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Valley geology reveals whether granite bedrock sits shallow or hides pockets of river mud!",
-          "t0": 7.3,
-          "t1": 15.38
+          "text": "Local geology shows whether solid granite bedrock sits shallow beneath a neighborhood or hides soft pockets of wet river mud.",
+          "t0": 13.38,
+          "t1": 23.1
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Drills bring up rock tubes and each stone fragment so labs can measure strength.",
-          "t0": 15.38,
-          "t1": 18.8
+          "text": "Hollow drills pull up long rock cores alongside each broken stone fragment so testing labs can check grain and crush strength.",
+          "t0": 23.1,
+          "t1": 33.18
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Technicians label every numbered, sealed box by depth before shipping cores to labs.",
-          "t0": 18.8,
-          "t1": 23.94
+          "text": "Field technicians seal and label every numbered box by depth before shipping those cores across town.",
+          "t0": 33.18,
+          "t1": 41.02
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Engineers assess those cores to see how ground layers act whenever fault lines slip.",
-          "t0": 23.94,
-          "t1": 26.2
+          "text": "Inside heavy presses, engineers assess each drilled sample to learn how deep ground layers act when nearby fault lines slip.",
+          "t0": 41.02,
+          "t1": 51.26
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "River silt doubles shaking, whereas solid bedrock holds foundation posts steady!",
-          "t0": 26.2,
-          "t1": 32.48
+          "text": "Wet river silt doubles ground shaking during quakes, whereas dense granite bedrock holds deep foundation posts steady.",
+          "t0": 51.26,
+          "t1": 60.74
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Whenever core drills hit clay, planners alter post depth before pouring concrete.",
-          "t0": 32.48,
-          "t1": 37.24
+          "text": "Whenever drill crews strike soft clay, project planners alter piling depth on blueprints before teams pour concrete.",
+          "t0": 60.74,
+          "t1": 70.24
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "To fortify highway bridges, workers bolt jackets around support pillars.",
-          "t0": 37.24,
-          "t1": 42.16
+          "text": "To fortify aging highway bridges against sideways force, workers bolt thick steel jackets tightly around tall concrete columns.",
+          "t0": 70.24,
+          "t1": 80.691
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Near the roof of high-rise towers, a hung sphere operates as a key safety component!",
-          "t0": 42.16,
-          "t1": 48.38
+          "text": "Near the top floors of sleek towers, a hung steel sphere called a tuned-mass damper serves as a key safety component.",
+          "t0": 80.991,
+          "t1": 88.751
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Whenever storm gusts push a tower eastward, that heavy pendulum swings smoothly westward.",
-          "t0": 48.38,
-          "t1": 53.4
+          "text": "When strong storm gusts shove a skyscraper east, that heavy pendulum swings smoothly west to fight the push.",
+          "t0": 88.751,
+          "t1": 97.191
         },
         {
           "idx": 11,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Opposite sway cuts building motion in half and keeps windows and stairways intact!",
-          "t0": 53.4,
-          "t1": 57.48
+          "text": "Its counter-swing cuts roof sway nearly in half and keeps glass windows and stairways intact.",
+          "t0": 97.191,
+          "t1": 101.991
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Oil pistons beside the cables absorb extra motion quietly during winter gales.",
-          "t0": 57.48,
-          "t1": 61.94
+          "text": "Oil pistons mounted beside the steel cables soak up extra motion quietly through winter gales.",
+          "t0": 101.991,
+          "t1": 108.251
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Computer models check every beam dimension from width down to bolt spacing.",
-          "t0": 62.24,
-          "t1": 67.18
+          "text": "Computer models verify every steel beam dimension from flange thickness down to each bolt hole.",
+          "t0": 108.251,
+          "t1": 115.411
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Adding base sliders expands a hospital's capacity to function right after tremors.",
-          "t0": 67.18,
-          "t1": 72.52
+          "text": "Adding flexible base sliders under main columns expands a hospital's capacity to treat patients right after strong tremors.",
+          "t0": 115.411,
+          "t1": 124.111
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During engineering club, Warren and Serena hung a brass weight inside a wood tower frame and shook the lab table to test it!",
-          "t0": 72.52,
-          "t1": 80.46
+          "text": "During an afternoon engineering club test, Warren and Serena hung a brass weight inside a balsa-wood tower frame on a shake bench.",
+          "t0": 124.111,
+          "t1": 131.511
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Pairing structural physics with deep, careful rock tests protects millions of city homes.",
-          "t0": 80.46,
-          "t1": 86.68
+          "text": "When they shook the table, the swinging counterweight kept their model upright.",
+          "t0": 131.511,
+          "t1": 139.011
         },
         {
           "idx": 17,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Safe, modern towers start inside bedrock months before cranes lift the first beam!",
-          "t0": 86.68,
-          "t1": 92.56
+          "text": "An unweighted frame sitting beside it tipped over right away.",
+          "t0": 139.011,
+          "t1": 142.611
+        },
+        {
+          "idx": 18,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Pairing deep rock tests with smart structural design protects millions of city homes.",
+          "t0": 142.611,
+          "t1": 148.602
+        },
+        {
+          "idx": 19,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Safe skylines truly begin inside solid bedrock months before tall yellow cranes lift the first steel girder.",
+          "t0": 148.902,
+          "t1": 169.342
         }
       ]
     },
     "u2": {
       "unit": 2,
       "title": "Restoring River Deltas and Marsh Filters",
-      "duration_sec": 92.05,
-      "model": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "duration_sec": 146.3,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -167,151 +184,167 @@
           "kind": "subhead",
           "text": "Restoring River Deltas and Marsh Filters",
           "t0": 0.0,
-          "t1": 3.06
+          "t1": 4.1
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Where rivers meet ocean tides, slowing currents drop sand and river silt.",
-          "t0": 3.06,
-          "t1": 8.14
+          "text": "Where wide rivers meet ocean tides, slowing currents drop fertile sand and fine river sediment along shallow coastal bays.",
+          "t0": 4.1,
+          "t1": 13.28
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Across centuries, mud layers build delta islands where herons, crabs, and fish abound!",
-          "t0": 8.14,
-          "t1": 14.24
+          "text": "Over many centuries, those steady mud layers shape fan-shaped river deltas where white herons, blue crabs, and silver minnows abound.",
+          "t0": 13.28,
+          "t1": 23.6
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Guides in coastal ecology describe river deltas as sponges and storm shields.",
-          "t0": 14.24,
-          "t1": 19.58
+          "text": "Experts in coastal ecology study local delta geology and call healthy marshes living sponges and natural storm shields.",
+          "t0": 23.6,
+          "t1": 31.16
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Levee walls built decades ago forced rivers to bypass wetlands completely.",
-          "t0": 19.58,
-          "t1": 24.6
+          "text": "Decades ago, tall concrete levee walls forced swollen rivers to bypass nearby wetlands.",
+          "t0": 31.16,
+          "t1": 38.18
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Robbed of yearly mud inflow, marshes sank beneath waves!",
-          "t0": 24.6,
-          "t1": 28.62
+          "text": "Those walls shot rich mud straight out into deep ocean water instead of letting it settle.",
+          "t0": 38.18,
+          "t1": 44.18
         },
         {
           "idx": 6,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Local fishermen noticed shrimp catches dropping near river mouths each summer.",
-          "t0": 28.62,
-          "t1": 32.9
+          "text": "Robbed of yearly mud inflow, outer marsh islands packed down and slowly sank beneath rising waves.",
+          "t0": 44.18,
+          "t1": 50.54
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Meanwhile, warm farm runoff carrying fertilizer washed straight out into bays.",
-          "t0": 32.9,
-          "t1": 38.16
+          "text": "Local fishing crews soon noticed summer shrimp catches dropping near walled river mouths.",
+          "t0": 50.54,
+          "t1": 57.0
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Extra salts fed algae blooms that robbed water of oxygen every August.",
-          "t0": 38.16,
-          "t1": 43.16
+          "text": "Meanwhile, warm farm runoff carrying dissolved fertilizer washed straight through concrete drains into sheltered bays.",
+          "t0": 57.0,
+          "t1": 66.6
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Today water boards allocate public funds to reconnect rivers with marshes!",
-          "t0": 43.16,
-          "t1": 48.2
+          "text": "Extra plant nutrients fed thick green algae blooms that drained oxygen from bay water every August and harmed fish.",
+          "t0": 66.6,
+          "t1": 74.52
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Engineers open floodgates allowing spring water to overflow gently across reed beds.",
-          "t0": 48.2,
-          "t1": 53.46
+          "text": "Today water boards allocate public funds to reconnect starving wetlands with natural spring river pulses.",
+          "t0": 74.82,
+          "t1": 82.66
         },
         {
           "idx": 11,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Marsh roots trap silt and farm salts before channels discharge into the sea.",
-          "t0": 53.46,
-          "t1": 57.82
+          "text": "Engineers open steel diversion gates each spring so muddy river water can overflow gently across broad reed flats.",
+          "t0": 82.66,
+          "t1": 87.92
         },
         {
           "idx": 12,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Shallow grass coves also nurture young shrimp and trout away from open waves!",
-          "t0": 57.82,
-          "t1": 62.88
+          "text": "Field biologists then assess how quickly fresh sediment raises the marsh floor year after year.",
+          "t0": 87.92,
+          "t1": 95.92
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Miles of healthy reeds moderate hurricane surges before gales reach harbor streets.",
-          "t0": 62.88,
-          "t1": 67.71
+          "text": "Dense marsh root mats trap dark silt and soak up spare farm salts before tidal creeks discharge clear water into the bay.",
+          "t0": 95.92,
+          "t1": 103.56
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Satellite photos track fresh sandbars rising inch by inch across bays each spring.",
-          "t0": 68.01,
-          "t1": 73.81
+          "text": "Calm seagrass coves also nurture young shrimp and spotted trout far from swift offshore currents.",
+          "t0": 103.56,
+          "t1": 110.74
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During Saturday fieldwork, Malcolm and Lydia poured cloudy creek water through marsh sod.",
-          "t0": 73.81,
-          "t1": 79.87
+          "text": "Broad reed belts boost a shore's storage capacity and moderate fierce storm surges before hurricane gales reach harbor roads.",
+          "t0": 110.74,
+          "t1": 119.12
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Thick, dense root mats trapped the mud while clean water dripped into the catch pan!",
-          "t0": 79.87,
-          "t1": 85.55
+          "text": "Restored marshes help fortify low coastal towns without taller concrete barriers.",
+          "t0": 119.12,
+          "t1": 123.54
         },
         {
           "idx": 17,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Working alongside seasonal river pulses rebuilds coastal, marshy land while cleaning harbor water.",
-          "t0": 85.55,
-          "t1": 92.05
+          "text": "Satellite maps now track fresh sandbars rising steadily across recovering bays every spring.",
+          "t0": 123.54,
+          "t1": 128.48
+        },
+        {
+          "idx": 18,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "During Saturday fieldwork, Malcolm and Lydia poured cloudy creek water through marsh sod and watched thick roots trap silt while clean water dripped below.",
+          "t0": 128.48,
+          "t1": 140.14
+        },
+        {
+          "idx": 19,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Working alongside seasonal river flows rebuilds lost coastline while keeping bay water healthy.",
+          "t0": 140.14,
+          "t1": 146.3
         }
       ]
     },
     "u3": {
       "unit": 3,
       "title": "Arctic Seed Vaults and Crop Resilience",
-      "duration_sec": 109.26,
-      "model": "gemini-4-live",
+      "duration_sec": 160.172,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -319,159 +352,159 @@
           "kind": "subhead",
           "text": "Arctic Seed Vaults and Crop Resilience",
           "t0": 0.0,
-          "t1": 3.08
+          "t1": 3.3
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Markets stack apples and wheat bread, yet farms plant relatively few crop varieties.",
-          "t0": 3.08,
-          "t1": 9.94
+          "text": "Grocery markets stack bright apples, potatoes, and loaves of wheat bread, yet modern farms plant surprisingly few distinct crop varieties.",
+          "t0": 3.3,
+          "t1": 13.18
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Relying on identical plants leaves harvests open whenever blights or droughts strike!",
-          "t0": 9.94,
-          "t1": 15.54
+          "text": "Relying on matching plants leaves regional harvests at risk whenever blights, insect pests, or droughts alter local growing seasons.",
+          "t0": 13.18,
+          "t1": 22.34
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "To safeguard our biological heritage, nations carved a seed vault deep inside mountain rock.",
-          "t0": 15.54,
-          "t1": 23.1
+          "text": "To guard our shared biological heritage and protect farm ecology, nations carved a backup seed bank deep inside Arctic rock.",
+          "t0": 22.34,
+          "t1": 32.08
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "On Svalbard Island in Norway, international treaties designate chambers deep within sandstone.",
-          "t0": 23.1,
-          "t1": 28.76
+          "text": "On Norway's Svalbard Island, strict treaties designate three cold sandstone chambers purely for long-term seed storage.",
+          "t0": 32.08,
+          "t1": 41.2
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "More than one hundred countries collaborate peacefully on this global backup enterprise!",
-          "t0": 28.76,
-          "t1": 36.2
+          "text": "More than one hundred countries collaborate peacefully on this bold global backup enterprise.",
+          "t0": 41.2,
+          "t1": 47.56
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Seed banks dry grains and mail a duplicate pouch northward for safety.",
-          "t0": 36.2,
-          "t1": 41.44
+          "text": "Home seed banks dry ripe grains carefully and mail a duplicate pouch north as backup against floods, fires, or power loss.",
+          "t0": 47.56,
+          "t1": 56.82
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Scanners log every box at the tunnel gate before shelves lock.",
-          "t0": 41.44,
-          "t1": 45.88
+          "text": "At the icy tunnel gate, optical scanners log every blue crate before staff lock inner vault doors.",
+          "t0": 56.82,
+          "t1": 64.18
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Vault teams standardize foil bags and bar codes so crates remain easy to track.",
-          "t0": 45.88,
-          "t1": 51.54
+          "text": "Vault teams standardize silver foil pouches and bar codes across bins so every box fits the same tall racks.",
+          "t0": 64.18,
+          "t1": 71.971
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Clerks compile a comprehensive catalog tracking over one million seed packets!",
-          "t0": 51.54,
-          "t1": 57.3
+          "text": "Curators compile a comprehensive catalog tracking over one million seed packets inside the vault's huge storage capacity.",
+          "t0": 72.271,
+          "t1": 80.751
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Frozen rock around the halls keeps rooms cold for the foreseeable future.",
-          "t0": 57.3,
-          "t1": 62.32
+          "text": "Deep layers of frozen permafrost wrap the rock halls and keep rooms cold for the foreseeable future.",
+          "t0": 80.751,
+          "t1": 87.711
         },
         {
           "idx": 11,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Even if power wires fail, mountain ice holds vault rooms below zero for months!",
-          "t0": 62.32,
-          "t1": 68.34
+          "text": "Even if outside power wires fail, surrounding mountain ice keeps dormant seeds frozen and intact for months.",
+          "t0": 87.711,
+          "t1": 95.731
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Wild wheat cousins sometimes carry a rare, helpful mutation blocking rust.",
-          "t0": 68.34,
-          "t1": 74.24
+          "text": "Hardy wild relatives of farm wheat sometimes carry a rare natural mutation that blocks leaf rust or beats fierce summer heat.",
+          "t0": 95.731,
+          "t1": 103.791
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Plant breeders study those traits to help crops endure dry summers without sprays.",
-          "t0": 74.54,
-          "t1": 80.08
+          "text": "Plant breeders study those traits to nurture tougher grain kinds that survive dry summers with far fewer chemical sprays.",
+          "t0": 103.791,
+          "t1": 112.971
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "When floods hit one seed bank, Svalbard shipped packets back to replant fields!",
-          "t0": 80.08,
-          "t1": 85.72
+          "text": "When heavy floods hit one regional seed bank, Svalbard shipped backup packets back so farm crews could replant damaged fields.",
+          "t0": 112.971,
+          "t1": 121.531
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "New harvests from those seeds refilled shelves within two seasons.",
-          "t0": 85.72,
-          "t1": 90.26
+          "text": "Strong harvests from those rescued grains refilled empty shelves again within two short seasons.",
+          "t0": 121.531,
+          "t1": 128.131
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "In biology seminar, Serena and Warren tested how sealed jars kept bean seeds sprouting.",
-          "t0": 90.26,
-          "t1": 96.78
+          "text": "In biology seminar, Serena and Warren tested dry bean seeds inside sealed glass jars against warm damp seeds.",
+          "t0": 128.131,
+          "t1": 136.371
         },
         {
           "idx": 17,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Dried beans sprouted strongly, whereas warm, damp seeds spoiled within fourteen days!",
-          "t0": 96.78,
-          "t1": 102.72
+          "text": "The dried beans sprouted fast, while the damp seeds spoiled in fourteen days.",
+          "t0": 136.371,
+          "t1": 141.562
         },
         {
           "idx": 18,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Sharing backup seeds across borders ensures future farmers can replant harvests in any climate.",
-          "t0": 102.72,
-          "t1": 109.26
+          "text": "Sharing reliable backup seeds across borders lets future farmers replant harvests in any climate.",
+          "t0": 141.862,
+          "t1": 160.172
         }
       ]
     },
     "u4": {
       "unit": 4,
       "title": "Decoding Ancient Manuscripts and Dialects",
-      "duration_sec": 107.06,
-      "model": "gemini-3.1-flash-live-preview",
+      "duration_sec": 153.561,
+      "model": "gemini-2.5-pro-preview-tts",
       "sentences": [
         {
           "idx": 0,
@@ -479,143 +512,159 @@
           "kind": "subhead",
           "text": "Decoding Ancient Manuscripts and Dialects",
           "t0": 0.0,
-          "t1": 3.64
+          "t1": 3.42
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Parchment skins cost so much ages ago that scribes frequently scraped older pages clean.",
-          "t0": 3.64,
-          "t1": 10.38
+          "text": "Animal-skin parchment cost so much centuries ago that medieval scribes often washed and scraped old pages clean to make reused parchment.",
+          "t0": 3.42,
+          "t1": 12.22
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Beneath newer verses on a manuscript, erased astronomy tables or geometry notes hid!",
-          "t0": 10.38,
-          "t1": 16.92
+          "text": "Hidden beneath newer lines on a plain manuscript, erased star tables, plant cures, and ancient geometry proofs waited quietly for ages.",
+          "t0": 12.22,
+          "t1": 23.42
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Under room lamps, human eyes cannot discern those faint traces of washed ink.",
-          "t0": 16.92,
-          "t1": 20.78
+          "text": "Under normal museum lamps, bare human eyes can scarcely discern those faint iron traces left behind by washed ink.",
+          "t0": 23.42,
+          "t1": 32.24
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Museum teams shine colored lamps across pages without touching dry skins while cradles hold bindings flat under cameras!",
-          "t0": 20.78,
-          "t1": 30.0
+          "text": "Today museum scientists collaborate with historians and shine narrow light bands across fragile sheets without touching dry skins.",
+          "t0": 32.24,
+          "t1": 40.1
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Ink metals glow at distinct shades, letting computers differentiate both written layers.",
-          "t0": 30.0,
-          "t1": 36.3
+          "text": "Soft padded cradles support aged bindings flat so every brittle fragment stays intact beneath overhead lenses.",
+          "t0": 40.1,
+          "t1": 48.02
         },
         {
           "idx": 6,
-          "p_idx": 2,
+          "p_idx": 1,
           "kind": "sentence",
-          "text": "Special cameras disclose star charts and mathematical proofs thought lost for centuries!",
-          "t0": 36.3,
-          "t1": 42.02
+          "text": "Because iron and carbon inks glow at distinct shades, software can differentiate both written layers clearly.",
+          "t0": 48.02,
+          "t1": 56.12
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Reading forgotten signs advances rapidly whenever teams uncover a bilingual monument.",
-          "t0": 42.02,
-          "t1": 47.62
+          "text": "These optical scans disclose lost star charts and math proofs once thought gone forever.",
+          "t0": 56.12,
+          "t1": 62.02
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Carved royal names often correspond line by line across two scripts on one rock!",
-          "t0": 47.62,
-          "t1": 54.94
+          "text": "Reading dead scripts moves much faster whenever digs uncover a bilingual stone slab marked with stacked carved registers.",
+          "t0": 62.02,
+          "t1": 70.56
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "By matching royal names first, scholars deduce the spoken sounds of unfamiliar signs.",
-          "t0": 54.94,
-          "t1": 61.04
+          "text": "Since formal royal names and harbor titles correspond line by line across both scripts, scholars spot repeating signs quickly.",
+          "t0": 70.86,
+          "t1": 79.76
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Margin notes even preserve idioms from a village dialect rarely printed in royal courts.",
-          "t0": 61.04,
-          "t1": 66.78
+          "text": "By lining up known rulers' names first, linguists deduce the spoken sounds of unfamiliar signs across whole stone walls.",
+          "t0": 79.76,
+          "t1": 88.68
         },
         {
           "idx": 11,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Everyday letters give explicit, clear facts on grain prices, canal boats, and school lessons!",
-          "t0": 66.78,
-          "t1": 73.16
+          "text": "Short notes squeezed along narrow page margins also preserve lively words from a village dialect rarely printed in royal courts.",
+          "t0": 88.68,
+          "t1": 98.86
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Every translated scroll connects modern, curious readers with a forefather who worked there.",
-          "t0": 73.46,
-          "t1": 79.82
+          "text": "Plain household bills and trade letters give explicit facts on grain prices, river canal boats, and daily school lessons.",
+          "t0": 98.86,
+          "t1": 106.9
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Digital archives now let eager students anywhere zoom in on scanned parchment pages online.",
-          "t0": 79.82,
-          "t1": 85.94
+          "text": "Every read scroll links curious modern readers with a distant forefather who weighed harvests, paid harbor fees, or taught pupils there.",
+          "t0": 106.9,
+          "t1": 116.26
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "During history club, Lydia and Malcolm solved a cipher using three recurring harbor names, and the whole message opened like a puzzle!",
-          "t0": 85.94,
-          "t1": 95.08
+          "text": "Major libraries now compile clear digital scans into comprehensive online archives.",
+          "t0": 116.26,
+          "t1": 123.46
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Gentle imaging rescues ancient, quiet voices without scraping a single parchment fiber.",
-          "t0": 95.08,
-          "t1": 101.16
+          "text": "Those free public archives let students anywhere zoom in closely on historic pages right from home.",
+          "t0": 123.46,
+          "t1": 130.54
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Preserving historic scripts keeps centuries of tested human wisdom alive for tomorrow!",
-          "t0": 101.16,
-          "t1": 107.06
+          "text": "In history club, Lydia and Malcolm solved a symbol puzzle by aligning three repeating harbor names until the full message opened.",
+          "t0": 130.54,
+          "t1": 140.32
+        },
+        {
+          "idx": 17,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Gentle imaging rescues quiet voices from past centuries without scraping a single parchment thread.",
+          "t0": 140.32,
+          "t1": 147.37
+        },
+        {
+          "idx": 18,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Protecting historic scripts keeps hard-won human skill alive for future readers.",
+          "t0": 147.67,
+          "t1": 153.561
         }
       ]
     },
     "u5": {
       "unit": 5,
       "title": "Designing Economical District Heating Loops",
-      "duration_sec": 101.282,
-      "model": "gemini-3.8-live",
+      "duration_sec": 143.191,
+      "model": "gemini-3.8-flash-tts",
       "sentences": [
         {
           "idx": 0,
@@ -623,151 +672,151 @@
           "kind": "subhead",
           "text": "Designing Economical District Heating Loops",
           "t0": 0.0,
-          "t1": 3.26
+          "t1": 3.44
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Warming classrooms and homes through January makes up half of winter energy bills.",
-          "t0": 3.26,
-          "t1": 8.84
+          "text": "Warming classrooms, clinics, and homes through cold January weeks makes up half of a northern city's winter energy use.",
+          "t0": 3.44,
+          "t1": 11.72
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Meanwhile, server halls blow extra warmth out a roof outlet every hour!",
-          "t0": 8.84,
-          "t1": 14.42
+          "text": "Meanwhile, busy computer server halls run day and night and vent steady streams of spare heat out every steel roof outlet.",
+          "t0": 11.72,
+          "t1": 20.18
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "City engineers now link blocks together into one district heating loop.",
-          "t0": 14.42,
-          "t1": 19.6
+          "text": "Forward-looking city engineers now link nearby municipal blocks together into one shared district heating loop.",
+          "t0": 20.18,
+          "t1": 27.26
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Pipes beneath streets capture server warmth and pump water to nearby schools!",
-          "t0": 19.6,
-          "t1": 25.06
+          "text": "Wrapped underground water pipes beneath city streets capture that extra warmth and pump hot water cleanly to schools and public halls.",
+          "t0": 27.26,
+          "t1": 36.06
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Exchangers keep warm computer air and clean pipe water in channels.",
-          "t0": 25.06,
-          "t1": 29.18
+          "text": "Stacked metal plate exchangers act as a vital component, moving heat smoothly while keeping dusty computer air away from clean pipe water.",
+          "t0": 36.06,
+          "t1": 44.64
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Digging street pipe trenches takes upfront expenditure before savings begin.",
-          "t0": 29.18,
-          "t1": 33.9
+          "text": "Digging up paved downtown streets to lay wrapped pipes takes high upfront expenditure years before full savings arrive.",
+          "t0": 44.64,
+          "t1": 52.98
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "City councils sell bonds to fund pipe crews without raising bus fares.",
-          "t0": 33.9,
-          "t1": 39.14
+          "text": "Rather than raising bus fares, city councils allocate reserve funds and sell green bonds to fund licensed trench crews fairly.",
+          "t0": 52.98,
+          "t1": 60.94
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Budget charts prove that twenty years of fuel savings outweigh digging costs!",
-          "t0": 39.14,
-          "t1": 44.32
+          "text": "Explicit budget charts prove that twenty years of lower gas bills easily outweigh early digging costs.",
+          "t0": 60.94,
+          "t1": 67.571
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Running one heat pump proves far more economical than keeping fifty boilers.",
-          "t0": 44.32,
-          "t1": 48.94
+          "text": "Running one central heat station proves far more economical and cleaner than tending fifty old basement boilers across town.",
+          "t0": 67.871,
+          "t1": 76.611
         },
         {
           "idx": 10,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Building codes make pipe hooks mandatory for office towers rising downtown.",
-          "t0": 48.94,
-          "t1": 55.46
+          "text": "Updated city codes make pipe hookups mandatory for tall new downtown towers and standardize control valves across growing blocks.",
+          "t0": 76.611,
+          "t1": 86.011
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Joining the water loop stays optional for cottages along side lanes.",
-          "t0": 55.46,
-          "t1": 60.04
+          "text": "At the same time, joining the shared water loop stays optional for older brick cottages tucked along quiet residential lanes.",
+          "t0": 86.011,
+          "t1": 96.071
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Control valves facilitate steady water flow before morning classes open doors!",
-          "t0": 60.04,
-          "t1": 65.22
+          "text": "Smart control valves facilitate steady hot-water flow and moderate winter peak loads before students unlock school doors at dawn.",
+          "t0": 96.071,
+          "t1": 103.531
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Wall meters inside school halls show students how much warm gas their building saved.",
-          "t0": 65.22,
-          "t1": 70.6
+          "text": "Bright wall meters inside school lobbies show classes how much gas their building saved each week.",
+          "t0": 103.531,
+          "t1": 111.171
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Planners even incorporate warm tubes under clinic ramps so ambulances never slip.",
-          "t0": 70.9,
-          "t1": 76.96
+          "text": "Planners also incorporate warm return tubes beneath steep hospital clinic ramps so freezing rain melts fast and ambulances never slip.",
+          "t0": 111.171,
+          "t1": 121.431
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "For civics night, Warren and Lydia compared ten-year heating budgets across two wings, proving that server warmth cut winter bills by forty percent!",
-          "t0": 76.96,
-          "t1": 88.12
+          "text": "For civics night, Warren and Lydia compared ten-year energy ledgers across two school wings.",
+          "t0": 121.431,
+          "t1": 126.151
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Neighborhood loops turn wasted industrial air into warm, cozy classrooms all winter.",
-          "t0": 88.12,
-          "t1": 95.02
+          "text": "Their chart proved that reused server warmth cut winter heating bills by forty percent while keeping neighborhood air clear.",
+          "t0": 126.151,
+          "t1": 135.291
         },
         {
           "idx": 17,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Planning ahead lets cities conserve public, shared funds and clean skies together!",
-          "t0": 95.02,
-          "t1": 101.28
+          "text": "Shared thermal loops turn wasted industrial air into warm classrooms and protect public funds together.",
+          "t0": 135.291,
+          "t1": 143.191
         }
       ]
     },
     "u6": {
       "unit": 6,
       "title": "How Physicists Perceive Invisible Light",
-      "duration_sec": 86.93,
-      "model": "gemini-2.5-flash-native-audio-latest",
+      "duration_sec": 149.0,
+      "model": "gemini-3.8-flash-lite-tts",
       "sentences": [
         {
           "idx": 0,
@@ -775,137 +824,577 @@
           "kind": "subhead",
           "text": "How Physicists Perceive Invisible Light",
           "t0": 0.0,
-          "t1": 2.8
+          "t1": 3.88
         },
         {
           "idx": 1,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Human eyes perceive rainbow colors, yet those beams form one narrow slice of light!",
-          "t0": 2.8,
-          "t1": 8.3
+          "text": "Human eyes perceive bright rainbow shades well, yet visible light forms just one slim slice of the broader light spectrum.",
+          "t0": 3.88,
+          "t1": 13.36
         },
         {
           "idx": 2,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Highways in July bend sky rays upward and produce the illusion of puddles ahead.",
-          "t0": 8.3,
-          "t1": 11.04
+          "text": "Hot July asphalt bends downward sky rays upward and creates the classic optical illusion of wet puddles across dry desert roads.",
+          "t0": 13.36,
+          "t1": 21.04
         },
         {
           "idx": 3,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Moving air layers overhead also distort starlight before beams reach mountain domes.",
-          "t0": 11.04,
-          "t1": 15.4
+          "text": "In a similar way, shifting air pockets overhead distort arriving starlight long before faint beams reach mountain domes.",
+          "t0": 21.04,
+          "t1": 31.28
         },
         {
           "idx": 4,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Out in space, dust clouds block rays and hide nurseries where young stars form!",
-          "t0": 15.4,
-          "t1": 19.78
+          "text": "Across deep space, thick clouds of cosmic dust block normal visible light and hide dark zones where newborn stars form.",
+          "t0": 31.28,
+          "t1": 37.26
         },
         {
           "idx": 5,
           "p_idx": 1,
           "kind": "sentence",
-          "text": "Every space physicist knows that longer heat waves pass straight through dust clouds.",
-          "t0": 19.78,
-          "t1": 26.96
+          "text": "Every trained space physicist knows that longer infrared waves pass straight through dust lanes, opening a bold new dimension of sky study.",
+          "t0": 37.26,
+          "t1": 47.6
         },
         {
           "idx": 6,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "To catch those rays, agencies launch gold-coated mirrors beyond the moon's orbit while folded mirror wings swing open in space.",
-          "t0": 26.96,
-          "t1": 32.18
+          "text": "To catch those faint heat signals cleanly, space agencies collaborate to launch folded mirrors far past the moon's orbit.",
+          "t0": 47.6,
+          "t1": 57.66
         },
         {
           "idx": 7,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Five sunshield sheets intervene between sun glare and the cold mirror frame!",
-          "t0": 32.18,
-          "t1": 34.96
+          "text": "Each light six-sided mirror tile wears a thin gold coating built to bounce heat waves cleanly onto cold detectors.",
+          "t0": 57.66,
+          "t1": 65.46
         },
         {
           "idx": 8,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Without thermal shields, spacecraft warmth would drown out signals from distant galaxies.",
-          "t0": 34.96,
-          "t1": 42.9
+          "text": "Five taut silver sunshield sheets intervene directly between fierce sun glare and the icy mirror frame.",
+          "t0": 65.46,
+          "t1": 72.72
         },
         {
           "idx": 9,
           "p_idx": 2,
           "kind": "sentence",
-          "text": "Color maps translate invisible, faint bands into factual charts for astronomy teams.",
-          "t0": 42.9,
-          "t1": 47.34
+          "text": "Without those thin shields, stray warmth from the craft itself would drown out weak signals arriving from distant galaxies.",
+          "t0": 73.02,
+          "t1": 82.02
         },
         {
           "idx": 10,
-          "p_idx": 3,
+          "p_idx": 2,
           "kind": "sentence",
-          "text": "Researchers correlate heat glow with radio waves to weigh newborn stars inside dust!",
-          "t0": 47.34,
-          "t1": 51.54
+          "text": "Calibrated computer tools turn invisible heat bands into factual color charts that disclose hidden star clusters for astronomy teams.",
+          "t0": 82.02,
+          "t1": 92.92
         },
         {
           "idx": 11,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Sometimes fresh telescope data contradict older guesses about how early galaxies grew.",
-          "t0": 51.54,
-          "t1": 56.16
+          "text": "Astronomers correlate heat glow with radio waves to assess the weight and makeup of young star disks.",
+          "t0": 92.92,
+          "t1": 97.82
         },
         {
           "idx": 12,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Rather than hiding surprises, scientists welcome a wider perspective on cosmic history!",
-          "t0": 56.16,
-          "t1": 61.07
+          "text": "At times, sharp space images contradict older textbook guesses about how quickly the earliest galaxies grew.",
+          "t0": 97.82,
+          "t1": 106.86
         },
         {
           "idx": 13,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Open data archives let local classrooms inspect space images the very same week.",
-          "t0": 61.37,
-          "t1": 67.29
+          "text": "Rather than hiding odd results, scientists welcome fresh clues because testing evidence broadens our perspective on cosmic history.",
+          "t0": 106.86,
+          "t1": 116.24
         },
         {
           "idx": 14,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Peering across seemingly infinite space lets mirrors gather rays billions of years backward.",
-          "t0": 67.29,
-          "t1": 74.35
+          "text": "Open public archives facilitate classroom study, letting local students inspect newly released space charts the very same week.",
+          "t0": 116.24,
+          "t1": 125.16
         },
         {
           "idx": 15,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "In physics lab, Doctor Vance showed Malcolm how a camera spotted tea behind cardboard!",
-          "t0": 74.35,
-          "t1": 80.85
+          "text": "Peering across seemingly infinite space lets orbiting mirrors gather ancient light sent out billions of years ago.",
+          "t0": 125.16,
+          "t1": 133.98
         },
         {
           "idx": 16,
           "p_idx": 3,
           "kind": "sentence",
-          "text": "Opening each spectral band sparks fresh, bold questions for students to test!",
-          "t0": 80.85,
-          "t1": 86.93
+          "text": "In physics lab, Doctor Vance aimed a handheld thermal camera at cardboard so Malcolm watched a hidden warm teacup glow brightly on screen.",
+          "t0": 133.98,
+          "t1": 142.76
+        },
+        {
+          "idx": 17,
+          "p_idx": 3,
+          "kind": "sentence",
+          "text": "Opening each new light band sparks bold questions for young scientists to test.",
+          "t0": 142.76,
+          "t1": 149.0
         }
       ]
     }
+  },
+  "words": {
+    "u1_w01": {
+      "unit": 1,
+      "num": 1,
+      "word": "geology",
+      "pron": "/jee-AH-luh-jee/"
+    },
+    "u1_w02": {
+      "unit": 1,
+      "num": 2,
+      "word": "fragment",
+      "pron": "/FRAG-munt/"
+    },
+    "u1_w03": {
+      "unit": 1,
+      "num": 3,
+      "word": "intact",
+      "pron": "/in-TAKT/"
+    },
+    "u1_w04": {
+      "unit": 1,
+      "num": 4,
+      "word": "fortify",
+      "pron": "/FOR-tih-fy/"
+    },
+    "u1_w05": {
+      "unit": 1,
+      "num": 5,
+      "word": "alter",
+      "pron": "/AWL-tur/"
+    },
+    "u1_w06": {
+      "unit": 1,
+      "num": 6,
+      "word": "assess",
+      "pron": "/uh-SES/"
+    },
+    "u1_w07": {
+      "unit": 1,
+      "num": 7,
+      "word": "capacity",
+      "pron": "/kuh-PA-sih-tee/"
+    },
+    "u1_w08": {
+      "unit": 1,
+      "num": 8,
+      "word": "component",
+      "pron": "/kum-POH-nunt/"
+    },
+    "u1_w09": {
+      "unit": 1,
+      "num": 9,
+      "word": "dimension",
+      "pron": "/dih-MEN-shun/"
+    },
+    "u1_w10": {
+      "unit": 1,
+      "num": 10,
+      "word": "erect",
+      "pron": "/ih-REKT/"
+    },
+    "u2_w01": {
+      "unit": 2,
+      "num": 1,
+      "word": "ecology",
+      "pron": "/ih-KAH-luh-jee/"
+    },
+    "u2_w02": {
+      "unit": 2,
+      "num": 2,
+      "word": "abound",
+      "pron": "/uh-BOWND/"
+    },
+    "u2_w03": {
+      "unit": 2,
+      "num": 3,
+      "word": "allocate",
+      "pron": "/AL-uh-kayt/"
+    },
+    "u2_w04": {
+      "unit": 2,
+      "num": 4,
+      "word": "bypass",
+      "pron": "/BY-pas/"
+    },
+    "u2_w05": {
+      "unit": 2,
+      "num": 5,
+      "word": "discharge",
+      "pron": "/dis-CHARJ/"
+    },
+    "u2_w06": {
+      "unit": 2,
+      "num": 6,
+      "word": "inflow",
+      "pron": "/IN-floh/"
+    },
+    "u2_w07": {
+      "unit": 2,
+      "num": 7,
+      "word": "overflow",
+      "pron": "/oh-vur-FLOH/"
+    },
+    "u2_w08": {
+      "unit": 2,
+      "num": 8,
+      "word": "fertilizer",
+      "pron": "/FUR-tuh-ly-zur/"
+    },
+    "u2_w09": {
+      "unit": 2,
+      "num": 9,
+      "word": "moderate",
+      "pron": "/MAH-duh-rayt/"
+    },
+    "u2_w10": {
+      "unit": 2,
+      "num": 10,
+      "word": "nurture",
+      "pron": "/NUR-chur/"
+    },
+    "u3_w01": {
+      "unit": 3,
+      "num": 1,
+      "word": "biological",
+      "pron": "/by-uh-LAH-jih-kul/"
+    },
+    "u3_w02": {
+      "unit": 3,
+      "num": 2,
+      "word": "collaborate",
+      "pron": "/kuh-LA-buh-rayt/"
+    },
+    "u3_w03": {
+      "unit": 3,
+      "num": 3,
+      "word": "compile",
+      "pron": "/kum-PYL/"
+    },
+    "u3_w04": {
+      "unit": 3,
+      "num": 4,
+      "word": "comprehensive",
+      "pron": "/kahm-pruh-HEN-siv/"
+    },
+    "u3_w05": {
+      "unit": 3,
+      "num": 5,
+      "word": "designate",
+      "pron": "/DEH-zig-nayt/"
+    },
+    "u3_w06": {
+      "unit": 3,
+      "num": 6,
+      "word": "duplicate",
+      "pron": "/DOO-plih-kit/"
+    },
+    "u3_w07": {
+      "unit": 3,
+      "num": 7,
+      "word": "enterprise",
+      "pron": "/EN-tur-pryz/"
+    },
+    "u3_w08": {
+      "unit": 3,
+      "num": 8,
+      "word": "foreseeable",
+      "pron": "/for-SEE-uh-bul/"
+    },
+    "u3_w09": {
+      "unit": 3,
+      "num": 9,
+      "word": "mutation",
+      "pron": "/myoo-TAY-shun/"
+    },
+    "u3_w10": {
+      "unit": 3,
+      "num": 10,
+      "word": "standardize",
+      "pron": "/STAN-dur-dyz/"
+    },
+    "u4_w01": {
+      "unit": 4,
+      "num": 1,
+      "word": "manuscript",
+      "pron": "/MAN-yuh-skript/"
+    },
+    "u4_w02": {
+      "unit": 4,
+      "num": 2,
+      "word": "bilingual",
+      "pron": "/by-LING-gwul/"
+    },
+    "u4_w03": {
+      "unit": 4,
+      "num": 3,
+      "word": "dialect",
+      "pron": "/DY-uh-lekt/"
+    },
+    "u4_w04": {
+      "unit": 4,
+      "num": 4,
+      "word": "disclose",
+      "pron": "/dis-KLOHZ/"
+    },
+    "u4_w05": {
+      "unit": 4,
+      "num": 5,
+      "word": "correspond",
+      "pron": "/kor-uh-SPAHND/"
+    },
+    "u4_w06": {
+      "unit": 4,
+      "num": 6,
+      "word": "deduce",
+      "pron": "/dih-DOOS/"
+    },
+    "u4_w07": {
+      "unit": 4,
+      "num": 7,
+      "word": "differentiate",
+      "pron": "/dih-fuh-REN-shee-ayt/"
+    },
+    "u4_w08": {
+      "unit": 4,
+      "num": 8,
+      "word": "discern",
+      "pron": "/dih-SURN/"
+    },
+    "u4_w09": {
+      "unit": 4,
+      "num": 9,
+      "word": "explicit",
+      "pron": "/ik-SPLIH-sit/"
+    },
+    "u4_w10": {
+      "unit": 4,
+      "num": 10,
+      "word": "forefather",
+      "pron": "/FOR-fah-thur/"
+    },
+    "u5_w01": {
+      "unit": 5,
+      "num": 1,
+      "word": "district",
+      "pron": "/DIS-trikt/"
+    },
+    "u5_w02": {
+      "unit": 5,
+      "num": 2,
+      "word": "economical",
+      "pron": "/eh-kuh-NAH-mih-kul/"
+    },
+    "u5_w03": {
+      "unit": 5,
+      "num": 3,
+      "word": "expenditure",
+      "pron": "/ik-SPEN-dih-chur/"
+    },
+    "u5_w04": {
+      "unit": 5,
+      "num": 4,
+      "word": "fund",
+      "pron": "/FUND/"
+    },
+    "u5_w05": {
+      "unit": 5,
+      "num": 5,
+      "word": "incorporate",
+      "pron": "/in-KOR-puh-rayt/"
+    },
+    "u5_w06": {
+      "unit": 5,
+      "num": 6,
+      "word": "mandatory",
+      "pron": "/MAN-duh-tor-ee/"
+    },
+    "u5_w07": {
+      "unit": 5,
+      "num": 7,
+      "word": "optional",
+      "pron": "/AHP-shuh-nul/"
+    },
+    "u5_w08": {
+      "unit": 5,
+      "num": 8,
+      "word": "outweigh",
+      "pron": "/owt-WAY/"
+    },
+    "u5_w09": {
+      "unit": 5,
+      "num": 9,
+      "word": "outlet",
+      "pron": "/OWT-let/"
+    },
+    "u5_w10": {
+      "unit": 5,
+      "num": 10,
+      "word": "facilitate",
+      "pron": "/fuh-SIH-lih-tayt/"
+    },
+    "u6_w01": {
+      "unit": 6,
+      "num": 1,
+      "word": "physicist",
+      "pron": "/FIH-zih-sist/"
+    },
+    "u6_w02": {
+      "unit": 6,
+      "num": 2,
+      "word": "perceive",
+      "pron": "/pur-SEEV/"
+    },
+    "u6_w03": {
+      "unit": 6,
+      "num": 3,
+      "word": "distort",
+      "pron": "/dih-STORT/"
+    },
+    "u6_w04": {
+      "unit": 6,
+      "num": 4,
+      "word": "illusion",
+      "pron": "/ih-LOO-zhun/"
+    },
+    "u6_w05": {
+      "unit": 6,
+      "num": 5,
+      "word": "infinite",
+      "pron": "/IN-fuh-nit/"
+    },
+    "u6_w06": {
+      "unit": 6,
+      "num": 6,
+      "word": "factual",
+      "pron": "/FAK-choo-ul/"
+    },
+    "u6_w07": {
+      "unit": 6,
+      "num": 7,
+      "word": "correlate",
+      "pron": "/KOR-uh-layt/"
+    },
+    "u6_w08": {
+      "unit": 6,
+      "num": 8,
+      "word": "contradict",
+      "pron": "/kahn-truh-DIKT/"
+    },
+    "u6_w09": {
+      "unit": 6,
+      "num": 9,
+      "word": "perspective",
+      "pron": "/pur-SPEK-tiv/"
+    },
+    "u6_w10": {
+      "unit": 6,
+      "num": 10,
+      "word": "intervene",
+      "pron": "/in-tur-VEEN/"
+    }
+  },
+  "word_hashes": {
+    "u1_w01": "44127029aa207ee0",
+    "u1_w02": "44274cfd814fc0f8",
+    "u1_w03": "390d538ea84b770d",
+    "u1_w04": "065d3fc77be60115",
+    "u1_w05": "f4a9a1403f03cb32",
+    "u1_w06": "3ea59b1e501ce684",
+    "u1_w07": "61e837a8305ebfa5",
+    "u1_w08": "44d7f85756188918",
+    "u1_w09": "4012a03d4f5d9896",
+    "u1_w10": "77f326ca17ca7b6f",
+    "u2_w01": "f1bc55b3069bf768",
+    "u2_w02": "72683fe1b0374505",
+    "u2_w03": "28d959c5c3acfcfc",
+    "u2_w04": "9f3dde50b90f88dc",
+    "u2_w05": "07e1d15dab222697",
+    "u2_w06": "39ce8b77bded27bd",
+    "u2_w07": "be416bc8f993cfae",
+    "u2_w08": "c275644ccd47d717",
+    "u2_w09": "9afecb30998d0744",
+    "u2_w10": "a443495d25d84d0e",
+    "u3_w01": "03d82f45b2892206",
+    "u3_w02": "378c1337a9861760",
+    "u3_w03": "5b3b8aee714cabec",
+    "u3_w04": "6290f184728c2615",
+    "u3_w05": "8233c41653f81b05",
+    "u3_w06": "45bb63f9143a4f87",
+    "u3_w07": "843caf66c61df911",
+    "u3_w08": "8c073a7424ca2c00",
+    "u3_w09": "e60ed98309f8e81a",
+    "u3_w10": "37072ea5bfe4c371",
+    "u4_w01": "4f8655bd95bdc9c8",
+    "u4_w02": "69f62964ec831b1c",
+    "u4_w03": "132fcd047f949066",
+    "u4_w04": "1c1e71682c959351",
+    "u4_w05": "fd4ee26f37ac8384",
+    "u4_w06": "dd4fc9a511f2a170",
+    "u4_w07": "1aeb4370352e4c20",
+    "u4_w08": "dee01233d9ddaf05",
+    "u4_w09": "ed9e3c6628687557",
+    "u4_w10": "797b44f8256dc5ac",
+    "u5_w01": "5c2fd07b742d0ac9",
+    "u5_w02": "a6e002fa50c4ad7d",
+    "u5_w03": "6fddd2cd6988256a",
+    "u5_w04": "73d9872ddf0bd977",
+    "u5_w05": "6144faa18ef480b7",
+    "u5_w06": "22bf135e7fc09c62",
+    "u5_w07": "14444a4825059219",
+    "u5_w08": "a653cbbfb11e5999",
+    "u5_w09": "0d3588ee2c97705e",
+    "u5_w10": "3c0358a2556de4bf",
+    "u6_w01": "a1e1806270208d80",
+    "u6_w02": "a0a14d2ace4cea63",
+    "u6_w03": "36a187e5becc5cd8",
+    "u6_w04": "e0521f1357a75f56",
+    "u6_w05": "cc19f44176806446",
+    "u6_w06": "18f36fc592788f8c",
+    "u6_w07": "284c4dd103742a01",
+    "u6_w08": "1505fc95eb005a90",
+    "u6_w09": "aa55bc901e64e55f",
+    "u6_w10": "4e2de9c809fd88a4"
+  },
+  "story_hashes": {
+    "u1": "71a34266a2a081c0",
+    "u2": "aeecfb83bd5f0037",
+    "u3": "9bc879af8f8357ba",
+    "u4": "829dc08d1f5c9b88",
+    "u5": "583296bd9b997f14",
+    "u6": "0a255a76f815e097"
   }
 }
